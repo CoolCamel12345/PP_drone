@@ -7,52 +7,56 @@
 
 ## Executive Summary
 
-PP Drone is an educational first-quadcopter project supporting a longer-term eVTOL learning goal. The current aircraft concept is a compact, open-prop, manually piloted quadcopter with off-the-shelf electronics and a Prusa-printed PLA structure. The project remains in concept and requirements work; no aircraft has been assembled or flown. On 2026-12-20 the project lead approved the initial hover objective (1 m for 30 s indoors, with attitude/position limits) and a staged commercial-firmware-to-custom-PID development sequence. The architecture and hardware remain candidates.
+PP Drone is an educational first-quadcopter project supporting a longer-term eVTOL learning goal. The physical aircraft remains in concept work and has not been assembled or flown. On 2026-12-20 the project lead approved the initial 1 m, 30 s indoor hover criteria and staged baseline/custom-PID approach. The project has now begun **Plan Phase 3 — Simulation and controls development** with a modular MATLAB scaffold. Four specialized agents completed independent propulsion, dynamics, controls, and visualization deliverables; the lead integrated their interfaces, added configuration, a scenario driver, and tests.
 
 ## Completed Work
 
-- Mission and core engineering documents are present: `MISSION.md`, `REQUIREMENTS.md`, `ARCHITECTURE.md`, `DESIGN_DECISIONS.md`, `PLAN.md`, `TEST_PLAN.md`, `AGENTS.md`, and `DEVELOPMENT_WORKFLOW.md`.
-- Requirements now record the approved 30 s indoor hover criteria and the approved staged controls plan. The measurement method and disturbance magnitude still need definition; no criteria have been demonstrated.
-- Preliminary concept files exist in `outputs/`: editable OpenSCAD packaging CAD, a graphical KiCad wiring/interface map, and a minimal KiCad project. The wiring file is not an ERC-checked netlist or PCB release. Geometry is not manufacturing- or flight-qualified.
-- `BOM.md` records an itemized candidate set, current price links, published dimensions, and a first-pass mass estimate. Candidate subtotal is $255.88 before shipping/tax, including $15 for hardware; no parts are recorded as purchased.
-- Independent research confirmed the BETAFPV F4 2–3S 20A AIO candidate is listed at $54.99 with 26 mm mounting pitch and an integrated 2.4 GHz ELRS receiver. Exact board outline was not found in published candidate details.
-- Research identified a critical packaging mismatch: the current CAD battery placeholder is 63 × 30 × 16 mm, while the candidate RDQ pack is listed as 64 × 28 × 20 mm. The proposed motor and 1.5 mm bore prop attachment also needs a physical retention compatibility check.
-- Research assignments in this session have completed. No project files were edited by subagents; Codex integrated their source findings.
+- Project mission and core engineering documentation are present and version controlled.
+- Approved initial hover objective and staged controls sequence are recorded in `REQUIREMENTS.md`, `DESIGN_DECISIONS.md`, and `TEST_PLAN.md`.
+- Preliminary hardware candidate BOM, dimensional gap list, and first mass estimate are documented in `BOM.md`; hardware choices remain candidates.
+- MATLAB scaffold exists under `Simulation/MATLAB/`: shared interface contract, centralized config, 4S reference data, empirical interpolation/motor lag, 6-DOF RHS, cascaded PID, integrated scenario driver, plots/animation, README, and MATLAB unit tests.
+- The propulsion test data is clearly scoped to a 1606 3900 KV + Gemfan 3016-3 + 4S 14.8 V reference configuration. It is not validation of the current candidate aircraft (1404 3000 KV + 3S).
+- Subagent task assignments and findings are recorded below. All four launched agents completed their assigned modules; no agents are currently active.
+- No physical hardware or motor-control interface is connected to simulation code.
 
 ## Active Tasks
 
-No tasks are currently in progress. The following are next priorities, not active assignments.
-
 | Task | Assigned agent | Status | Dependencies | Expected deliverable |
 |---|---|---|---|---|
-| Select indoor altitude/position measurement approach and quantify disturbance test | None | Not started | Available instrumentation and controlled test location | Measurable V-013/V-013A procedure and uncertainty record |
-| Confirm exact propulsion electrical and mechanical interfaces | None | Not started | Candidate hardware choice; manuals or samples | Prop retention disposition and credible thrust/current/thermal evidence |
-| Reconcile CAD packages and printed mass estimate | None | Not started | Actual/verified FC, motor, battery dimensions; slicer profile | Updated package drawing/model inputs and slicer mass report |
-| Close delivered-cost estimate | None | Not started | Shipping destination, tax, exact parts and vendors | Checkout-level BOM forecast under $300 or a scope trade |
+| Lead integration review: configuration, state/log API, test coverage, docs | Codex (lead) | In progress | Component modules delivered | Coherent simulation package and documented limitations |
+| Run MATLAB unit suite and numerical scenarios | None | Blocked | MATLAB or compatible MATLAB runtime | Actual test report, failures, and scenario plots |
+| Calibrate model against physical PP Drone data | None | Not started | Hardware build, safe test data, selected matched propulsion | Measured parameters and simulation residual report |
 
 ## Agent Overview
 
-- **Active agents:** None.
-- **Completed this session:** three independent sourcing tasks covering the flight controller, propulsion, and radio/battery/charger. Findings were consolidated into `BOM.md` and project documents.
-- Future parallel assignments may split electrical/firmware interface validation, propulsion data, and CAD fit review once the candidate component baseline is chosen. These are opportunities only, not running agents.
+No agents are currently active. Four actual subagents were launched and completed in parallel:
+
+| Agent | Assignment | Deliverable/status |
+|---|---|---|
+| Propulsion Engineering | Interpolate the supplied RPM/thrust/current measurements and model motor response | `+ppdr/propulsion.m`, reference CSV, and propulsion tests delivered. Hand check: 4 × 406 g = 1.624 kgf and 4 × 12.61 A = 50.44 A at the supplied 100% point. Voltage scaling is explicitly not applied. |
+| Flight Dynamics | Establish 6-DOF equations, coordinate conventions, and independently check forces/moments | `+ppdr/rigid_body_rhs.m` and self-review note delivered. Hand checks cover hover force balance, `r × F` signs, quaternion convention, and assumed rotor reaction sign. |
+| Controls Engineering | Develop cascaded controller, mixer, saturation, anti-windup, and rate settings | `+ppdr/controller_step.m` delivered; initialized controller-state and derivative terms reviewed. Mixer signs derive from FRD axes; actual yaw direction still needs configuration/bench mapping. |
+| Simulation and Visualization | Separate plots/animation from physics | `visualization/plot_results.m`, `plot_propulsion_map.m`, and `animate_quad.m` delivered. Displays are based on logged results only. |
+
+Lead integration currently provides `default_config.m`, `default_scenario.m`, `run_demo.m`, interface documentation, README, and dynamics/controller tests. The integrated source has not been executed.
 
 ## Blockers
 
-- Hover altitude/position measurement method and the “small disturbance” magnitude/method are open. No flight test is authorized or recorded by this status.
-- Candidate motor/prop interface is not confirmed. Exact combination thrust/current/temperature data is missing; the 20 A ESC label alone does not prove margin.
-- Flight-controller outer dimensions, exact board revision, receiver firmware, and electrical input limit need confirmation before package freeze.
-- Printed mass is a planning range (20–45 g for current concept), not slicer output. All-up mass estimate is 137–176 g; no assembled mass or CG measurement exists.
-- Candidate BOM leaves $43.12 under $300 before shipping/tax. Delivered cost and any small setup/consumable omissions remain unknown.
-- No hardware purchase, assembly, bench-test result, custom-control simulation, or flight-test evidence is recorded.
+- **MATLAB test execution:** Neither `matlab` nor `octave` is available on the current PATH. MATLAB unit tests and simulation scenarios are written but unrun.
+- **Dataset applicability:** The empirical motor table is for 4S 14.8 V and a 1606 3900 KV motor, not the proposed PP Drone 3S/1404 candidate. The model intentionally does not scale the table across voltage or motor types.
+- **Assumptions:** 0.350 kg mass, 0.064 m arm length, diagonal inertia, linear drag, 40 ms motor time constant, rotor torque coefficient, and controller gains are preliminary assumptions, not measured values.
+- **Controller validation:** Gains and saturation behavior are not demonstrated stable. Simulation results must not be treated as flight-control readiness.
+- **Physical model limits:** Current does not drive battery voltage sag, and the model omits detailed aerodynamics, sensor noise, ground effect, and structural flexibility.
+- **Aircraft design blockers remain:** motor/prop retention fit, thrust/current margin for selected hardware, indoor acceptance measurement method, and small-disturbance definition.
 
 ## Next Priorities
 
-1. **Close the indoor acceptance measurement method.** Choose suitable means to measure altitude, attitude, and position; define a repeatable small disturbance and the controlled-area boundary. This is needed before a meaningful hover acceptance test.
-2. **Close propulsion and battery interfaces.** Verify motor-to-prop retention, exact voltage compatibility, and current/thrust/thermal margin. Independent research on motor data and FC limits can proceed in parallel.
-3. **Reconcile the CAD to selected hardware.** First address the battery package mismatch, then the FC outline, motor leads, prop swept envelope, arm/mount details, and clearances. Refresh slicer-based mass using the intended print profile.
-4. **Refresh the complete delivered BOM.** Confirm variants, in-stock state, shipping, tax, and remaining accessories against the $300 target before ordering.
-5. **Continue the design review and staged controls plan.** Update architecture and test procedures when interfaces are closed; begin the custom controller with a documented dynamics model and simulation, while keeping first flight on established commercial firmware.
+1. **Complete lead code review and static interface audit.** Check dimensions, state conventions, motor order, units, sign handling, test/source path setup, and documentation consistency.
+2. **Run the MATLAB suite** on a MATLAB-equipped machine. Investigate all failures; report suite results only after actual execution.
+3. **Run and inspect all seven repeatable scenarios** (`motor_step`, `hover`, roll/pitch disturbance, yaw command, altitude disturbance, combined step); tune assumed gains only against clearly labeled simulation criteria.
+4. **Keep simulation and physical aircraft claims separate.** Add a new measured propulsion dataset only after actual compatible hardware is selected and a reviewed measurement procedure yields data.
+5. **Return to aircraft-specific calibration** after component and battery interfaces are closed; update mass, CG, inertia, motor/prop curves, and model uncertainty from evidence.
 
 ## Approval Notes
 
-The lead-approved hover performance targets and staged controls sequence are recorded in `REQUIREMENTS.md` and `DESIGN_DECISIONS.md`. Hardware selection, final acceptance measurement details, CAD release, procurement, physical powered tests, and flight readiness remain open decisions. Routine document and analysis work within the existing scope does not require a new approval request.
+The physical hover requirement and staged controls sequence are approved, but the simulation is educational and unvalidated. Major model assumptions are surfaced in `Simulation/MATLAB/README.md` and `+ppdr/default_config.m`; lead decisions on assumptions are not claimed as project-lead approval. No physical test or flight authorization is implied.

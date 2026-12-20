@@ -1,8 +1,8 @@
 # Development Plan — PP Drone
 
 **Document ID:** PPDR-PLAN-001
-**Revision:** 1
-**Status:** AI-proposed plan; project lead approved the 30 s indoor hover target and staged controls sequence on 2026-12-20
+**Revision:** 2
+**Status:** Simulation scaffold is under development in Phase 3; project lead approved the 30 s indoor hover target and staged controls sequence on 2026-12-20
 **Target duration:** 1–3 months, subject to parts, test access, and review decisions
 **Related:** [MISSION.md](MISSION.md), [REQUIREMENTS.md](REQUIREMENTS.md), [TEST_PLAN.md](TEST_PLAN.md)
 
@@ -17,7 +17,7 @@ Progress through reviewable gates. Each phase produces a controlled configuratio
 | 0 — Mission and requirements baseline | Approved scope and initial 30 s indoor hover criteria are recorded; close disturbance definition, measurement method, and remaining non-performance requirements | Updated REQUIREMENTS.md; requirement-to-verification map; initial risk review | Project lead reviews remaining open criteria and baseline; no design freeze implied |
 | 1 — Component and architecture trade | Confirm component revisions, compare propulsion options, estimate delivered cost, close controller/custom-code options, map interfaces | Reviewed BOM and cost roll-up; dimensioned interfaces; decision records | Propulsion feasibility and custom-control route credible; no unresolved critical interface |
 | 2 — Airframe concept and detailed design | Establish load paths, motor/FC/battery interfaces, arm joint, print orientation, fasteners, clearances, mass/CG estimate, service procedure | Parametric CAD; part drawings/dimensions; preliminary structural calculations; assembly notes; design review | CAD review closes fit/clearance and critical dimension questions; assumptions stated |
-| 3 — Simulation and controls development | Create a simple rigid-body/motor model; estimate parameters; implement/document PID; compare predictions with measurements | Model and source under src/; parameter file; simulation cases; plots/reports; traceability | Model limits documented; controller passes approved simulation checks; control logic reviewed |
+| 3 — Simulation and controls development | Create a modular propulsion/rigid-body/controller scaffold; establish coordinate/API contract; add repeatable simulations and plots; validate against supplied reference data; later compare against physical measurements | MATLAB source under Simulation/MATLAB/; centralized config; unit tests; scenario plots/logs; assumptions and traceability | MATLAB suite and scenarios run; model limits documented; controller passes reviewed simulation checks; measured calibration is separate and requires physical data |
 | 4 — Fabrication and props-off integration | Print and inspect structure; assemble without props; validate polarity, radio, sensor, motor mapping, arming/disarming, failsafe | As-built record; inspection sheet; wiring photos; configuration backup; test records | Applicable bench checks pass; no open critical discrepancy; test lead approves next powered step |
 | 5 — Ground/propulsion characterization | Conduct approved motor/propulsion checks with suitable secure equipment; record thrust/current/voltage/temperature; evaluate vibration and joints | Data under data/; procedures/results under reports/; updated model and mass properties | Measured margin meets approved requirements; structure/electrical system acceptable for flight review |
 | 6 — Flight readiness and initial flight | Review configuration, site, weather, operating rules, pilot/observer duties, emergency actions, and criteria; conduct incremental controlled flights | Readiness record; flight log; raw data; discrepancy list; post-flight inspection | Requirements passed or dispositioned; no unresolved safety-critical discrepancy; explicit flight approval |
@@ -33,7 +33,7 @@ Progress through reviewable gates. Each phase produces a controlled configuratio
               -> propulsion/structural evidence
                 -> flight-readiness review -> baseline flight
 
-Simulation/model work can proceed in parallel after architecture and the measurement plan are stable. Custom PID flight use is a separate branch after simulation, bench/HIL, and a dedicated readiness review.
+Simulation/model work can proceed in parallel after architecture and the measurement plan are stable. The initial scaffold is present in `Simulation/MATLAB/`, but MATLAB/Octave was unavailable in the implementation environment and no tests or scenarios have been executed. Custom PID flight use is a separate branch after simulation, bench/HIL, and a dedicated readiness review.
 
 ## 4. Deliverable and configuration management
 

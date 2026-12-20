@@ -1,0 +1,80 @@
+function cfg = default_config()
+%DEFAULT_CONFIG Central preliminary assumptions for PP Drone simulation.
+% Simulation-only starting point. Replace assumptions with measured aircraft
+% properties and matched propulsion data before treating predictions as useful.
+
+cfg.env.gravity_mps2 = 9.81;                    % Assumed standard gravity
+cfg.env.air_density_kgpm3 = 1.225;             % User-specified sea-level value
+cfg.env.world_frame = 'ENU';
+cfg.env.body_frame = 'FRD';
+
+cfg.vehicle.mass_kg = 0.350;                    % User brief provisional mass
+cfg.vehicle.inertia_kgm2 = diag([5e-4,5e-4,8e-4]); % Assumed, unmeasured
+cfg.vehicle.linear_drag_N_per_mps = [0.08;0.08;0.12]; % Assumed isotropic-ish
+cfg.vehicle.angular_damping_Nm_per_radps = [2e-4;2e-4;3e-4]; % Assumed
+cfg.vehicle.center_of_gravity_body_m = [0;0;0];
+
+cfg.geometry.arm_length_m = 0.064;              % Rev A center-to-motor estimate
+cfg.geometry.prop_diameter_m = 0.0765;           % Gemfan 3016 nominal diameter
+a = cfg.geometry.arm_length_m/sqrt(2);
+cfg.geometry.motor_positions_body_m = [a,-a,-a,a; -a,a,a,-a; 0,0,0,0];
+cfg.geometry.motor_order = {'FL','FR','RR','RL'};
+cfg.geometry.rotor_spin_sign = [1;-1;1;-1];     % Convention requires sign review
+
+% Dataset is measured on 1606 3900KV + Gemfan 3016-3 at 4S/14.8 V.
+% It is NOT measured on the proposed 1404 3000KV / 3S aircraft.
+data = readmatrix(fullfile(fileparts(fileparts(mfilename('fullpath'))), ...
+    'data','propulsion_reference_4s.csv'));
+cfg.propulsion.throttle_percent = data(:,1);
+cfg.propulsion.rpm = data(:,2);
+cfg.propulsion.thrust_N = data(:,3) .* 9.80665 ./ 1000; % gram-force to N
+cfg.propulsion.current_A = data(:,4);
+cfg.propulsion.reference_voltage_V = 14.8;
+cfg.propulsion.k_yaw_moment_per_thrust_m = 0.006; % Assumed; measure/identify
+cfg.propulsion.dataset_status = 'empirical reference: 1606 3900KV, 4S, 14.8 V';
+cfg.propulsion.aircraft_hardware_validated = false;
+
+cfg.motor_dynamics.tau_s = 0.04;                % Assumed first-order RPM lag
+
+cfg.controller.inner_rate_hz = 250;
+cfg.controller.attitude_rate_hz = 50;
+cfg.controller.altitude_rate_hz = 50;
+cfg.controller.rate_roll = struct('kp',0.0015,'ki',0.0005,'kd',0.00002, ...
+    'integral_limit',0.15,'derivative_tau_s',0.02,'output_limit',0.25);
+cfg.controller.rate_pitch = cfg.controller.rate_roll;
+cfg.controller.rate_yaw = struct('kp',0.001,'ki',0.0002,'kd',0, ...
+    'integral_limit',0.10,'derivative_tau_s',0.02,'output_limit',0.20);
+cfg.controller.attitude_roll = struct('kp',4.0,'ki',0.0,'kd',0, ...
+    'integral_limit',0.2,'derivative_tau_s',0.02,'output_limit',2.0);
+cfg.controller.attitude_pitch = cfg.controller.attitude_roll;
+cfg.controller.attitude_yaw = struct('kp',2.0,'ki',0.0,'kd',0, ...
+    'integral_limit',0.2,'derivative_tau_s',0.02,'output_limit',1.0);
+cfg.controller.altitude = struct('kp',2.0,'ki',0.5,'kd',0.8, ...
+    'integral_limit',0.5,'derivative_tau_s',0.15,'output_limit',0.35);
+cfg.controller.position_kp = [1.0;1.0];         % P-D accel command tuning starter
+cfg.controller.position_kd = [1.4;1.4];
+cfg.controller.max_horizontal_accel_mps2 = 2.0;
+cfg.controller.max_tilt_rad = deg2rad(15);
+cfg.controller.max_rate_radps = [3.0;3.0;2.0];
+cfg.controller.hover_command = 0.43;             % Rough from 350g / 4S reference table
+cfg.controller.antiwindup_gain = 0.5;
+% Mixer produces [FL;FR;RR;RL]. Roll: -yT; pitch: xT; yaw:
+% -spin_sign*Q. These signs are provisional and must be bench/log verified.
+cfg.controller.mixer_matrix = [1, 1, 1,-1; ...
+                               1,-1, 1, 1; ...
+                               1,-1,-1,-1; ...
+                               1, 1,-1, 1];
+cfg.controller.command_min = 0;
+cfg.controller.command_max = 1;
+cfg.controller.motor_slew_limit_per_s = Inf;    % Placeholder, not validated
+
+cfg.simulation.dt_s = 0.002;                    % 500 Hz numerical step
+cfg.simulation.duration_s = 10;
+cfg.simulation.initial_position_m = [0;0;0];
+cfg.simulation.initial_velocity_mps = [0;0;0];
+cfg.simulation.initial_q_wxyz = [1;0;0;0];
+cfg.simulation.initial_omega_body_radps = [0;0;0];
+cfg.simulation.initial_motor_rpm = zeros(4,1);
+cfg.simulation.battery_voltage_V = 14.8;         % Reference propulsion case
+
+end
