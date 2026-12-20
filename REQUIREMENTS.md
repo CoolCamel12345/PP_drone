@@ -84,11 +84,11 @@ Verification methods: **I** inspection, **A** analysis, **D** demonstration, **T
 
 | ID | Requirement | Verification | Basis / status |
 |---|---|---|---|
-| CST-001 | Total first-prototype project spend shall target no more than **$300**, including required aircraft electronics, transmitter, battery, charger, shipping, and tax. | I, A | Mission and user target; candidate BOM is $255.88 before shipping/tax and remains at risk |
+| CST-001 | Total first-prototype project spend shall target no more than **$300**, including required aircraft electronics, transmitter, battery, charger, shipping, and tax. | I, A | Mission and user target; prior candidate BOM estimate $255.88 and provisional updated subtotal $263.56 are both before shipping/tax and remain at risk |
 | CST-002 | Cost tracking shall distinguish quoted/observed price, shipping/tax, purchased cost, and excluded items. | I | Budget control |
 | SCH-001 | Initial development shall target completion within **1–3 months**, subject to parts availability, review decisions, and test access. | I | Mission; planning target |
 
-The current candidate BOM is **$255.88 before shipping and tax**, including a $15 fastener/strap allowance and one spare prop set. It excludes tools, optional test equipment, replacement parts beyond that prop set, and shipping/tax. CST-001 is not yet demonstrated.
+The prior candidate BOM estimate is **$255.88 before shipping and tax**, including a $15 fastener/strap allowance and one spare prop set. A provisional update using the current displayed iFlight motor unit price is **$263.56**, before shipping/tax and pending confirmation of the exact 3000KV variant. The estimate excludes tools, optional test equipment, replacement parts beyond that prop set, and shipping/tax. CST-001 is not yet demonstrated.
 
 ## 9. Regulatory and standards context
 

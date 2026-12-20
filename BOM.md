@@ -21,7 +21,11 @@ This BOM supports the compact 3-inch, 3S, open-prop quadcopter concept. BETAFPV 
 | Printed frame | 1 set | Existing [OpenSCAD concept](outputs/quad_rev_a.scad); filament supplied by user | $0 assumed | Current CAD: two 58 × 58 × 3 mm plates and four nominal arms, 128 mm diagonal motor-center spacing | CAD is preliminary and dimensions are not hardware-verified. Material, infill, perimeters, orientation, and final print mass are TBD. |
 | Frame fasteners, battery straps, wire protection | 1 lot | [Example M2/M3 assortment](https://www.amazon.com/s?k=M2+M3+drone+frame+screw+assortment) | $15 allowance | Select lengths after measuring actual printed joint stack and motor base | Allowance only, not an exact selected kit. Use motor-screw length that cannot contact windings; add battery restraint and abrasion protection. Kit may include unsuitable lengths/materials. |
 
-**Candidate total:** **$256.88** before shipping/tax, using 4 motors, 2 prop packs, one battery, one transmitter, two cells, charger, and a $15 hardware allowance. This leaves **$43.12** against the $300 target before delivery/tax and any added equipment. The margin is narrow; consolidate orders and refresh delivered prices before checkout. No purchases are authorized or recorded by this document.
+**Candidate total:** **$255.88** before shipping/tax, using 4 motors, 2 prop packs, one battery, one transmitter, two cells, charger, and a $15 hardware allowance. This leaves **$44.12** against the $300 target before delivery/tax and any added equipment. The margin is narrow; consolidate orders and refresh delivered prices before checkout. No purchases are authorized or recorded by this document.
+
+This total retains the prior **$14.07/motor** price snapshot. A later official-store page check displays $15.99 per motor, but the 3000KV variant price and availability still need confirmation; see [the motor trade study](reports/MOTOR_TRADE_0702_1404.md) for the provisional updated subtotal.
+
+A motor-class comparison of the BETAFPV 0702 II 30000KV Amazon candidate and iFlight XING2 1404 3000KV is recorded in [MOTOR_TRADE_0702_1404.md](reports/MOTOR_TRADE_0702_1404.md). The 0702 is not compatible with this 3-inch, 3S candidate architecture; XING2 remains a candidate pending exact prop retention and propulsion-margin closure.
 
 ## Mass estimate
 

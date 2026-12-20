@@ -16,6 +16,7 @@ PP Drone is an educational first-quadcopter project supporting a longer-term eVT
 - Preliminary hardware candidate BOM, dimensional gap list, and first mass estimate are documented in `BOM.md`; hardware choices remain candidates.
 - MATLAB scaffold exists under `Simulation/MATLAB/`: shared interface contract, centralized config, 4S reference data, empirical interpolation/motor lag, 6-DOF RHS, cascaded PID, integrated scenario driver, plots/animation, README, and MATLAB unit tests. MATLAB R2026b Desktop test run completed 2026-12-20: 14 passed, 0 failed.
 - Improved altitude simulation tuning: reference-curve hover feed-forward and revised altitude gains settle by 20 s in a 1 m step test, then remain between 1.003 m and 1.018 m through 50 s; final vertical speed is about 0.0002 m/s. This is internal consistency only, not hardware performance.
+- Completed motor trade study: BETAFPV 0702 II 30000KV is a 1S micro-whoop motor and does not fit the current 3-inch/3S propulsion, mount, or estimated-mass envelope. Keep iFlight XING2 1404 3000KV as a candidate, pending exact propeller retention and matched 3S performance evidence. See `reports/MOTOR_TRADE_0702_1404.md`.
 - The propulsion test data is clearly scoped to a 1606 3900 KV + Gemfan 3016-3 + 4S 14.8 V reference configuration. It is not validation of the current candidate aircraft (1404 3000 KV + 3S).
 - Subagent task assignments and findings are recorded below. All four launched agents completed their assigned modules; no agents are currently active.
 - No physical hardware or motor-control interface is connected to simulation code.
@@ -25,7 +26,8 @@ PP Drone is an educational first-quadcopter project supporting a longer-term eVT
 | Task | Assigned agent | Status | Dependencies | Expected deliverable |
 |---|---|---|---|---|
 | Lead integration review: configuration, state/log API, test coverage, docs | Codex (lead) | In progress | Component modules delivered | Coherent simulation package and documented limitations |
-| Run and inspect seven repeatable scenarios | Codex (lead) | Not started | MATLAB Desktop; test suite passes | Scenario plots and stability/response observations, clearly labeled as simulation |
+| Run and inspect seven repeatable scenarios | Codex (lead) | Not started | MATLAB Desktop; test suite passes | Scenario plots and response observations, clearly labeled as simulation |
+| Close propulsion candidate interfaces and exact-pair performance evidence | None | Not started | Select/obtain motor and prop sample; appropriate test equipment | Retention fit, thrust/current/temperature results for exact 3S pairing |
 | Calibrate model against physical PP Drone data | None | Not started | Hardware build, safe test data, selected matched propulsion | Measured parameters and simulation residual report |
 
 ## Agent Overview

@@ -87,7 +87,7 @@ No step implies custom code is flight-ready. See [REQUIREMENTS.md](REQUIREMENTS.
 
 ## 8. Candidate BOM and rationale
 
-The itemized candidate BOM, order links, pricing snapshot, package dimensions, mass estimate, and interface actions are maintained in [BOM.md](BOM.md). The current estimate is $255.88 before shipping/tax, with a narrow $43.12 remaining under the $300 target. This is not a checkout-ready or procurement-approved cart.
+The itemized candidate BOM, order links, pricing snapshot, package dimensions, mass estimate, and interface actions are maintained in [BOM.md](BOM.md). The earlier estimate is $255.88 before shipping/tax, with a provisional current-price subtotal of $263.56 if the displayed iFlight 1404 unit price applies to the 3000KV variant. Both leave limited room for delivery/tax; neither is a checkout-ready or procurement-approved cart.
 
 | Item | Candidate | Research snapshot | Rationale and open issue |
 |---|---|---:|---|
@@ -98,7 +98,7 @@ The itemized candidate BOM, order links, pricing snapshot, package dimensions, m
 | Transmitter | RadioMaster Pocket ELRS FCC | $71.50 | Fits onboard ELRS concept; cells separate. Confirm region, RF module, and firmware compatibility. |
 | Transmitter cells | Two RadioMaster 18650 cells | $11.99 | Included because no transmitter is owned. Verify radio cell chemistry and charging guidance. |
 | Charger | SkyRC e3S | $22.65 | 2S/3S LiPo-compatible balance charger candidate. Confirm exact unit and follow manufacturer instructions. |
-| **Subtotal** | **Before shipping/tax** | **$255.88 incl. hardware allowance** | Leaves $43.12 for delivery/tax and omissions; delivered budget not closed. |
+| **Subtotal** | **Before shipping/tax** | **$255.88 prior snapshot; $263.56 provisional current-price update** | Leaves $36.44 at provisional price for delivery/tax and omissions; delivered budget not closed. |
 
 Price and design source links and dimensions are listed in [BOM.md](BOM.md). Price/stock snapshot checked 2026-12-20; verify before procurement.
 
