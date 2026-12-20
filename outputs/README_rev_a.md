@@ -13,11 +13,11 @@
 - RadioMaster Pocket ELRS FCC with two 18650 cells.
 - SkyRC e3S balance charger for 2S/3S packs.
 
-Prices and stock are a research snapshot, before taxes and shipping. Estimated parts subtotal is $270.36: FC $54.99, four motors $87.96, radio $71.50, two radio cells $11.99, battery $15.49, charger $22.65, two prop sets $5.78. The controller product page and receiver setup article disagree about the default ELRS firmware version; check the installed revision and match transmitter/receiver firmware before binding. The motor/prop combination still needs a thrust/current check; the published motor data does not establish performance for this exact 3S prop.
+See [BOM.md](../BOM.md) for current order links, price snapshot, published package dimensions, and mass estimate. Candidate subtotal is $255.88 before shipping/tax, including a $15 hardware allowance. Confirm the FC/receiver revision and firmware before binding. The motor/prop attachment interface and exact-combination thrust/current/thermal performance remain unverified.
 
 ## CAD assumptions
 
-128 mm diagonal motor spacing, 58 mm two-plate center, four replaceable arms, 26 mm AIO mounting pattern, 9 x 9 mm M2 motor mounting pattern, 3-inch prop envelopes, and a 63 x 30 x 16 mm battery packaging volume. Fastener engagement, board orientation, prop clearance, stiffness, impact resistance and vibration remain to be checked against physical parts. PLA geometry is for fit and bench development; it is not flight-qualified.
+128 mm diagonal motor spacing, 58 mm two-plate center, four replaceable arms, 26 mm AIO mounting pattern, 9 x 9 mm M2 motor mounting pattern, 3-inch prop envelopes, and a 63 x 30 x 16 mm battery packaging volume. The candidate battery is listed as 64 x 28 x 20 mm, so the CAD pack envelope is not a fit. Fastener engagement, board outline/orientation, prop clearance, stiffness, impact resistance and vibration remain to be checked against actual hardware. PLA geometry is for fit and bench development; it is not flight-qualified.
 
 ## Wiring boundary
 

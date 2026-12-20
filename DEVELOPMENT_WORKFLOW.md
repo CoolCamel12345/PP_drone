@@ -152,6 +152,7 @@ Keep project records consistent and cross-linked:
 - [MISSION.md](MISSION.md) — project mission and objectives.
 - [AGENTS.md](AGENTS.md) — AI operating instructions.
 - [DEVELOPMENT_WORKFLOW.md](DEVELOPMENT_WORKFLOW.md) — this engineering process.
+- [PROJECT_STATUS.md](PROJECT_STATUS.md) — concise current phase, completed work, active assignments, blockers, and next priorities; update after substantial work sessions.
 - [REQUIREMENTS.md](REQUIREMENTS.md) — measurable requirements and verification methods.
 - [ARCHITECTURE.md](ARCHITECTURE.md) — system architecture and interfaces.
 - [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) — decisions, alternatives, and rationale.

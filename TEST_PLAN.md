@@ -1,8 +1,8 @@
 # Verification and Test Plan — PP Drone
 
 **Document ID:** PPDR-VTP-001
-**Revision:** 0
-**Status:** Draft for project-lead approval
+**Revision:** 1
+**Status:** Hover targets and staged controls approach approved by project lead 2026-12-20; procedures and other acceptance criteria remain draft
 **Related:** [REQUIREMENTS.md](REQUIREMENTS.md), [ARCHITECTURE.md](ARCHITECTURE.md), [PLAN.md](PLAN.md)
 
 ## 1. Purpose
@@ -46,7 +46,8 @@ Betaflight’s published safety guidance recommends removing propellers for setu
 | V-010 Model and PID simulation | SW-001, SW-003–005 | Run documented cases for hover equilibrium, bounded attitude commands, disturbances, saturation, and parameter variations; compare with credible measurements | Approved stability/performance metrics pass and are traceable to plots/logs; metrics and uncertainty bounds TBD before execution |
 | V-011 Props-off controller bench/HIL | SW-001–003, SW-006 | Run custom-control build on approved target/HIL path; check bounded outputs and failsafe with props removed | No unintended arming/output, numerical instability, unbounded command, or unexplained reset; criteria tailored to selected controller |
 | V-012 Flight readiness review | Applicable requirements | Review configuration, records, anomalies, roles, site, weather, rules, battery, prop installation, controls, failsafe, emergency plan | Written go/no-go; critical requirements pass or are dispositioned; project lead authorizes flight |
-| V-013 Baseline hover/flight | SYS-001–003, SYS-006, PERF-001–004 | Incremental pilot-controlled flight in approved conditions; log duration, configuration, observations, and available telemetry/video | At least 180 s continuous controlled hover/flight with no uncontrolled oscillation, unintended disarm, or control loss. Hover envelope must be approved first; otherwise characterization only |
+| V-013 Baseline hover/flight | SYS-001–003, SYS-006, PERF-001–005 | After flight-readiness review, perform incremental pilot-controlled flight indoors under low-disturbance conditions; record duration, configuration, altitude, attitude, position, battery, observations, and available telemetry/video | For the acceptance demonstration: target altitude 1.0 m for at least 30 s; altitude ±0.25 m; roll/pitch ±5°; position within 1 m radius; no sustained oscillation or loss of control. Measurement instrumentation and site boundary must be defined before test. |
+| V-013A Attitude recovery | PERF-003 | Apply the approved, repeatable small disturbance during an otherwise controlled hover and record attitude response | Return to within ±2° roll/pitch in ≤2 s, with no sustained oscillation or loss of control. Disturbance magnitude/method and measurement uncertainty must be defined before execution. |
 | V-014 Custom PID flight demonstration | SW-001–006 | Only after separate control readiness review, conduct controlled incremental flight with documented software/configuration and abort plan | Approved custom-PID metrics pass with reproducible evidence. This draft does not authorize this test |
 
 ## 5. Flight-test progression
@@ -56,8 +57,8 @@ Betaflight’s published safety guidance recommends removing propellers for setu
 3. Conduct readiness review; define initial low-risk flight envelope and acceptance criteria.
 4. Install correct propellers only for approved flight; inspect orientation and retention before arming.
 5. Begin with the shortest controlled checkout needed to confirm attitude response and command direction. Land and inspect before increasing duration or maneuvering.
-6. Extend toward the 180-second target only after an uneventful sortie and acceptable battery/temperature/current observations.
-7. Keep custom PID testing separate from commercial-baseline tests unless the control trade explicitly selects and verifies custom code for the first aircraft.
+6. Extend the baseline sortie to the approved 30-second hover criteria only after an uneventful checkout and acceptable battery/temperature/current observations.
+7. Keep all first flights on established commercial firmware. Custom PID development proceeds first in model/simulation, then offline against recorded sensor data, then through approved HIL or appropriately safeguarded restrained testing. Do not enable custom control in flight until staged verification, independent safety checks, and a separate approval/readiness review are complete; retain a tested commercial-firmware fallback.
 
 ## 6. Abort and stop criteria
 

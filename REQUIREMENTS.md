@@ -1,8 +1,8 @@
 # System Requirements — PP Drone
 
 **Document ID:** PPDR-REQ-001
-**Revision:** 0 (initial baseline proposal)
-**Status:** Draft for project-lead approval
+**Revision:** 1 (approved performance and controls baseline; other items remain open)
+**Status:** Project-lead approved for initial hover and controls objectives, 2026-12-20; design baseline remains open
 **Parent:** [MISSION.md](MISSION.md)
 
 ## 1. Purpose and scope
@@ -13,7 +13,7 @@ The project is an educational prototype, not a production aircraft or an airwort
 
 ## 2. Baseline and conventions
 
-The current concept is a manually piloted, four-motor quadcopter with open propellers, commercially available electronics, and primarily 3D-printed PLA structure. Initial operation is intended to be visual line of sight in an appropriate outdoor area. Current CAD and component choices are concepts, not released designs.
+The current concept is a manually piloted, four-motor quadcopter with open propellers, commercially available electronics, and primarily 3D-printed PLA structure. Initial test conditions are indoors with low disturbance and no strong wind. Current CAD and component choices are concepts, not released designs.
 
 Verification methods: **I** inspection, **A** analysis, **D** demonstration, **T** test. Requirements shall be traceable to evidence in [TEST_PLAN.md](TEST_PLAN.md).
 
@@ -34,13 +34,14 @@ Verification methods: **I** inspection, **A** analysis, **D** demonstration, **T
 
 | ID | Requirement | Verification | Basis / status |
 |---|---|---|---|
-| PERF-001 | The baseline aircraft shall achieve a continuous controlled hover/flight interval of at least **180 seconds** on one battery under approved test conditions. | T | User-selected target; provisional until conditions and hover definition are approved |
-| PERF-002 | The aircraft shall demonstrate stable, pilot-controlled hover without uncontrolled oscillation, unintended disarm, or loss of control during PERF-001. | T, D | Mission; quantitative attitude/position bounds TBD |
-| PERF-003 | The aircraft shall demonstrate commanded roll, pitch, yaw, climb, descent, and lateral/longitudinal translation in a controlled flight test. | D, T | Mission |
-| PERF-004 | Performance shall be characterized using recorded observations and, where supported, flight telemetry. At minimum, record configuration, battery condition, test conditions, and flight duration. | I, T | Mission; logging capability TBD |
-| PERF-005 | Motor/propeller selection shall provide adequate thrust, current, and thermal margin for approved takeoff mass and battery voltage. Numerical margins are TBD until mass and propulsion data are available. | A, T | Safety and feasibility; candidate pairing unverified |
+| PERF-001 | The baseline aircraft shall maintain controlled hover at a target altitude of **1.0 m for at least 30 seconds** on one battery in an indoor, low-disturbance environment without strong winds. | T | Project-lead approved, 2026-12-20 |
+| PERF-002 | During PERF-001, altitude shall remain within **±0.25 m** of target, roll and pitch within **±5°** of level, and position drift within a **1 m radius** of the hover start point. | T | Initial acceptance criteria approved by project lead, 2026-12-20; measurement method to be selected |
+| PERF-003 | Following a defined small disturbance, roll and pitch shall return to within **±2°** of level within **2 seconds**, with no sustained oscillation or loss of control. | T | Initial acceptance criteria approved by project lead, 2026-12-20; disturbance magnitude and method remain TBD |
+| PERF-004 | The aircraft shall demonstrate commanded roll, pitch, yaw, climb, descent, and lateral/longitudinal translation in a controlled flight test. | D, T | Mission |
+| PERF-005 | Performance shall be characterized using recorded observations and, where supported, flight telemetry. At minimum, record configuration, battery condition, test conditions, and flight duration. | I, T | Mission; logging capability TBD |
+| PERF-006 | Motor/propeller selection shall provide adequate thrust, current, and thermal margin for approved takeoff mass and battery voltage. Numerical margins are TBD until mass and propulsion data are available. | A, T | Safety and feasibility; candidate pairing unverified |
 
-**Hover definition to approve:** The mission specifies stable hover but no altitude or position tolerance. Before verification, define a measurable envelope consistent with the selected pilot mode and instrumentation. Do not imply GPS position hold; the current candidate has no GPS.
+**Measurement note:** The current candidate has no GPS position hold. Select an indoor altitude/position measurement method and quantify the PERF-003 disturbance before execution; user approval of the target values does not establish a measurement method. Do not claim the criteria have been demonstrated until objective evidence exists.
 
 ## 5. Physical and mechanical requirements
 
@@ -72,8 +73,8 @@ Verification methods: **I** inspection, **A** analysis, **D** demonstration, **T
 
 | ID | Requirement | Verification | Basis / status |
 |---|---|---|---|
-| SW-001 | The project shall develop and document a custom PID-based attitude-stabilization implementation. | I, A, T | Mission success criterion |
-| SW-002 | Before custom control code is used for flight, it shall be verified in simulation and through a staged bench process with propellers removed; flight use requires an approved readiness review. | I, A, T, review | Safety-derived development gate |
+| SW-001 | The project shall develop and document custom roll/pitch PID controllers in MATLAB or Python, model rotational dynamics, tune gains in simulation, and compare simulated response with logged flight data. | I, A, T | Project-lead approved development sequence, 2026-12-20 |
+| SW-002 | First flight shall use established commercial flight-controller firmware. Custom control shall progress through offline recorded-sensor-data testing, then HIL or appropriately safeguarded restrained testing; flight use requires staged verification, independent safety checks, separate project-lead readiness approval, and a tested commercial-firmware fallback. | I, A, T, review | Project-lead approved sequence; does not authorize custom-control flight |
 | SW-003 | Software architecture shall separate sensor acquisition, attitude estimation, control law, motor mixing/output, configuration, and logging sufficiently to support analysis and iteration. | I, A | Mission modularity and learning |
 | SW-004 | The model shall represent motor response, thrust, and rigid-body rotational dynamics at a level appropriate to available data. Assumptions and parameter sources shall be recorded. | I, A, T | Mission simulation objective |
 | SW-005 | Simulation outputs shall be compared with experimental measurements; significant discrepancies shall be documented and used to update the model or explain its limits. | A, T | Mission |
@@ -83,11 +84,11 @@ Verification methods: **I** inspection, **A** analysis, **D** demonstration, **T
 
 | ID | Requirement | Verification | Basis / status |
 |---|---|---|---|
-| CST-001 | Total first-prototype project spend shall target no more than **$300**, including required aircraft electronics, transmitter, battery, charger, shipping, and tax. | I, A | Mission and user target; at risk |
+| CST-001 | Total first-prototype project spend shall target no more than **$300**, including required aircraft electronics, transmitter, battery, charger, shipping, and tax. | I, A | Mission and user target; candidate BOM is $255.88 before shipping/tax and remains at risk |
 | CST-002 | Cost tracking shall distinguish quoted/observed price, shipping/tax, purchased cost, and excluded items. | I | Budget control |
 | SCH-001 | Initial development shall target completion within **1–3 months**, subject to parts availability, review decisions, and test access. | I | Mission; planning target |
 
-The current researched parts subtotal is approximately **$270.36 before shipping and tax** and excludes tools, replacement parts, consumables, and test equipment. CST-001 is not yet demonstrated.
+The current candidate BOM is **$255.88 before shipping and tax**, including a $15 fastener/strap allowance and one spare prop set. It excludes tools, optional test equipment, replacement parts beyond that prop set, and shipping/tax. CST-001 is not yet demonstrated.
 
 ## 9. Regulatory and standards context
 
@@ -97,18 +98,17 @@ ASTM F2910-22 (small UAS design, construction, and test) and ASTM F3002-22 (smal
 
 ## 10. Open items
 
-1. Approve the 180-second target and define test conditions.
-2. Define objective hover stability limits and available instrumentation.
-3. Decide whether first flight uses commercial firmware and define a safe custom-PID integration path.
-4. Confirm component revisions, motor/prop fit, thrust/current/thermal margin.
-5. Establish approved takeoff mass, CG range, frame load cases, and structural factors.
-6. Confirm complete budget including tax, shipping, tools/consumables, spares, and test equipment.
-7. Define operating site, purpose, and applicable operating rules.
+1. Select instrumentation for indoor altitude and position measurement and define the “small disturbance” for PERF-003.
+2. Confirm exact component revisions and close motor/prop interface and thrust/current/thermal margin.
+3. Establish measured takeoff mass, CG range, frame load cases, and structural acceptance evidence.
+4. Confirm complete delivered budget including tax, shipping, and any missing setup/consumable items.
+5. Define the indoor site, controlled test boundary, and applicable operating rules before flight.
 
 ## 11. References
 
 - [MISSION.md](MISSION.md), project mission and objectives.
 - NASA, [Systems Engineering Handbook](https://www.nasa.gov/reference/systems-engineering-handbook/).
+- Candidate parts and dimension records: [BOM.md](BOM.md).
 - ASTM F2910-22, [Standard Specification for Design and Construction of a Small Unmanned Aircraft System](https://store.astm.org/f2910-22.html).
 - ASTM F3002-22, [Standard Specification for Design of the Command and Control System for Small Unmanned Aircraft Systems](https://store.astm.org/f3002-22.html).
 - [49 U.S.C. § 44809](https://uscode.house.gov/uscode/text/49/44809), exception for limited recreational operations.

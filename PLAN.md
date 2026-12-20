@@ -1,8 +1,8 @@
 # Development Plan — PP Drone
 
 **Document ID:** PPDR-PLAN-001
-**Revision:** 0
-**Status:** AI-proposed plan for project-lead review
+**Revision:** 1
+**Status:** AI-proposed plan; project lead approved the 30 s indoor hover target and staged controls sequence on 2026-12-20
 **Target duration:** 1–3 months, subject to parts, test access, and review decisions
 **Related:** [MISSION.md](MISSION.md), [REQUIREMENTS.md](REQUIREMENTS.md), [TEST_PLAN.md](TEST_PLAN.md)
 
@@ -14,8 +14,8 @@ Progress through reviewable gates. Each phase produces a controlled configuratio
 
 | Phase | Work | Required outputs | Exit gate / dependency |
 |---|---|---|---|
-| 0 — Mission and requirements baseline | Resolve scope, 3-minute target, budget definition, operating concept, custom-PID success criterion, safety boundary, and open approvals | Approved REQUIREMENTS.md; initial hazard/risk list; requirement-to-verification map | Project lead approves scope and measurable acceptance values |
-| 1 — Component and architecture trade | Confirm component revisions, compare 3-inch vs larger propulsion class, estimate delivered cost, verify controller/custom-code options, map interfaces | Approved architecture; data sheets/manuals; updated BOM and cost roll-up; interface map; decision records | Propulsion feasibility and custom-control route credible; no unresolved critical interface |
+| 0 — Mission and requirements baseline | Approved scope and initial 30 s indoor hover criteria are recorded; close disturbance definition, measurement method, and remaining non-performance requirements | Updated REQUIREMENTS.md; requirement-to-verification map; initial risk review | Project lead reviews remaining open criteria and baseline; no design freeze implied |
+| 1 — Component and architecture trade | Confirm component revisions, compare propulsion options, estimate delivered cost, close controller/custom-code options, map interfaces | Reviewed BOM and cost roll-up; dimensioned interfaces; decision records | Propulsion feasibility and custom-control route credible; no unresolved critical interface |
 | 2 — Airframe concept and detailed design | Establish load paths, motor/FC/battery interfaces, arm joint, print orientation, fasteners, clearances, mass/CG estimate, service procedure | Parametric CAD; part drawings/dimensions; preliminary structural calculations; assembly notes; design review | CAD review closes fit/clearance and critical dimension questions; assumptions stated |
 | 3 — Simulation and controls development | Create a simple rigid-body/motor model; estimate parameters; implement/document PID; compare predictions with measurements | Model and source under src/; parameter file; simulation cases; plots/reports; traceability | Model limits documented; controller passes approved simulation checks; control logic reviewed |
 | 4 — Fabrication and props-off integration | Print and inspect structure; assemble without props; validate polarity, radio, sensor, motor mapping, arming/disarming, failsafe | As-built record; inspection sheet; wiring photos; configuration backup; test records | Applicable bench checks pass; no open critical discrepancy; test lead approves next powered step |
@@ -25,8 +25,8 @@ Progress through reviewable gates. Each phase produces a controlled configuratio
 
 ## 3. Dependencies and critical path
 
-    Mission approval
-      -> measurable requirements and risk review
+    Approved hover/control objectives
+      -> remaining measurement and risk details
         -> propulsion/controller trade and physical measurements
           -> airframe CAD and interface freeze
             -> fabricate and props-off integration

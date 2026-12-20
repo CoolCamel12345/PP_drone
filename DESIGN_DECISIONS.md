@@ -1,8 +1,8 @@
 # Design Decision Record — PP Drone
 
 **Document ID:** PPDR-DD-001
-**Revision:** 0
-**Status:** Collaborative draft; entries marked Proposed are not approvals
+**Revision:** 1
+**Status:** Collaborative draft; project-lead approvals are identified per entry
 **Decision owner:** Project lead (Warren Schindler)
 **Related:** [MISSION.md](MISSION.md), [REQUIREMENTS.md](REQUIREMENTS.md), [ARCHITECTURE.md](ARCHITECTURE.md)
 
@@ -55,43 +55,42 @@ This log records consequential choices, alternatives, rationale, assumptions, an
 - **Decision:** Investigate an integrated flight-controller/ESC/ELRS AIO with commercial motors, transmitter, battery, and charger.
 - **Rationale:** Integrated electronics reduce wiring volume and help keep the parts estimate within the $300 target. The user has no transmitter and asked that one be included.
 - **Candidates:** BETAFPV F4 2–3S 20A AIO FC V1; iFlight XING2 1404 3000KV motors; Gemfan 3016-3 props; RDQ 3S 650mAh XT30 pack; RadioMaster Pocket ELRS FCC with two 18650 cells; SkyRC e3S charger.
-- **Consequences:** Confirm exact board revision, ESC rating interpretation, electrical limits, prop/motor mounting fit, thrust/current margin, and receiver/transmitter firmware before procurement. Current subtotal is about $270.36 before shipping/tax and does not close the total-project budget.
+- **Consequences:** Confirm exact board revision, ESC rating interpretation, electrical limits, prop/motor mounting fit, thrust/current margin, and receiver/transmitter firmware before procurement. The current candidate BOM is $255.88 before shipping/tax including a $15 hardware allowance; total delivered cost remains open. See [BOM.md](BOM.md).
 
 ### DD-007 — Flight-control learning sequence
 
-- **Status:** Open decision requiring owner approval
-- **Decision under evaluation:** Use supported commercial firmware for initial aircraft checkout while developing the mission-required custom PID first in simulation and then through props-off bench/HIL testing. Authorize flight use only after a separate readiness review.
+- **Status:** Project-lead approved, 2026-12-20
+- **Decision:** Use established commercial firmware for baseline integration and first flight. Develop custom roll/pitch PID in MATLAB or Python, model rotational dynamics, tune in simulation, and compare against logged flight data. Integrate only after offline replay of recorded sensor data and a controlled HIL or appropriately safeguarded restrained-testing stage. Enable custom control in flight only after staged verification and independent safety checks; retain a tested commercial-firmware fallback.
 - **Rationale:** The mission requires custom PID development, while first flight should remain simple and supported. Separating baseline integration from controller research avoids treating unvalidated code as flight-ready.
 - **Alternatives:** Custom PID on first flight; commercial firmware only; select a controller platform designed for custom firmware/HIL.
-- **Consequences:** Compatibility of the current AIO/firmware with custom control is unproven. Resolve source/build access, sensor and motor-output interfaces, debug capability, and rollback path.
+- **Consequences:** Compatibility of the current AIO/firmware with custom control is unproven. Resolve source/build access, sensor and motor-output interfaces, debug capability, and rollback path before selecting integration hardware. This approval defines the development sequence; it is not flight authorization for custom control.
 
-### DD-008 — First flight-duration target
+### DD-008 — Initial indoor hover target
 
-- **Status:** Provisional user target; convert to approved requirement
-- **Decision:** Target at least 3 minutes of continuous controlled hover/flight on one battery.
-- **Rationale:** This is the user’s selected initial flight-duration target.
-- **Consequences:** Define battery state, flight mode, pilot inputs, environment, and measurement method. Feasibility depends on verified mass and propulsion data.
+- **Status:** Project-lead approved, 2026-12-20
+- **Decision:** Demonstrate a stable hover at 1 m for at least 30 seconds indoors under low-disturbance conditions without strong winds. Initial limits: altitude ±0.25 m; roll/pitch ±5°; drift within a 1 m radius; after a defined small disturbance, return to within ±2° of level within 2 seconds; no sustained oscillation or loss of control.
+- **Rationale:** User selected a short, measurable first hover as the first-flight performance objective.
+- **Consequences:** Define instrumentation and disturbance magnitude/method before test. No GPS position hold is assumed. The target is approved, but not demonstrated.
 
 ### DD-009 — Budget ceiling
 
 - **Status:** Mission constraint; feasibility at risk
 - **Decision:** Target total project spend of $300.
 - **Rationale:** Mission and user-defined budget.
-- **Consequences:** Current $270.36 parts subtotal excludes tax, shipping, spares, tools, consumables, and test equipment. Update delivered-cost estimates before procurement.
+- **Consequences:** Candidate BOM is $255.88 before tax/shipping including a $15 fastener/strap allowance; total delivered cost remains open. Update estimate before procurement.
 
 ### DD-010 — Initial operating scope
 
-- **Status:** Proposed baseline
-- **Decision:** Start with manual visual-line-of-sight outdoor tests; no autonomous navigation, camera, GPS hold, or long-range capability in the initial baseline.
+- **Status:** Proposed baseline; initial acceptance test environment approved as indoor and low-disturbance
+- **Decision:** Begin with manual pilot control in an indoor, controlled, low-disturbance environment for the approved hover demonstration; no autonomous navigation, camera, GPS hold, or long-range capability in the initial baseline.
 - **Rationale:** Matches the initial learning scope and keeps interfaces limited.
 - **Consequences:** Select an appropriate legal and controlled test location; account for wind and lack of autonomous station-keeping. Applicable U.S. operating category depends on actual purpose and location.
 
 ## 3. Open decisions
 
-1. Define arm joint, fastener count, repair time target, and field-serviceability.
-2. Select the flight stack and custom PID deployment path.
-3. Confirm propulsion class and exact matched motor/prop/battery combination.
-4. Define mass, CG, durability/load factors, and structural acceptance criteria.
-5. Decide battery retention and future landing-gear interface.
-6. Establish budget treatment for tax, shipping, spares, tools, and test equipment.
-7. Define hover measurement envelope and flight-test site constraints.
+1. Define arm joint, fastener count, repair time target, and serviceability.
+2. Confirm propulsion class and exact matched motor/prop/battery combination, including physical prop retention and current margin.
+3. Define mass, CG, durability/load factors, and structural acceptance criteria.
+4. Decide battery retention and future landing-gear interface.
+5. Close total delivered budget and identify any missing setup equipment.
+6. Select indoor hover instrumentation and quantify the small-disturbance test method.
