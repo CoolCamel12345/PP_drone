@@ -40,12 +40,14 @@ verifyEqual(testCase,u,cfg.controller.hover_command*ones(4,1),'AbsTol',1e-12);
 verifyEqual(testCase,diag.rate_error_radps,zeros(3,1),'AbsTol',1e-12);
 end
 
-function testPositiveRollMix(testCase)
+function testNorthReferenceRollMix(testCase)
 cfg=ppdr.default_config(); s=level_state();
 ref=struct('position_m',[0;0.3;0],'yaw_rad',0);
 [u,~,~]=ppdr.controller_step(ref,s,struct(),cfg,cfg.simulation.dt_s);
-verifyGreaterThan(testCase,u(1),u(2));
-verifyGreaterThan(testCase,u(4),u(3));
+% North (+Y ENU) reference needs NEGATIVE roll (thrust toward north = body left),
+% so right-side motors (FR,RR) are raised: u(2)>u(1), u(3)>u(4).
+verifyGreaterThan(testCase,u(2),u(1));
+verifyGreaterThan(testCase,u(3),u(4));
 verifyGreaterThanOrEqual(testCase,min(u),0);
 verifyLessThanOrEqual(testCase,max(u),1);
 end

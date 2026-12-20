@@ -1,0 +1,4 @@
+Controller,Stable,RealPartsOfPoles_radps,LeastDamped_wn_radps,LeastDamped_zeta,Step_Ts2pct_s
+Gentle,1,-0.9 -3.8 -3.8 -15.6 -100.0 -200.9 ,4.9,0.78,2.14
+Baseline,1,-1.0 -6.2 -8.2 -8.2 -99.9 -201.5 ,11.6,0.71,1.10
+Aggressive,1,-1.0 -6.2 -6.2 -9.1 -99.6 -202.8 ,18.2,0.34,0.54

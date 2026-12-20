@@ -6,3 +6,7 @@ outputs/~*
 
 # KiCad local preferences
 outputs/*.kicad_prl
+
+# Obsidian and local Claude Code settings
+.obsidian/
+CLAUDE.local.md

@@ -17,7 +17,8 @@ cfg.vehicle.center_of_gravity_body_m = [0;0;0];
 cfg.geometry.arm_length_m = 0.064;              % Rev A center-to-motor estimate
 cfg.geometry.prop_diameter_m = 0.0765;           % Gemfan 3016 nominal diameter
 a = cfg.geometry.arm_length_m/sqrt(2);
-cfg.geometry.motor_positions_body_m = [a,-a,-a,a; -a,a,a,-a; 0,0,0,0];
+% FRD body (x forward, y right), order FL,FR,RR,RL: FL(+a,-a) FR(+a,+a) RR(-a,+a) RL(-a,-a).
+cfg.geometry.motor_positions_body_m = [a,a,-a,-a; -a,a,a,-a; 0,0,0,0];
 cfg.geometry.motor_order = {'FL','FR','RR','RL'};
 cfg.geometry.rotor_spin_sign = [1;-1;1;-1];     % Convention requires sign review
 
@@ -30,7 +31,7 @@ cfg.propulsion.rpm = data(:,2);
 cfg.propulsion.thrust_N = data(:,3) .* 9.80665 ./ 1000; % gram-force to N
 cfg.propulsion.current_A = data(:,4);
 cfg.propulsion.reference_voltage_V = 14.8;
-cfg.propulsion.k_yaw_moment_per_thrust_m = 0.006; % Assumed; measure/identify
+cfg.propulsion.yaw_moment_coefficient_m = 0.006; % Assumed; measure/identify
 cfg.propulsion.dataset_status = 'empirical reference: 1606 3900KV, 4S, 14.8 V';
 cfg.propulsion.aircraft_hardware_validated = false;
 

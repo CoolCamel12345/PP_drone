@@ -29,11 +29,14 @@ ze=reference.position_m(3)-pos(3);
 [alt,cs.altitude]=pid_altitude(c.altitude,ze,vel(3),cs.altitude,dt_s);
 collective=clamp(c.hover_command+alt,c.command_min,c.command_max);
 
-% Position P-D -> small-angle tilt setpoints (ENU x forward, y right).
+% Position P-D -> small-angle tilt setpoints (ENU x east, y north).
 pe=reference.position_m(:)-pos;
 accxy=c.position_kp.*pe(1:2)-c.position_kd.*vel(1:2);
 accxy=min(max(accxy,-c.max_horizontal_accel_mps2),c.max_horizontal_accel_mps2);
-att_ref=[accxy(2)/cfg.env.gravity_mps2; -accxy(1)/cfg.env.gravity_mps2; reference.yaw_rad];
+% Level FRD body: body right = ENU -Y (south), so +roll (right wing down) tilts
+% thrust toward -Y; a +Y (north) acceleration therefore needs NEGATIVE roll.
+% +pitch (nose up) tilts thrust aft (-X), so +X acceleration needs negative pitch.
+att_ref=[-accxy(2)/cfg.env.gravity_mps2; -accxy(1)/cfg.env.gravity_mps2; reference.yaw_rad];
 att_ref(1:2)=min(max(att_ref(1:2),-c.max_tilt_rad),c.max_tilt_rad);
 ae=att_ref-att; ae(3)=atan2(sin(ae(3)),cos(ae(3)));
 rate_ref=[c.attitude_roll.kp*ae(1); c.attitude_pitch.kp*ae(2); c.attitude_yaw.kp*ae(3)];

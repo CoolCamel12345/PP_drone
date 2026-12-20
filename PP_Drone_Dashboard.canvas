@@ -1,0 +1,59 @@
+{
+  "nodes": [
+    {
+      "id": "card1",
+      "type": "file",
+      "file": "MISSION.md",
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 300
+    },
+    {
+      "id": "card2",
+      "type": "file",
+      "file": "PROJECT_STATUS.md",
+      "x": 400,
+      "y": 0,
+      "width": 360,
+      "height": 300
+    },
+    {
+      "id": "card3",
+      "type": "file",
+      "file": "REQUIREMENTS.md",
+      "x": 800,
+      "y": 0,
+      "width": 360,
+      "height": 300
+    },
+    {
+      "id": "card4",
+      "type": "file",
+      "file": "ARCHITECTURE.md",
+      "x": 0,
+      "y": 340,
+      "width": 360,
+      "height": 300
+    },
+    {
+      "id": "card5",
+      "type": "file",
+      "file": "DESIGN_DECISIONS.md",
+      "x": 400,
+      "y": 340,
+      "width": 360,
+      "height": 300
+    },
+    {
+      "id": "card6",
+      "type": "file",
+      "file": "agents/README.md",
+      "x": 800,
+      "y": 340,
+      "width": 360,
+      "height": 300
+    }
+  ],
+  "edges": []
+}

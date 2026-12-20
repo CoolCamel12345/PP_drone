@@ -38,7 +38,9 @@ for k=1:N
         reference.position_m=scenario.step_reference_position_m(:);
         reference.yaw_rad=scenario.step_reference_yaw_rad;
     end
-    [roll,pitch,yaw]=quat_to_euler(state.q_wxyz);
+    % Log attitude relative to the level FRD-to-ENU orientation so level reads 0 deg.
+    q_rel=quat_mul([0;-1;0;0],state.q_wxyz);
+    [roll,pitch,yaw]=quat_to_euler(q_rel);
     results.position_m(k,:)=state.position_m';
     results.velocity_mps(k,:)=state.velocity_mps';
     results.q_wxyz(k,:)=state.q_wxyz';
@@ -100,4 +102,9 @@ w=q(1); x=q(2); yy=q(3); z=q(4);
 r=atan2(2*(w*x+yy*z),1-2*(x*x+yy*yy));
 s=2*(w*yy-z*x); p=asin(min(max(s,-1),1));
 y=atan2(2*(w*z+x*yy),1-2*(yy*yy+z*z));
+end
+
+function q=quat_mul(a,b)
+q=[a(1)*b(1)-dot(a(2:4),b(2:4)); ...
+    a(1)*b(2:4)+b(1)*a(2:4)+cross(a(2:4),b(2:4))];
 end
