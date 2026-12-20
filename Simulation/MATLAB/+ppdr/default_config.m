@@ -11,7 +11,7 @@ cfg.env.body_frame = 'FRD';
 cfg.vehicle.mass_kg = 0.350;                    % User brief provisional mass
 cfg.vehicle.inertia_kgm2 = diag([5e-4,5e-4,8e-4]); % Assumed, unmeasured
 cfg.vehicle.linear_drag_N_per_mps = [0.08;0.08;0.12]; % Assumed isotropic-ish
-cfg.vehicle.angular_damping_Nm_per_radps = [2e-4;2e-4;3e-4]; % Assumed
+% Aerodynamic angular damping is deliberately NOT modelled (DD-014: simplicity; conservative for stability). The former unused parameter was removed.
 cfg.vehicle.center_of_gravity_body_m = [0;0;0];
 
 cfg.geometry.arm_length_m = 0.064;              % Rev A center-to-motor estimate

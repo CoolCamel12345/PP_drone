@@ -88,7 +88,7 @@ This log records consequential choices, alternatives, rationale, assumptions, an
 
 ### DD-011 — Simulation controller gain set v2 (2026-12-20)
 
-- **Status:** Proposed (simulation-only; not a requirement, not flight-relevant until reviewed by the project lead)
+- **Status:** Accepted by project lead 2026-12-20 for simulation use (not a requirement; not flight-relevant)
 - **Decision:** Replace the v1 cascaded-PID gains in `Simulation/MATLAB/+ppdr/default_config.m` with set v2 (roll/pitch rate kp 0.004; yaw rate kp 0.04, ki 0.02; altitude kp 0.25, ki 0.04, kd 0.20, D filter 0.02 s; attitude and position gains unchanged).
 - **Rationale:** Linearising the implemented loop showed v1 unstable in the lateral position loop (+0.054 1/s) and yaw loop (+0.035 1/s), with ~3 % altitude gain margin. v2 is stable for the assumed plant, including motor lag x3 and inertia x0.7/x1.3. Evidence: [reports/SCENARIO_FINDINGS.md](reports/SCENARIO_FINDINGS.md).
 - **Alternatives considered:** "gentle" and "aggressive" sets (same report). Aggressive is faster but unstable at motor lag x3.
@@ -103,10 +103,17 @@ This log records consequential choices, alternatives, rationale, assumptions, an
 
 ### DD-013 — Simulink flight-controller architecture (2026-12-20)
 
-- **Status:** Proposed (simulation only; Phase 1 skeleton, no control logic yet)
+- **Status:** Approved by project lead 2026-12-20 (simulation only; Phase 1 skeleton, no control logic yet)
 - **Decision:** Build the flight controller in Simulink from standard blocks as eight interconnected subsystems (Command Processing, Flight Mode Management, State Estimation, Attitude, Angular Rate, Altitude, Motor Mixer, Safety/Failsafe) with bus interfaces (PilotCmd, SensorBus, StateEst, MotorCmd, FCDiag). The existing MATLAB controller is the reference; equivalence is tested before further stages. Physics is not duplicated: `ppdr.plant_step` (extracted from `sim_step`, bit-identical) is called by both MATLAB and Simulink.
 - **Alternatives considered:** MATLAB Function blocks wrapping `controller_step` (rejected: hides the controller, no inspectable loops); a Simulink re-implementation of the physics (rejected: duplicate model).
 - **Consequences / open:** Evidence and plan in [reports/FLIGHT_CONTROLLER_ARCHITECTURE.md](reports/FLIGHT_CONTROLLER_ARCHITECTURE.md). Altitude, flight modes and estimator are later stages.
+
+### DD-014 — Aerodynamic angular damping not modelled; roll-sign convention kept (2026-12-20)
+
+- **Status:** Decided by project lead (delegated to Claude on the basis of the simplicity goal) for the simulation
+- **Decision:** Do not model aerodynamic angular damping; remove the unused `angular_damping_Nm_per_radps` config parameter (it was never read by `rigid_body_rhs`, so no result changes). Keep the existing roll-sign convention in `controller_step.m` (positive roll = right wing down; north demand needs negative roll).
+- **Rationale:** The values were unmeasured assumptions (2e-4 to 3e-4 N·m·s/rad). Ignoring damping is simple and conservative: real damping would only add stability margin. Re-add only if bench or flight-derived data justify it.
+- **Verification:** unit tests 24/24, all seven scenarios bit-identical to the prior code, pilot validation 44/44 after removal.
 
 ## 3. Open decisions
 
