@@ -30,6 +30,8 @@ PP Drone is an educational first-quadcopter project supporting a longer-term eVT
 
 - **Interactive flight simulator (2026-12-20; MATLAB R2026b batch, not run interactively on a desktop):** `pp_drone_sim` (Pilot + Scenario mode, virtual RC, live 3D, telemetry, control plots) on a shared `ppdr.sim_step`; `run_demo` results bit-identical after refactor; optional placeholder sensor model; heading-frame defect in the position loop found and fixed. 24/24 tests, 55/55 scenario checks, 44/44 pilot-mode checks. See `reports/PILOT_MODE_VALIDATION.md`. Simulation only; Blender deferred by project-lead instruction.
 
+- **Simulink flight-controller Phase 1 (2026-12-20):** audit, bus interfaces and an eight-subsystem architecture skeleton (`Simulation/Simulink/fc/`, compiles, no control logic yet); `ppdr.plant_step` extracted from `sim_step` as the single shared physics step (bit-identical on all seven scenarios; 24/24, 55/55, 44/44). Proposed as DD-013. See `reports/FLIGHT_CONTROLLER_ARCHITECTURE.md`. Phases 2 to 4 (reproduce, build inner loops, integrate) not started.
+
 ## Active Tasks
 
 | Task | Assigned agent | Status | Dependencies | Expected deliverable |
@@ -69,6 +71,7 @@ Lead integration provides `default_config.m`, `default_scenario.m`, `run_demo.m`
 2. Add a sensor model (IMU noise/bias/delay), multi-rate controller timing, and a motor/ESC + battery-sag model; re-verify stability under parameter spread (Monte-Carlo).
 3. Obtain matched 3S/1404 propulsion data (or cited manufacturer data) and re-derive gains; update mass, CG, inertia from CAD.
 4. Full-model Simulink 6-DOF cross-check and visualisation. Blender integration is deferred by project-lead instruction until the simulation is right.
+4b. **Simulink flight controller:** project-lead review of DD-013, then Phase 2 (inner-loop controller from standard blocks, equivalence T1/T2 against `controller_step`).
 5. **Keep simulation and physical aircraft claims separate.** No custom-controller flight without staged bench readiness and explicit project-lead approval.
 
 ## Approval Notes

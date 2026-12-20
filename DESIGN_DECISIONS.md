@@ -101,6 +101,13 @@ This log records consequential choices, alternatives, rationale, assumptions, an
 - **Alternatives considered:** a Simulink 6-DOF model with a Dashboard (not built: no 6-DOF Simulink model exists; would duplicate the validated MATLAB physics); a separate pilot-only simulator (rejected: duplicate models).
 - **Consequences / open:** sensor values are placeholders; the velocity-command loop is P-only (steady droop kv/(kv+c/m)); the interface was exercised headless, not interactively on a desktop. Related fix: position loop now rotates its acceleration demand into the heading frame (it was unstable at large yaw).
 
+### DD-013 — Simulink flight-controller architecture (2026-12-20)
+
+- **Status:** Proposed (simulation only; Phase 1 skeleton, no control logic yet)
+- **Decision:** Build the flight controller in Simulink from standard blocks as eight interconnected subsystems (Command Processing, Flight Mode Management, State Estimation, Attitude, Angular Rate, Altitude, Motor Mixer, Safety/Failsafe) with bus interfaces (PilotCmd, SensorBus, StateEst, MotorCmd, FCDiag). The existing MATLAB controller is the reference; equivalence is tested before further stages. Physics is not duplicated: `ppdr.plant_step` (extracted from `sim_step`, bit-identical) is called by both MATLAB and Simulink.
+- **Alternatives considered:** MATLAB Function blocks wrapping `controller_step` (rejected: hides the controller, no inspectable loops); a Simulink re-implementation of the physics (rejected: duplicate model).
+- **Consequences / open:** Evidence and plan in [reports/FLIGHT_CONTROLLER_ARCHITECTURE.md](reports/FLIGHT_CONTROLLER_ARCHITECTURE.md). Altitude, flight modes and estimator are later stages.
+
 ## 3. Open decisions
 
 1. Define arm joint, fastener count, repair time target, and serviceability.

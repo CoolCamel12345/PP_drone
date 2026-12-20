@@ -25,22 +25,10 @@ else
     [u, sim.cs, diag] = ppdr.controller_step(sim.reference, meas, sim.cs, cfg, dt);
 end
 if ~sim.armed, u = zeros(4,1); end
-motor = ppdr.propulsion(u, truth.motor_rpm, cfg.simulation.battery_voltage_V, cfg, dt);
-[deriv, loads] = ppdr.rigid_body_rhs(truth, motor.thrust_N, cfg);
-deriv.motor_rpm = motor.motor_rpm_dot;
+[s, pinfoPlant] = ppdr.plant_step(truth, u, cfg, dt);      % motor model + 6-DOF (single physics path)
+motor = pinfoPlant.motor; loads = pinfoPlant.loads;
 out = struct('t',sim.k*dt,'truth',truth,'meas',meas,'u',u,'motor',motor,'diag',diag, ...
     'loads',loads,'pilot_info',pinfo,'reference',sim.reference,'armed',sim.armed);
-s = truth;
-s.position_m = s.position_m + deriv.position_m*dt;
-s.velocity_mps = s.velocity_mps + deriv.velocity_mps*dt;
-s.q_wxyz = s.q_wxyz + deriv.q_wxyz*dt; s.q_wxyz = s.q_wxyz/norm(s.q_wxyz);
-s.omega_body_radps = s.omega_body_radps + deriv.omega_body_radps*dt;
-s.motor_rpm = s.motor_rpm + deriv.motor_rpm*dt;
-% Minimal flat ground plane (z>=0, no friction/attitude constraint/bounce). Simplification.
-if s.position_m(3) < 0
-    s.position_m(3) = 0;
-    if s.velocity_mps(3) < 0, s.velocity_mps(3) = 0; end
-end
 sim.state = s;
 sim.energy_J = sim.energy_J + motor.energy_increment_J;
 out.energy_J = sim.energy_J;
