@@ -94,6 +94,13 @@ This log records consequential choices, alternatives, rationale, assumptions, an
 - **Alternatives considered:** "gentle" and "aggressive" sets (same report). Aggressive is faster but unstable at motor lag x3.
 - **Assumptions/open:** Plant (mass, inertia, 40 ms lag, kQ) and propulsion (1606/4S table) are not the candidate aircraft; gains must be re-derived once matched propulsion data exist. The unused `angular_damping` parameter was left unapplied pending a lead decision.
 
+### DD-012 — Interactive simulator architecture (2026-12-20)
+
+- **Status:** Proposed (simulation tooling only)
+- **Decision:** One shared physics/controller step (`ppdr.sim_step`) serves Scenario mode (`run_demo`, bit-identical to the prior results) and Pilot mode (`pp_drone_sim`). RC sticks map to controller references (angle / velocity+hold; altitude-hold climb rate or manual collective) in `ppdr.pilot_mapping`; the cascaded PIDs are never bypassed. Sensors are ideal by default; an optional placeholder noise/bias/delay model is clearly labelled and every telemetry value is shown as TRUE or MEAS. Native MATLAB `uifigure` GUI, dark mission-control styling.
+- **Alternatives considered:** a Simulink 6-DOF model with a Dashboard (not built: no 6-DOF Simulink model exists; would duplicate the validated MATLAB physics); a separate pilot-only simulator (rejected: duplicate models).
+- **Consequences / open:** sensor values are placeholders; the velocity-command loop is P-only (steady droop kv/(kv+c/m)); the interface was exercised headless, not interactively on a desktop. Related fix: position loop now rotates its acceleration demand into the heading frame (it was unstable at large yaw).
+
 ## 3. Open decisions
 
 1. Define arm joint, fastener count, repair time target, and serviceability.

@@ -28,6 +28,8 @@ PP Drone is an educational first-quadcopter project supporting a longer-term eVT
 
 - **Scenario re-run and loop analysis (2026-12-20; MATLAB R2026b batch):** seven scenarios, 55 internal checks pass, 24/24 tests pass. Found and fixed: unstable lateral and yaw loops and a ~3 % altitude gain margin in the v1 gains, ignored scenario initial conditions, no ground plane. Unused `angular_damping` parameter reported, not applied. State-space (`analyze_open_loop_plant`), closed-loop poles (`analyze_linear_model`), 4-set 6-DOF controller comparison, and Simulink layout fix delivered. See `reports/SCENARIO_FINDINGS.md` and `reports/SIMULATION_READINESS_ASSESSMENT.md`. Simulation only; nothing validated against hardware.
 
+- **Interactive flight simulator (2026-12-20; MATLAB R2026b batch, not run interactively on a desktop):** `pp_drone_sim` (Pilot + Scenario mode, virtual RC, live 3D, telemetry, control plots) on a shared `ppdr.sim_step`; `run_demo` results bit-identical after refactor; optional placeholder sensor model; heading-frame defect in the position loop found and fixed. 24/24 tests, 55/55 scenario checks, 44/44 pilot-mode checks. See `reports/PILOT_MODE_VALIDATION.md`. Simulation only; Blender deferred by project-lead instruction.
+
 ## Active Tasks
 
 | Task | Assigned agent | Status | Dependencies | Expected deliverable |
@@ -62,6 +64,7 @@ Lead integration provides `default_config.m`, `default_scenario.m`, `run_demo.m`
 
 ## Next Priorities
 
+0. **Project-lead hands-on test** of `pp_drone_sim` (mouse-drag sticks and desktop frame rate were not exercised headless); report usability issues.
 1. **Project-lead review** of `reports/SIMULATION_READINESS_ASSESSMENT.md`, gain set v2 (DD-011), the roll-sign convention in `controller_step.m`, and the angular-damping decision.
 2. Add a sensor model (IMU noise/bias/delay), multi-rate controller timing, and a motor/ESC + battery-sag model; re-verify stability under parameter spread (Monte-Carlo).
 3. Obtain matched 3S/1404 propulsion data (or cited manufacturer data) and re-derive gains; update mass, CG, inertia from CAD.

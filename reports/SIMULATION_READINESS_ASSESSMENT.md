@@ -34,7 +34,7 @@ Unstable lateral loop (+0.054 1/s) and yaw loop (+0.035 1/s) with the previous g
 
 ## 4. Missing model content (improvement list, in rough priority)
 
-1. Sensor chain: IMU noise, bias, sample delay, filtering; the real attitude estimate (not true state). Needed before any statement about noise or jitter. Add before re-tuning again.
+1. Sensor chain: a placeholder noise/bias/delay model now exists (`cfg.sensors`, off by default; every value unmeasured) and the app shows MEAS vs TRUE. Still needed: real IMU/estimator characteristics and filtering before any statement about noise or jitter.
 2. Multi-rate controller (rate loop at gyro rate, outer loops slower) and discrete-time implementation with realistic computation delay; configured rates are currently unused.
 3. Motor/ESC model with slew, saturation, desaturation/mixer priority (airmode), battery voltage sag and voltage-scaled thrust.
 4. Replace the 4S table by measured 3S/1404 thrust, RPM and current, or manufacturer data (dated and cited) once the motor/prop pair is fixed. Then re-run `analyze_linear_model`, because the gains must be re-derived.

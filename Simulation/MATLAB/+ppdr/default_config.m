@@ -65,6 +65,7 @@ cfg.controller.altitude = struct('kp',0.25,'ki',0.04,'kd',0.20, ...
 cfg.controller.position_kp = [1.0;1.0];         % P-D accel command tuning starter
 cfg.controller.position_kd = [1.4;1.4];
 cfg.controller.max_horizontal_accel_mps2 = 2.0;
+cfg.controller.velocity_kp = [1.5;1.5];          % velocity-command mode accel per m/s error [1/s]; simulation assumption
 cfg.controller.max_tilt_rad = deg2rad(15);
 cfg.controller.max_rate_radps = [3.0;3.0;2.0];
 % Calibrate collective feed-forward against the configured reference curve.
@@ -87,6 +88,27 @@ cfg.controller.command_min = 0;
 cfg.controller.command_max = 1;
 cfg.controller.motor_slew_limit_per_s = Inf;    % Placeholder, not validated
 
+% Sensor model (used by ppdr.sensors_step). DEFAULT = IDEAL: measured == true state.
+% With cfg.sensors.enabled = true the controller sees noisy/biased/delayed values.
+% EVERY number below is a PLACEHOLDER chosen to be typical of small MEMS/flow
+% sensors; none is measured on, or specified for, the PP Drone hardware.
+cfg.sensors.enabled = false;
+cfg.sensors.seed = 1;
+cfg.sensors.gyro_noise_radps = 0.002;        % 1-sigma white noise  [PLACEHOLDER]
+cfg.sensors.gyro_bias_radps = 0.002;         % 1-sigma constant bias per axis, drawn once [PLACEHOLDER]
+cfg.sensors.attitude_noise_rad = 0.002;      % 1-sigma attitude-estimate error [PLACEHOLDER]
+cfg.sensors.position_noise_m = 0.01;         % 1-sigma, baro/rangefinder/flow class [PLACEHOLDER]
+cfg.sensors.velocity_noise_mps = 0.02;       % 1-sigma [PLACEHOLDER]
+cfg.sensors.delay_steps = 1;                 % pure delay in sim steps (x dt) [PLACEHOLDER]
+% Pilot (RC transmitter) command mapping. Pilot mode only; all adjustable in the app.
+cfg.pilot.max_angle_rad = deg2rad(20);       % full roll/pitch stick -> attitude angle
+cfg.pilot.max_velocity_mps = 1.5;            % full stick -> horizontal speed (velocity mode)
+cfg.pilot.max_climb_mps = 1.0;               % full throttle stick -> climb rate (altitude mode)
+cfg.pilot.max_yaw_rate_radps = deg2rad(90);  % full yaw stick -> heading rate
+cfg.pilot.expo = 0.3;                        % 0 linear .. 1 cubic: stick shaping around centre
+cfg.pilot.deadband = 0.03;                   % fraction of full stick
+cfg.pilot.sensitivity = 1.0;                 % scales stick before limits
+cfg.pilot.ground_idle_altitude_m = 0.03;     % at/below this with ref on ground -> motors idle
 cfg.simulation.dt_s = 0.002;                    % 500 Hz numerical step
 cfg.simulation.duration_s = 10;
 cfg.simulation.initial_position_m = [0;0;0];

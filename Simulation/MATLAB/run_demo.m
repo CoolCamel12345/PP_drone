@@ -4,26 +4,12 @@ function results = run_demo(cfg, showFigures, scenario)
 if nargin < 1 || isempty(cfg), cfg = ppdr.default_config(); end
 if nargin < 2, showFigures = true; end
 if nargin < 3 || isempty(scenario), scenario=ppdr.default_scenario('hover'); end
-dt = cfg.simulation.dt_s;
+% Scenario mode. The loop body lives in ppdr.sim_step, shared with Pilot mode
+% (interactive app); this function only schedules the scenario and logs results.
+sim = ppdr.sim_init(cfg, scenario, 'scenario');
+dt = sim.dt;
 N = round(cfg.simulation.duration_s/dt) + 1;
 t = (0:N-1)' .* dt;
-if isfield(scenario,'start_at_hover') && scenario.start_at_hover
-    % Begin on the hover equilibrium at the reference altitude so disturbances
-    % are applied to a settled vehicle, not mid-climb.
-    u_h = cfg.controller.hover_command;
-    cfg.simulation.initial_position_m = scenario.reference_position_m(:);
-    cfg.simulation.initial_motor_rpm = interp1([0;cfg.propulsion.throttle_percent(:)/100], ...
-        [0;cfg.propulsion.rpm(:)],u_h)*ones(4,1);
-end
-state = struct('position_m',cfg.simulation.initial_position_m(:), ...
-    'velocity_mps',cfg.simulation.initial_velocity_mps(:), ...
-    'q_wxyz',cfg.simulation.initial_q_wxyz(:), ...
-    'omega_body_radps',cfg.simulation.initial_omega_body_radps(:), ...
-    'motor_rpm',cfg.simulation.initial_motor_rpm(:));
-reference = struct('position_m',scenario.reference_position_m(:), ...
-    'yaw_rad',scenario.reference_yaw_rad);
-controllerState = struct();
-disturbanceApplied = false;
 
 results.time_s=t;
 results.position_m=zeros(N,3); results.velocity_mps=zeros(N,3);
@@ -37,15 +23,8 @@ results.battery_voltage_V=cfg.simulation.battery_voltage_V*ones(N,1);
 results.total_thrust_N=zeros(N,1); results.energy_J=zeros(N,1);
 
 for k=1:N
-    if ~disturbanceApplied && t(k)>=scenario.disturbance_time_s
-        state.velocity_mps=state.velocity_mps+scenario.disturbance_velocity_enu_mps(:);
-        state.omega_body_radps=state.omega_body_radps+scenario.disturbance_omega_body_radps(:);
-        disturbanceApplied=true;
-    end
-    if t(k)>=scenario.command_step_time_s
-        reference.position_m=scenario.step_reference_position_m(:);
-        reference.yaw_rad=scenario.step_reference_yaw_rad;
-    end
+    sim = ppdr.sim_events(sim);
+    state = sim.state; reference = sim.reference;
     % Log attitude relative to the level FRD-to-ENU orientation so level reads 0 deg.
     q_rel=quat_mul([0;-1;0;0],state.q_wxyz);
     [roll,pitch,yaw]=quat_to_euler(q_rel);
@@ -59,41 +38,19 @@ for k=1:N
     results.reference_yaw_rad(k)=reference.yaw_rad;
     if k==N, break; end
 
-    if strcmp(scenario.mode,'open_loop_motor_step')
-        if t(k)>=scenario.command_step_time_s
-            u=scenario.motor_command_high(:);
-        else
-            u=scenario.motor_command_low(:);
-        end
-    else
-        [u,controllerState,controlDiag]=ppdr.controller_step(reference,state,controllerState,cfg,dt);
-        results.attitude_ref_rad(k,:)=controlDiag.attitude_ref_rad';
-        results.rate_ref_radps(k,:)=controlDiag.rate_ref_radps';
+    [sim,out]=ppdr.sim_step(sim,[]);
+    if ~isempty(out.diag)
+        results.attitude_ref_rad(k,:)=out.diag.attitude_ref_rad';
+        results.rate_ref_radps(k,:)=out.diag.rate_ref_radps';
     end
-    motor=ppdr.propulsion(u,state.motor_rpm,cfg.simulation.battery_voltage_V,cfg,dt);
-    [derivative,~]=ppdr.rigid_body_rhs(state,motor.thrust_N,cfg);
-    derivative.motor_rpm=motor.motor_rpm_dot;
-
-    results.u_motor(k,:)=u';
-    results.motor_thrust_N(k,:)=motor.thrust_N';
-    results.motor_current_A(k,:)=motor.current_A';
-    results.battery_current_A(k)=motor.total_current_A;
-    results.total_thrust_N(k)=motor.total_thrust_N;
-    results.energy_J(k+1)=results.energy_J(k)+motor.energy_increment_J;
-
-    state.position_m=state.position_m+derivative.position_m*dt;
-    state.velocity_mps=state.velocity_mps+derivative.velocity_mps*dt;
-    state.q_wxyz=state.q_wxyz+derivative.q_wxyz*dt;
-    state.q_wxyz=state.q_wxyz/norm(state.q_wxyz);
-    state.omega_body_radps=state.omega_body_radps+derivative.omega_body_radps*dt;
-    state.motor_rpm=state.motor_rpm+derivative.motor_rpm*dt;
-    % Minimal flat ground plane at z=0 (no friction, no attitude constraint, no
-    % bounce): the floor cannot be fallen through. Simplification, not validated.
-    if state.position_m(3)<0
-        state.position_m(3)=0;
-        if state.velocity_mps(3)<0, state.velocity_mps(3)=0; end
-    end
+    results.u_motor(k,:)=out.u';
+    results.motor_thrust_N(k,:)=out.motor.thrust_N';
+    results.motor_current_A(k,:)=out.motor.current_A';
+    results.battery_current_A(k)=out.motor.total_current_A;
+    results.total_thrust_N(k)=out.motor.total_thrust_N;
+    results.energy_J(k+1)=out.energy_J;
 end
+reference = sim.reference;
 
 results.u_motor(N,:)=results.u_motor(max(N-1,1),:);
 results.motor_thrust_N(N,:)=results.motor_thrust_N(max(N-1,1),:);

@@ -35,6 +35,15 @@ table(results)
 
 The tests cover measured propulsion points and interpolation bounds, four-motor sums, motor lag, hover-force balance, quaternion kinematics, moment signs, initial controller/mixer behavior, and a 30 s settled-hover hold. They were run in MATLAB R2026b Desktop on 2026-12-20: **14 passed, 0 failed**. The standalone batch executable was not usable in this host environment, so the verified run used MATLAB Desktop's Command Window. Re-run with `runtests('tests')` after changes.
 
+## Interactive flight simulator (Pilot mode + Scenario mode)
+
+```matlab
+cd Simulation/MATLAB; addpath(genpath(pwd));
+pp_drone_sim            % one window: RC sticks, live 3D view, telemetry, control plots
+```
+
+Both modes step the same path, `ppdr.sim_step` (also used by `run_demo`): sensors -> pilot mapping -> `controller_step` (cascaded PID + mixer) -> `propulsion` -> `rigid_body_rhs`. Sticks create controller *references* only. Keys: W/S throttle, A/D yaw, arrows pitch/roll, Space centre, Enter start/pause, R reset, Z arm, L save log (`data/pilot_sessions/`). Flight modes: ANGLE (stick -> attitude angle, drifts like a real self-level quad) and VELOCITY + POS HOLD (stick -> horizontal speed in the heading frame, brakes and holds on release); throttle: ALTITUDE HOLD (stick -> climb rate) or MANUAL COLLECTIVE. Sensors default to ideal (MEAS = TRUE); the checkbox enables a placeholder noise/bias/delay model (`cfg.sensors`, all values unmeasured). Scripted-stick checks without a GUI: `run_pilot_validation` (`reports/PILOT_MODE_VALIDATION.md`).
+
 ## Model structure
 
 - `+ppdr/default_config.m`: centralized assumptions and controller/vehicle parameters.
@@ -42,7 +51,8 @@ The tests cover measured propulsion points and interpolation bounds, four-motor 
 - `+ppdr/propulsion.m`: piecewise-linear measured-domain interpolation and first-order RPM lag.
 - `+ppdr/rigid_body_rhs.m`: ENU/FRD quaternion rigid-body forces and moments.
 - `+ppdr/controller_step.m`: simulation-only cascaded position/altitude, attitude, and rate control. Altitude gains and a thrust-table-derived hover feed-forward were tuned against the reference simulation; see the settled-hover result below.
-- `run_demo.m`: closed-loop integration and result logging.
+- `run_demo.m`: Scenario-mode driver and result logging (loop body is `+ppdr/sim_step.m`, shared with the app).
+- `+ppdr/sim_init.m`, `sim_events.m`, `sim_step.m`, `sensors_step.m`, `pilot_mapping.m`, `telemetry_sample.m`, `pilot_run.m`: shared step, sensor model, RC mapping, telemetry and headless pilot runner. `pp_drone_sim.m`: the interface.
 - `visualization/`: result plotting, propulsion map, and animation; no physics calculations.
 - `tests/`: MATLAB `functiontests` tests.
 - `INTERFACES.md`: shared state, coordinates, units, and module contracts.

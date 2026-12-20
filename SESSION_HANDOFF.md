@@ -35,9 +35,12 @@ A physics-based simulation of the PP Drone quadcopter that becomes a digital twi
 - Simulink: `QuadRollArchitecture.slx` layout fixed (components in signal-flow order, connectors re-created), diagrams re-exported, roll comparison unchanged.
 - Documents: `reports/SCENARIO_FINDINGS.md`, `reports/SIMULATION_READINESS_ASSESSMENT.md`. Verdict: internally consistent, not validated; wrong propulsion hardware data, no sensor/ESC model.
 - MATLAB MCP: tools are exposed but cannot reach MATLAB ("no valid MATLAB environments found"); the MCP server toolbox installed (`--setup-matlab`) but the running MATLAB did not see `shareMATLABSession` and the user chose to abandon it. All MATLAB work uses `/Applications/MATLAB_R2026b.app/bin/matlab -batch`, which worked reliably this session (no 5013 errors).
+- **Interactive simulator built (same session):** `Simulation/MATLAB/pp_drone_sim.m` plus `+ppdr/{sim_init,sim_events,sim_step,sensors_step,pilot_mapping,telemetry_sample,pilot_run}.m`; `run_demo` now calls `sim_step` (bit-identical). `controller_step` gained optional reference modes (angle / velocity / manual collective) and P/I/D diagnostics. New defect fixed: position loop ignored heading (unstable at large yaw). `run_pilot_validation` 44/44, scenarios 55/55, tests 24/24. Docs: `reports/PILOT_MODE_VALIDATION.md`, `SCENARIO_FINDINGS.md` section 6. Launch: `cd Simulation/MATLAB; addpath(genpath(pwd)); pp_drone_sim`.
+- Not exercised: mouse-drag on the on-screen sticks and on-desktop frame rate (GUI tested in `matlab -batch` with `exportapp` screenshots, about 10 to 13 fps). Simulink Dashboard not used (no 6-DOF Simulink model).
 - No subagents are running. Nothing flown or built.
 
 ## Next steps
+0. Project lead flies `pp_drone_sim` by hand and reports issues (stick feel, frame rate, layout).
 1. Project lead reviews the readiness assessment, DD-011, the roll-sign convention, and the angular-damping decision.
 2. Add sensor model, multi-rate controller, motor/ESC and battery-sag model; Monte-Carlo stability under parameter spread.
 3. Hardware: ask for FC, mass, motor, prop, battery, ESC, IMU; replace the 4S/1606 table with matched 3S/1404 data and re-derive gains with `analyze_linear_model`.
