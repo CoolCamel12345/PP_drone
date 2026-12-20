@@ -3,3 +3,6 @@ outputs/*.lck
 outputs/~*
 # macOS metadata
 .DS_Store
+
+# KiCad local preferences
+outputs/*.kicad_prl
