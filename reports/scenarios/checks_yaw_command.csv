@@ -1,0 +1,9 @@
+check,expected,measured,pass
+"quaternion norm within 1e-9 of 1",1,2.22044604925031e-16,1
+"all outputs finite",1,1,1
+"final yaw = 20 deg within 0.5 [deg]",20,19.9672772550519,1
+"peak yaw-rate command = min(kp*err, limits) [rad/s]",0.698131700797732,0.698131700797732,1
+"yaw overshoot < 2 deg [deg]",2,0.6899730638169,1
+"roll/pitch disturbance from yaw maneuver < 1 deg [deg]",1,1.59622705056182e-13,1
+"altitude held < 3 cm [m]",0,3.69166802904886e-07,1
+"fraction of time any motor saturated (informational)",0,0,1

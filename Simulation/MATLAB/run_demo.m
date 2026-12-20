@@ -7,6 +7,14 @@ if nargin < 3 || isempty(scenario), scenario=ppdr.default_scenario('hover'); end
 dt = cfg.simulation.dt_s;
 N = round(cfg.simulation.duration_s/dt) + 1;
 t = (0:N-1)' .* dt;
+if isfield(scenario,'start_at_hover') && scenario.start_at_hover
+    % Begin on the hover equilibrium at the reference altitude so disturbances
+    % are applied to a settled vehicle, not mid-climb.
+    u_h = cfg.controller.hover_command;
+    cfg.simulation.initial_position_m = scenario.reference_position_m(:);
+    cfg.simulation.initial_motor_rpm = interp1([0;cfg.propulsion.throttle_percent(:)/100], ...
+        [0;cfg.propulsion.rpm(:)],u_h)*ones(4,1);
+end
 state = struct('position_m',cfg.simulation.initial_position_m(:), ...
     'velocity_mps',cfg.simulation.initial_velocity_mps(:), ...
     'q_wxyz',cfg.simulation.initial_q_wxyz(:), ...
@@ -79,6 +87,12 @@ for k=1:N
     state.q_wxyz=state.q_wxyz/norm(state.q_wxyz);
     state.omega_body_radps=state.omega_body_radps+derivative.omega_body_radps*dt;
     state.motor_rpm=state.motor_rpm+derivative.motor_rpm*dt;
+    % Minimal flat ground plane at z=0 (no friction, no attitude constraint, no
+    % bounce): the floor cannot be fallen through. Simplification, not validated.
+    if state.position_m(3)<0
+        state.position_m(3)=0;
+        if state.velocity_mps(3)<0, state.velocity_mps(3)=0; end
+    end
 end
 
 results.u_motor(N,:)=results.u_motor(max(N-1,1),:);

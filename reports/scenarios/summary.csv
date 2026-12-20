@@ -1,0 +1,8 @@
+scenario,n_checks,n_pass,n_fail
+hover,9,9,0
+motor_step,8,8,0
+roll_disturbance,9,9,0
+pitch_disturbance,8,8,0
+yaw_command,8,8,0
+altitude_disturbance,6,6,0
+combined_step,7,7,0

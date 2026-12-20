@@ -27,16 +27,18 @@ A physics-based simulation of the PP Drone quadcopter that becomes a digital twi
 - Run MATLAB: `/Applications/MATLAB_R2026b.app/bin/matlab -batch "..."` (not on PATH). Tests: `cd Simulation/MATLAB; matlab -batch "addpath(pwd); runtests('tests')"`. In MATLAB scripts, do not index with `{}` straight after `()`.
 - MATLAB batch fails intermittently with licensing error 5013; wait and retry. A `matlab` MCP server is configured (Desktop mode) but its tools were not exposed in the 2026-12-20 background session; check again in a fresh interactive session.
 
-## Current state (2026-12-20)
-- MATLAB suite: 24 passed, 0 failed, including `tests/test_physics_validation.m` (first-principles checks).
-- Four defects found and fixed this session: duplicated motor positions, yaw coefficient name mismatch (yaw torque was zero), wrong roll sign for north references (lateral loop was unstable), run_demo logging raw Euler angles.
-- Roll-loop controller comparison done (gentle/baseline/aggressive): `reports/roll_controller_comparison.{png,csv}`.
-- Diagram export: six of seven PNGs fine. `QuadRollArchitecture.slx` has all six components stacked at one position. The fix is in `build_quad_models.m` but is NOT yet applied to the saved model or re-exported (blocked by error 5013).
+## Current state (2026-12-20, end of scenario re-run session)
+
+- MATLAB suite: 24 passed, 0 failed. Seven scenarios re-run via `run_all_scenarios` (55 internal checks pass); outputs in `reports/scenarios/`.
+- Defects found this session and fixed: v1 gains unstable (lateral +0.054 1/s, yaw +0.035 1/s), altitude loop ~3 % gain margin, scenario initial conditions ignored by `run_demo`, no ground plane. Gain set v2 is in `default_config.m` (proposed as DD-011). `angular_damping_Nm_per_radps` is defined but never applied by `rigid_body_rhs` (left as is, lead decision needed).
+- New scripts in `Simulation/MATLAB`: `run_all_scenarios`, `analyze_linear_model` (numerical Jacobian of the implemented loop + hand-derived lateral model), `analyze_open_loop_plant` (16-state A,B with hand checks), `compare_full_controllers` (v1/gentle/baseline v2/aggressive).
+- Simulink: `QuadRollArchitecture.slx` layout fixed (components in signal-flow order, connectors re-created), diagrams re-exported, roll comparison unchanged.
+- Documents: `reports/SCENARIO_FINDINGS.md`, `reports/SIMULATION_READINESS_ASSESSMENT.md`. Verdict: internally consistent, not validated; wrong propulsion hardware data, no sensor/ESC model.
+- MATLAB MCP: tools are exposed but cannot reach MATLAB ("no valid MATLAB environments found"); the MCP server toolbox installed (`--setup-matlab`) but the running MATLAB did not see `shareMATLABSession` and the user chose to abandon it. All MATLAB work uses `/Applications/MATLAB_R2026b.app/bin/matlab -batch`, which worked reliably this session (no 5013 errors).
 - No subagents are running. Nothing flown or built.
 
 ## Next steps
-1. Apply the component layout to `QuadRollArchitecture.slx` (script in `build_quad_models.m`), save, re-run `export_diagrams`, check the PNG.
-2. Project lead to confirm the roll-sign correction in `controller_step.m`.
-3. Re-run the seven scenarios (`ppdr.default_scenario`) on the corrected model; re-check altitude tuning; review plots with the lead.
-4. Then priorities 5 to 8: full-model state-space linearisation and poles, gain comparison, Simulink 6-DOF integration, visualisation, battery/ESC realism.
-5. Hardware: ask for FC, mass, motor, prop, battery, ESC, IMU before any hardware-specific assumptions.
+1. Project lead reviews the readiness assessment, DD-011, the roll-sign convention, and the angular-damping decision.
+2. Add sensor model, multi-rate controller, motor/ESC and battery-sag model; Monte-Carlo stability under parameter spread.
+3. Hardware: ask for FC, mass, motor, prop, battery, ESC, IMU; replace the 4S/1606 table with matched 3S/1404 data and re-derive gains with `analyze_linear_model`.
+4. Full-model Simulink 6-DOF cross-check. Blender integration is deferred until the simulation is right (project-lead instruction).

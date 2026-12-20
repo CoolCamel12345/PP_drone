@@ -86,6 +86,14 @@ This log records consequential choices, alternatives, rationale, assumptions, an
 - **Rationale:** Matches the initial learning scope and keeps interfaces limited.
 - **Consequences:** Select an appropriate legal and controlled test location; account for wind and lack of autonomous station-keeping. Applicable U.S. operating category depends on actual purpose and location.
 
+### DD-011 — Simulation controller gain set v2 (2026-12-20)
+
+- **Status:** Proposed (simulation-only; not a requirement, not flight-relevant until reviewed by the project lead)
+- **Decision:** Replace the v1 cascaded-PID gains in `Simulation/MATLAB/+ppdr/default_config.m` with set v2 (roll/pitch rate kp 0.004; yaw rate kp 0.04, ki 0.02; altitude kp 0.25, ki 0.04, kd 0.20, D filter 0.02 s; attitude and position gains unchanged).
+- **Rationale:** Linearising the implemented loop showed v1 unstable in the lateral position loop (+0.054 1/s) and yaw loop (+0.035 1/s), with ~3 % altitude gain margin. v2 is stable for the assumed plant, including motor lag x3 and inertia x0.7/x1.3. Evidence: [reports/SCENARIO_FINDINGS.md](reports/SCENARIO_FINDINGS.md).
+- **Alternatives considered:** "gentle" and "aggressive" sets (same report). Aggressive is faster but unstable at motor lag x3.
+- **Assumptions/open:** Plant (mass, inertia, 40 ms lag, kQ) and propulsion (1606/4S table) are not the candidate aircraft; gains must be re-derived once matched propulsion data exist. The unused `angular_damping` parameter was left unapplied pending a lead decision.
+
 ## 3. Open decisions
 
 1. Define arm joint, fastener count, repair time target, and serviceability.

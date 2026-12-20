@@ -26,12 +26,14 @@ PP Drone is an educational first-quadcopter project supporting a longer-term eVT
 - Subagent task assignments and findings are recorded below. All four launched agents completed their assigned modules; no agents are currently active.
 - No physical hardware or motor-control interface is connected to simulation code.
 
+- **Scenario re-run and loop analysis (2026-12-20; MATLAB R2026b batch):** seven scenarios, 55 internal checks pass, 24/24 tests pass. Found and fixed: unstable lateral and yaw loops and a ~3 % altitude gain margin in the v1 gains, ignored scenario initial conditions, no ground plane. Unused `angular_damping` parameter reported, not applied. State-space (`analyze_open_loop_plant`), closed-loop poles (`analyze_linear_model`), 4-set 6-DOF controller comparison, and Simulink layout fix delivered. See `reports/SCENARIO_FINDINGS.md` and `reports/SIMULATION_READINESS_ASSESSMENT.md`. Simulation only; nothing validated against hardware.
+
 ## Active Tasks
 
 | Task | Assigned agent | Status | Dependencies | Expected deliverable |
 |---|---|---|---|---|
 | Lead integration review: configuration, state/log API, test coverage, docs | Codex (lead) | In progress | Component modules delivered | Coherent simulation package and documented limitations |
-| Run and inspect seven repeatable scenarios | Codex (lead) | Not started | MATLAB Desktop; test suite passes | Scenario plots and response observations, clearly labeled as simulation |
+| Run and inspect seven repeatable scenarios | Claude Code (lead) | Done 2026-12-20 | MATLAB R2026b batch | `reports/SCENARIO_FINDINGS.md`, `reports/scenarios/`; gain set v2 proposed as DD-011 |
 | Close propulsion candidate interfaces and exact-pair performance evidence | None | Not started | Select/obtain motor and prop sample; appropriate test equipment | Retention fit, thrust/current/temperature results for exact 3S pairing |
 | Calibrate model against physical PP Drone data | None | Not started | Hardware build, safe test data, selected matched propulsion | Measured parameters and simulation residual report |
 
@@ -54,18 +56,17 @@ Lead integration provides `default_config.m`, `default_scenario.m`, `run_demo.m`
 - **Batch MATLAB launch (earlier note):** The standalone executable exits before tests with a processor-feature error on this host. MATLAB Desktop is installed and usable; the unit suite was run there successfully. This is a batch-launch limitation, not a blocker to MATLAB Desktop testing.
 - **Dataset applicability:** The empirical motor table is for 4S 14.8 V and a 1606 3900 KV motor, not the proposed PP Drone 3S/1404 candidate. The model intentionally does not scale the table across voltage or motor types.
 - **Assumptions:** 0.350 kg mass, 0.064 m arm length, diagonal inertia, linear drag, 40 ms motor time constant, rotor torque coefficient, and controller gains are preliminary assumptions, not measured values.
-- **Controller validation:** The altitude loop is tuned and checked against the reference hover case only. Roll/pitch/yaw disturbances, combined commands, gain robustness, and numerical timestep sensitivity remain to be evaluated. Simulation results are not flight-control readiness.
+- **Controller validation (updated 2026-12-20):** v2 gains verified stable for the assumed plant only; the sensor chain, ESC model, multi-rate timing and matched propulsion data are absent. Earlier note: the altitude loop was tuned and checked against the reference hover case only. Roll/pitch/yaw disturbances, combined commands, gain robustness, and numerical timestep sensitivity remain to be evaluated. Simulation results are not flight-control readiness.
 - **Physical model limits:** Current does not drive battery voltage sag, and the model omits detailed aerodynamics, sensor noise, ground effect, and structural flexibility.
 - **Aircraft design blockers remain:** motor/prop retention fit, thrust/current margin for selected hardware, indoor acceptance measurement method, and small-disturbance definition.
 
 ## Next Priorities
 
-0. Re-apply the component layout to `QuadRollArchitecture.slx`, save, and re-run `export_diagrams` when MATLAB services recover; then re-run the seven scenarios on the corrected model and re-check altitude tuning.
-1. **Complete lead code review and static interface audit.** Check dimensions, state conventions, motor order, units, sign handling, and documentation consistency.
-2. **Run and inspect all seven repeatable scenarios** (`motor_step`, `hover`, roll/pitch disturbance, yaw command, altitude disturbance, combined step); tune assumed gains only against clearly labeled simulation criteria.
-3. **Review controller response and limitations** with the project lead before treating any simulated behavior as an acceptance result.
-4. **Keep simulation and physical aircraft claims separate.** Add a new measured propulsion dataset only after actual compatible hardware is selected and a reviewed measurement procedure yields data.
-5. **Return to aircraft-specific calibration** after component and battery interfaces are closed; update mass, CG, inertia, motor/prop curves, and model uncertainty from evidence.
+1. **Project-lead review** of `reports/SIMULATION_READINESS_ASSESSMENT.md`, gain set v2 (DD-011), the roll-sign convention in `controller_step.m`, and the angular-damping decision.
+2. Add a sensor model (IMU noise/bias/delay), multi-rate controller timing, and a motor/ESC + battery-sag model; re-verify stability under parameter spread (Monte-Carlo).
+3. Obtain matched 3S/1404 propulsion data (or cited manufacturer data) and re-derive gains; update mass, CG, inertia from CAD.
+4. Full-model Simulink 6-DOF cross-check and visualisation. Blender integration is deferred by project-lead instruction until the simulation is right.
+5. **Keep simulation and physical aircraft claims separate.** No custom-controller flight without staged bench readiness and explicit project-lead approval.
 
 ## Approval Notes
 

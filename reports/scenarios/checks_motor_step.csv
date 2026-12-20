@@ -1,0 +1,9 @@
+check,expected,measured,pass
+"quaternion norm within 1e-9 of 1",1,0,1
+"all outputs finite",1,1,1
+"RPM 63% rise time = tau_s [s]",0.04,0.04,1
+"final total thrust = table value at 60% [N]",6.4331624,6.43316239999999,1
+"vertical accel at t=2.5 s = (T - W - c*v)/m [m/s^2]",5.28013375154147,5.28194532533544,1
+"ground plane enforced, z>=0 (holds by construction of the clamp, not an independent result) [m]",0,0,1
+"attitude stays level in symmetric open loop [deg]",0,0,1
+"fraction of time any motor saturated (informational)",0,0,1

@@ -1,0 +1,7 @@
+check,expected,measured,pass
+quaternion norm within 1e-9 of 1,1,0,1
+all outputs finite,1,1,1
+altitude recovered to < 3 cm [m],0,0.00164087004951585,1
+peak dip is positive and < 0.25 m [m],0.25,0.0274849757103646,1
+attitude stays level < 1 deg [deg],1,0,1
+fraction of time any motor saturated (informational),0,0,1

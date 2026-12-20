@@ -1,0 +1,10 @@
+check,expected,measured,pass
+"quaternion norm within 1e-9 of 1",1,0,1
+"all outputs finite",1,1,1
+"steady total thrust = m*g [N]",3.4335,3.4334900987035,1
+"final altitude error < 2 cm [m]",0,0.000973048969649337,1
+"horizontal drift < 5 cm (symmetric case) [m]",0,0,1
+"max |roll|,|pitch| < 1 deg",0,0,1
+"altitude within +/-5 cm for t>=10 s (30 s hover criterion proxy) [m]",0.05,0.0256933086004139,1
+"hover battery current matches table at hover_command [A]",6.44879033549578,6.44876807139115,1
+"fraction of time any motor saturated (informational)",0,0,1

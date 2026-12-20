@@ -1,0 +1,42 @@
+== OPEN-LOOP PLANT (hover) ==
+Open-loop 13-state plant at hover: residual 0.00e+00, controllability rank 4/16
+                                 check                                   expected       from_code     agree
+    ________________________________________________________________    ___________    ___________    _____
+
+    {'d(vz)/d(rpm_i) = (dT/drpm)/m'                                }      0.0002354      0.0002354    true 
+    {'d(vz)/d(vz) = -c_z/m'                                        }       -0.34286       -0.34286    true 
+    {'d(vy)/d(roll) = -g (right wing down -> thrust toward -north)'}          -9.81          -9.81    true 
+    {'d(vx)/d(pitch) = -g (nose up -> thrust aft)'                 }          -9.81          -9.81    true 
+    {'d(p)/d(rpm_FL) = -y_FL*(dT/drpm)/Ixx = +a*dT/drpm/Ixx'       }      0.0074572       0.007457    true 
+    {'d(p)/d(rpm_FR) = -a*dT/drpm/Ixx'                             }     -0.0074572      -0.007457    true 
+    {'d(q)/d(rpm_FL) = +x_FL*(dT/drpm)/Iyy (x=+a)'                 }      0.0074572       0.007457    true 
+    {'d(r)/d(rpm_FL) = -spin*kQ*(dT/drpm)/Izz'                     }    -0.00061793    -0.00061792    true 
+    {'d(rpm)/d(rpm) = -1/tau'                                      }            -25            -25    true 
+    {'d(rpm)/d(u) = (drpm/du)/tau'                                 }     1.1605e+06     1.1605e+06    true 
+    {'d(dtheta_roll)/d(p) = 1'                                     }              1              1    true 
+    {'hover residual |f(x0,u0)| ~ 0'                               }              0              0    true 
+
+Open-loop poles: -25.000+0.000j  -25.000+0.000j  -25.000+0.000j  -25.000+0.000j  -0.343+0.000j  -0.229+0.000j  -0.229+0.000j  +0.000+0.000j  +0.000+0.000j  +0.000+0.000j  +0.000+0.000j  +0.000+0.000j  +0.000+0.000j  +0.000+0.000j  +0.000+0.000j  +0.000+0.000j  
+controllability rank (rpm-scaled) = 4 / 16
+
+== CLOSED LOOP, implemented code, baseline_v2 gains ==
+Equilibrium residual |F(x0)-x0| = 0 (should be ~0)
+Implemented closed loop: 27 states, max Re(s) = -0.1892 1/s  -> STABLE
+Slowest/least-damped poles (s-plane):
+    -0.1892   +0.0000j   |s|=  0.189  zeta= 1.000
+    -0.3248   +0.0000j   |s|=  0.325  zeta= 1.000
+    -0.3248   +0.0000j   |s|=  0.325  zeta= 1.000
+    -0.4838   +0.0000j   |s|=  0.484  zeta= 1.000
+    -1.0323   +0.6361j   |s|=  1.213  zeta= 0.851
+    -1.0323   -0.6361j   |s|=  1.213  zeta= 0.851
+    -1.0323   +0.6361j   |s|=  1.213  zeta= 0.851
+    -1.0323   -0.6361j   |s|=  1.213  zeta= 0.851
+    -1.1544   +0.0000j   |s|=  1.154  zeta= 1.000
+    -1.5306   +3.8783j   |s|=  4.169  zeta= 0.367
+Analytic lateral (roll/y) model poles, max Re = -0.3249:
+    -0.3249   +0.0000j
+    -1.0316   +0.6349j
+    -1.0316   -0.6349j
+    -1.5437   +3.8788j
+    -1.5437   -3.8788j
+   -23.3398   +0.0000j
