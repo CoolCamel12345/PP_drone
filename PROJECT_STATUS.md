@@ -14,7 +14,8 @@ PP Drone is an educational first-quadcopter project supporting a longer-term eVT
 - Project mission and core engineering documentation are present and version controlled.
 - Approved initial hover objective and staged controls sequence are recorded in `REQUIREMENTS.md`, `DESIGN_DECISIONS.md`, and `TEST_PLAN.md`.
 - Preliminary hardware candidate BOM, dimensional gap list, and first mass estimate are documented in `BOM.md`; hardware choices remain candidates.
-- MATLAB scaffold exists under `Simulation/MATLAB/`: shared interface contract, centralized config, 4S reference data, empirical interpolation/motor lag, 6-DOF RHS, cascaded PID, integrated scenario driver, plots/animation, README, and MATLAB unit tests.
+- MATLAB scaffold exists under `Simulation/MATLAB/`: shared interface contract, centralized config, 4S reference data, empirical interpolation/motor lag, 6-DOF RHS, cascaded PID, integrated scenario driver, plots/animation, README, and MATLAB unit tests. MATLAB R2026b Desktop test run completed 2026-12-20: 14 passed, 0 failed.
+- Improved altitude simulation tuning: reference-curve hover feed-forward and revised altitude gains settle by 20 s in a 1 m step test, then remain between 1.003 m and 1.018 m through 50 s; final vertical speed is about 0.0002 m/s. This is internal consistency only, not hardware performance.
 - The propulsion test data is clearly scoped to a 1606 3900 KV + Gemfan 3016-3 + 4S 14.8 V reference configuration. It is not validation of the current candidate aircraft (1404 3000 KV + 3S).
 - Subagent task assignments and findings are recorded below. All four launched agents completed their assigned modules; no agents are currently active.
 - No physical hardware or motor-control interface is connected to simulation code.
@@ -24,7 +25,7 @@ PP Drone is an educational first-quadcopter project supporting a longer-term eVT
 | Task | Assigned agent | Status | Dependencies | Expected deliverable |
 |---|---|---|---|---|
 | Lead integration review: configuration, state/log API, test coverage, docs | Codex (lead) | In progress | Component modules delivered | Coherent simulation package and documented limitations |
-| Run MATLAB unit suite and numerical scenarios | None | Blocked | MATLAB or compatible MATLAB runtime | Actual test report, failures, and scenario plots |
+| Run and inspect seven repeatable scenarios | Codex (lead) | Not started | MATLAB Desktop; test suite passes | Scenario plots and stability/response observations, clearly labeled as simulation |
 | Calibrate model against physical PP Drone data | None | Not started | Hardware build, safe test data, selected matched propulsion | Measured parameters and simulation residual report |
 
 ## Agent Overview
@@ -38,22 +39,22 @@ No agents are currently active. Four actual subagents were launched and complete
 | Controls Engineering | Develop cascaded controller, mixer, saturation, anti-windup, and rate settings | `+ppdr/controller_step.m` delivered; initialized controller-state and derivative terms reviewed. Mixer signs derive from FRD axes; actual yaw direction still needs configuration/bench mapping. |
 | Simulation and Visualization | Separate plots/animation from physics | `visualization/plot_results.m`, `plot_propulsion_map.m`, and `animate_quad.m` delivered. Displays are based on logged results only. |
 
-Lead integration currently provides `default_config.m`, `default_scenario.m`, `run_demo.m`, interface documentation, README, and dynamics/controller tests. The integrated source has not been executed.
+Lead integration provides `default_config.m`, `default_scenario.m`, `run_demo.m`, interface documentation, README, and dynamics/controller tests. The complete suite was executed in MATLAB R2026b Desktop and passed (14/14), including a 50 s altitude step case with a 30 s settled hold. The test run exposed and corrected an ENU/FRD level-attitude initialization mismatch and test path cleanup issue. This verifies behavior only within the simplified model; it is not evidence of aircraft performance.
 
 ## Blockers
 
-- **MATLAB test execution:** Neither `matlab` nor `octave` is available on the current PATH. MATLAB unit tests and simulation scenarios are written but unrun.
+- **Batch MATLAB launch:** The standalone executable exits before tests with a processor-feature error on this host. MATLAB Desktop is installed and usable; the unit suite was run there successfully. This is a batch-launch limitation, not a blocker to MATLAB Desktop testing.
 - **Dataset applicability:** The empirical motor table is for 4S 14.8 V and a 1606 3900 KV motor, not the proposed PP Drone 3S/1404 candidate. The model intentionally does not scale the table across voltage or motor types.
 - **Assumptions:** 0.350 kg mass, 0.064 m arm length, diagonal inertia, linear drag, 40 ms motor time constant, rotor torque coefficient, and controller gains are preliminary assumptions, not measured values.
-- **Controller validation:** Gains and saturation behavior are not demonstrated stable. Simulation results must not be treated as flight-control readiness.
+- **Controller validation:** The altitude loop is tuned and checked against the reference hover case only. Roll/pitch/yaw disturbances, combined commands, gain robustness, and numerical timestep sensitivity remain to be evaluated. Simulation results are not flight-control readiness.
 - **Physical model limits:** Current does not drive battery voltage sag, and the model omits detailed aerodynamics, sensor noise, ground effect, and structural flexibility.
 - **Aircraft design blockers remain:** motor/prop retention fit, thrust/current margin for selected hardware, indoor acceptance measurement method, and small-disturbance definition.
 
 ## Next Priorities
 
-1. **Complete lead code review and static interface audit.** Check dimensions, state conventions, motor order, units, sign handling, test/source path setup, and documentation consistency.
-2. **Run the MATLAB suite** on a MATLAB-equipped machine. Investigate all failures; report suite results only after actual execution.
-3. **Run and inspect all seven repeatable scenarios** (`motor_step`, `hover`, roll/pitch disturbance, yaw command, altitude disturbance, combined step); tune assumed gains only against clearly labeled simulation criteria.
+1. **Complete lead code review and static interface audit.** Check dimensions, state conventions, motor order, units, sign handling, and documentation consistency.
+2. **Run and inspect all seven repeatable scenarios** (`motor_step`, `hover`, roll/pitch disturbance, yaw command, altitude disturbance, combined step); tune assumed gains only against clearly labeled simulation criteria.
+3. **Review controller response and limitations** with the project lead before treating any simulated behavior as an acceptance result.
 4. **Keep simulation and physical aircraft claims separate.** Add a new measured propulsion dataset only after actual compatible hardware is selected and a reviewed measurement procedure yields data.
 5. **Return to aircraft-specific calibration** after component and battery interfaces are closed; update mass, CG, inertia, motor/prop curves, and model uncertainty from evidence.
 

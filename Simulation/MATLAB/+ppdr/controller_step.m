@@ -18,7 +18,11 @@ for k=1:3
         cs.rate.(names{k}).prev_measurement=omega(k); % seed D; avoid startup kick
     end
 end
-[roll,pitch,yaw]=quat_to_euler_zyx(q); att=[roll;pitch;yaw];
+% Convert body-to-ENU attitude to deviation from the level FRD-to-ENU
+% orientation (180 deg about body X), then extract control Euler angles.
+q_level=[0;1;0;0];
+q_rel=quat_multiply([q_level(1);-q_level(2:4)],q);
+[roll,pitch,yaw]=quat_to_euler_zyx(q_rel); att=[roll;pitch;yaw];
 
 % Altitude PID -> collective around an assumed hover command.
 ze=reference.position_m(3)-pos(3);
@@ -97,5 +101,9 @@ w=q(1); x=q(2); yy=q(3); z=q(4);
 r=atan2(2*(w*x+yy*z),1-2*(x*x+yy*yy));
 t=2*(w*yy-z*x); p=asin(min(max(t,-1),1));
 y=atan2(2*(w*z+x*yy),1-2*(yy*yy+z*z));
+end
+function q=quat_multiply(a,b)
+q=[a(1)*b(1)-dot(a(2:4),b(2:4)); ...
+    a(1)*b(2:4)+b(1)*a(2:4)+cross(a(2:4),b(2:4))];
 end
 function y=clamp(x,lo,hi), y=min(max(x,lo),hi); end

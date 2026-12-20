@@ -14,6 +14,7 @@ The brief's supplied propulsion data is a measured reference case for one 1606 3
 - Body frame: right-handed FRD; +X nose/forward, +Y right wing, +Z down.
 - Position and velocity are expressed in ENU.
 - Attitude uses a scalar-first quaternion `q_wxyz` that rotates body vectors into ENU. Normalize it after numerical integration; document sign/order in every API.
+- For these frame definitions, the level body-to-ENU attitude is `[0;1;0;0]` (180° rotation about body X); `[1;0;0;0]` is not level. The controller maps attitude to this level-relative convention before computing Euler errors.
 - Body angular velocity is `[p;q;r]` in rad/s.
 - Motor order is 1 front-left, 2 front-right, 3 rear-right, 4 rear-left. Motor positions in body frame are `[+a,-a,0]`, `[+a,+a,0]`, `[-a,+a,0]`, `[-a,-a,0]`, where `a = arm_length/sqrt(2)` for a square X layout and `arm_length` is center-to-motor distance.
 - Each rotor thrust acts in body `-Z`. Rotor reaction torque signs must be explicitly declared in the config and checked with independent hand calculations; do not infer them from UI motor labels.

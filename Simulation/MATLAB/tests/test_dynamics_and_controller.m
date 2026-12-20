@@ -8,10 +8,6 @@ addpath(matlabRoot);
 testCase.TestData.matlabRoot = matlabRoot;
 end
 
-function teardownOnce(testCase)
-rmpath(testCase.TestData.matlabRoot);
-end
-
 function testLevelHoverEquilibrium(testCase)
 cfg=ppdr.default_config(); s=level_state();
 each=cfg.vehicle.mass_kg*cfg.env.gravity_mps2/4;
@@ -31,6 +27,7 @@ end
 
 function testQuaternionKinematics(testCase)
 cfg=ppdr.default_config(); s=level_state(); s.omega_body_radps=[1;0;0];
+s.q_wxyz=[1;0;0;0]; % Isolate quaternion derivative convention from level-frame mapping.
 [d,~]=ppdr.rigid_body_rhs(s,zeros(4,1),cfg);
 verifyEqual(testCase,d.q_wxyz,[0;0.5;0;0],'AbsTol',1e-12);
 end
@@ -71,6 +68,14 @@ verifyTrue(testCase,all(isfinite(results.omega_body_radps(:))));
 verifyTrue(testCase,all(isfinite(results.motor_rpm(:))));
 end
 
+function testHoverAltitudeConverges(testCase)
+cfg=ppdr.default_config(); cfg.simulation.duration_s=50;
+results=run_demo(cfg,false,ppdr.default_scenario('hover'));
+holdWindow=results.time_s>=20;
+verifyLessThanOrEqual(testCase,max(abs(results.position_m(holdWindow,3)-1)),0.03);
+verifyLessThanOrEqual(testCase,abs(results.velocity_mps(end,3)),0.01);
+end
+
 function testScenarioCatalog(testCase)
 names={'motor_step','hover','roll_disturbance','pitch_disturbance', ...
     'yaw_command','altitude_disturbance','combined_step'};
@@ -83,6 +88,6 @@ end
 
 function s=level_state()
 s=struct('position_m',[0;0;0],'velocity_mps',[0;0;0], ...
-    'q_wxyz',[1;0;0;0],'omega_body_radps',[0;0;0], ...
+    'q_wxyz',[0;1;0;0],'omega_body_radps',[0;0;0], ...
     'motor_rpm',zeros(4,1));
 end

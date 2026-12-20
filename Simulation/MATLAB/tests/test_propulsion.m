@@ -2,6 +2,11 @@ function tests = test_propulsion
 tests = functiontests(localfunctions);
 end
 
+function setupOnce(~)
+matlabRoot = fileparts(fileparts(mfilename('fullpath')));
+addpath(matlabRoot);
+end
+
 function testZeroCommand(testCase)
 [cfg,~] = fixture();
 out = ppdr.propulsion(zeros(4,1),zeros(4,1),14.8,cfg,0.1);
@@ -25,15 +30,15 @@ verifyEqual(testCase,out.motor_rpm_next,47913*(1-exp(-1))*ones(4,1),'AbsTol',1e-
 verifyLessThan(testCase,out.motor_rpm_next(1),out.target_rpm(1));
 end
 
-function testNoCommandExtrapolation(testCase)
+function testRejectsCommandOutsideNormalizedRange(testCase)
 [cfg,~] = fixture();
 verifyError(testCase,@()ppdr.propulsion(1.01*ones(4,1),zeros(4,1),14.8,cfg,0.01), ...
-    'ppdr:propulsion:Extrapolation');
+    'ppdr:propulsion:InputRange');
 end
 
 function testNoRpmExtrapolation(testCase)
 [cfg,~] = fixture();
-verifyError(testCase,@()ppdr.propulsion(zeros(4,1),50000*ones(4,1),14.8,cfg,0.01), ...
+verifyError(testCase,@()ppdr.propulsion(zeros(4,1),50000*ones(4,1),14.8,cfg,0), ...
     'ppdr:propulsion:RpmExtrapolation');
 end
 

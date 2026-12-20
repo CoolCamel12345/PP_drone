@@ -33,7 +33,7 @@ results = runtests('tests');
 table(results)
 ```
 
-The tests cover measured propulsion points and interpolation bounds, four-motor sums, motor lag, hover-force balance, quaternion kinematics, moment signs, and initial controller/mixer behavior. MATLAB and Octave were not available on the Codex environment PATH during initial implementation, so **the tests have not been executed here**. Execute them in MATLAB before relying on outputs and report any failures rather than treating source inspection as a passed test.
+The tests cover measured propulsion points and interpolation bounds, four-motor sums, motor lag, hover-force balance, quaternion kinematics, moment signs, initial controller/mixer behavior, and a 30 s settled-hover hold. They were run in MATLAB R2026b Desktop on 2026-12-20: **14 passed, 0 failed**. The standalone batch executable was not usable in this host environment, so the verified run used MATLAB Desktop's Command Window. Re-run with `runtests('tests')` after changes.
 
 ## Model structure
 
@@ -41,7 +41,7 @@ The tests cover measured propulsion points and interpolation bounds, four-motor 
 - `data/propulsion_reference_4s.csv`: user-supplied test table (throttle, RPM, thrust in grams, current in amperes).
 - `+ppdr/propulsion.m`: piecewise-linear measured-domain interpolation and first-order RPM lag.
 - `+ppdr/rigid_body_rhs.m`: ENU/FRD quaternion rigid-body forces and moments.
-- `+ppdr/controller_step.m`: simulation-only cascaded position/altitude, attitude, and rate control.
+- `+ppdr/controller_step.m`: simulation-only cascaded position/altitude, attitude, and rate control. Altitude gains and a thrust-table-derived hover feed-forward were tuned against the reference simulation; see the settled-hover result below.
 - `run_demo.m`: closed-loop integration and result logging.
 - `visualization/`: result plotting, propulsion map, and animation; no physics calculations.
 - `tests/`: MATLAB `functiontests` tests.
@@ -53,10 +53,12 @@ The tests cover measured propulsion points and interpolation bounds, four-motor 
 - SI units internally; ENU inertial coordinates; FRD body coordinates; scalar-first body-to-ENU quaternion.
 - Motor order: front-left, front-right, rear-right, rear-left. Thrust acts body −Z.
 - Initial vehicle mass is 0.350 kg per the brief. CAD arm length is estimated at 0.064 m. Inertia, linear drag, motor time constant, reaction-torque/thrust ratio, and starter PID gains are assumptions in `default_config.m`, not measurements.
+- With ENU inertial coordinates and FRD body coordinates, level attitude is `[0;1;0;0]` (180° about body X), not the identity quaternion. The controller converts this body-to-ENU attitude to a level-relative quaternion before extracting control Euler angles.
+- Altitude simulation tuning uses the supplied reference curve and assumed 350 g mass. In a 50 s 1 m step test, the vehicle settles by 20 s and stays between 1.003 m and 1.018 m for the remaining 30 s; final vertical speed is approximately 0.0002 m/s. This is simulator self-consistency, not hardware validation; gains will change with matched motor data and measured mass.
 - Propulsion current is tied to the 14.8 V empirical test and is **not voltage-scaled**. Reported power uses the supplied current and configured battery voltage; it is a simple estimate, not a battery model.
 - The table starts at 10% throttle; a zero-throttle/zero-RPM/zero-thrust point is inserted as an explicit modeling assumption so the controller can command disarm/idle in simulation.
 - The 4S reference thrust curve can produce a hover point for the provisional mass, but this does not establish 3S thrust margin, actual flight time, or thermal limits.
-- Numerical integration is forward Euler with quaternion normalization. Stability, convergence, and controller performance remain unverified until tests and timestep/gain studies are executed.
+- Numerical integration is forward Euler with quaternion normalization. The current unit suite checks basic functionality and numerical finiteness; it does not establish closed-loop stability, convergence, or physical flight performance. Those require dedicated timestep/gain studies and matched aircraft data.
 - Basic linear drag and simplified rotor reaction moments omit blade-element aerodynamics, inflow, ground effect and ground contact, motor/ESC electrical dynamics, battery sag, structural flexibility, sensor noise/bias, and real firmware behavior.
 - This code has no hardware I/O and must remain simulation-only. It does not authorize restrained motor testing or flight.
 

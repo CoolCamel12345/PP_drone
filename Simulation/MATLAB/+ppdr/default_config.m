@@ -49,14 +49,22 @@ cfg.controller.attitude_roll = struct('kp',4.0,'ki',0.0,'kd',0, ...
 cfg.controller.attitude_pitch = cfg.controller.attitude_roll;
 cfg.controller.attitude_yaw = struct('kp',2.0,'ki',0.0,'kd',0, ...
     'integral_limit',0.2,'derivative_tau_s',0.02,'output_limit',1.0);
-cfg.controller.altitude = struct('kp',2.0,'ki',0.5,'kd',0.8, ...
-    'integral_limit',0.5,'derivative_tau_s',0.15,'output_limit',0.35);
+cfg.controller.altitude = struct('kp',0.4,'ki',0.02,'kd',1.0, ...
+    'integral_limit',0.5,'derivative_tau_s',0.05,'output_limit',0.10);
 cfg.controller.position_kp = [1.0;1.0];         % P-D accel command tuning starter
 cfg.controller.position_kd = [1.4;1.4];
 cfg.controller.max_horizontal_accel_mps2 = 2.0;
 cfg.controller.max_tilt_rad = deg2rad(15);
 cfg.controller.max_rate_radps = [3.0;3.0;2.0];
-cfg.controller.hover_command = 0.43;             % Rough from 350g / 4S reference table
+% Calibrate collective feed-forward against the configured reference curve.
+% This is only an internal simulation trim, not a 3S aircraft prediction.
+command_grid = linspace(0,max(cfg.propulsion.throttle_percent)/100,1001)';
+rpm_grid = interp1([0;cfg.propulsion.throttle_percent(:)/100], ...
+    [0;cfg.propulsion.rpm(:)],command_grid,'linear');
+thrust_grid = interp1([0;cfg.propulsion.rpm(:)], ...
+    [0;cfg.propulsion.thrust_N(:)],rpm_grid,'linear');
+cfg.controller.hover_command = interp1(thrust_grid,command_grid, ...
+    cfg.vehicle.mass_kg*cfg.env.gravity_mps2/4,'linear');
 cfg.controller.antiwindup_gain = 0.5;
 % Mixer produces [FL;FR;RR;RL]. Roll: -yT; pitch: xT; yaw:
 % -spin_sign*Q. These signs are provisional and must be bench/log verified.
@@ -72,7 +80,8 @@ cfg.simulation.dt_s = 0.002;                    % 500 Hz numerical step
 cfg.simulation.duration_s = 10;
 cfg.simulation.initial_position_m = [0;0;0];
 cfg.simulation.initial_velocity_mps = [0;0;0];
-cfg.simulation.initial_q_wxyz = [1;0;0;0];
+% At level, body FRD must be rotated 180 deg about X to align with ENU.
+cfg.simulation.initial_q_wxyz = [0;1;0;0];
 cfg.simulation.initial_omega_body_radps = [0;0;0];
 cfg.simulation.initial_motor_rpm = zeros(4,1);
 cfg.simulation.battery_voltage_V = 14.8;         % Reference propulsion case
