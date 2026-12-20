@@ -1,0 +1,140 @@
+{
+  "A": {
+    "step_objects_with_solids": 14,
+    "step_solids": 26,
+    "step_all_valid": true,
+    "stl": {
+      "BatteryDrawer.stl": {
+        "facets": 64,
+        "closed_solid": true,
+        "volume_mm3": 8402.4
+      },
+      "ShellLower.stl": {
+        "facets": 8028,
+        "closed_solid": true,
+        "volume_mm3": 34121.8
+      },
+      "ShellUpper.stl": {
+        "facets": 1368,
+        "closed_solid": true,
+        "volume_mm3": 19487.1
+      }
+    }
+  },
+  "B": {
+    "step_objects_with_solids": 24,
+    "step_solids": 46,
+    "step_all_valid": true,
+    "stl": {
+      "Arm.stl": {
+        "facets": 1166,
+        "closed_solid": true,
+        "volume_mm3": 4057.3
+      },
+      "BottomPlate.stl": {
+        "facets": 2164,
+        "closed_solid": true,
+        "volume_mm3": 12516.4
+      },
+      "Hatch.stl": {
+        "facets": 496,
+        "closed_solid": true,
+        "volume_mm3": 4840.8
+      },
+      "MotorCassette.stl": {
+        "facets": 1556,
+        "closed_solid": true,
+        "volume_mm3": 1214.7
+      },
+      "Skid.stl": {
+        "facets": 388,
+        "closed_solid": true,
+        "volume_mm3": 6002.0
+      },
+      "TopPlate.stl": {
+        "facets": 3148,
+        "closed_solid": true,
+        "volume_mm3": 11818.5
+      }
+    }
+  },
+  "C": {
+    "step_objects_with_solids": 20,
+    "step_solids": 38,
+    "step_all_valid": true,
+    "stl": {
+      "BatteryRailClip.stl": {
+        "facets": 1488,
+        "closed_solid": true,
+        "volume_mm3": 10645.5
+      },
+      "BladeArm.stl": {
+        "facets": 1560,
+        "closed_solid": true,
+        "volume_mm3": 2956.2
+      },
+      "Canopy.stl": {
+        "facets": 828,
+        "closed_solid": true,
+        "volume_mm3": 6947.8
+      },
+      "SkidLoop.stl": {
+        "facets": 408,
+        "closed_solid": true,
+        "volume_mm3": 4718.0
+      },
+      "SpinePlate.stl": {
+        "facets": 3876,
+        "closed_solid": true,
+        "volume_mm3": 13766.0
+      }
+    }
+  },
+  "D": {
+    "step_objects_with_solids": 29,
+    "step_solids": 56,
+    "step_all_valid": true,
+    "stl": {
+      "ArmourLid.stl": {
+        "facets": 2564,
+        "closed_solid": true,
+        "volume_mm3": 25530.5
+      },
+      "ArmourTub.stl": {
+        "facets": 4236,
+        "closed_solid": true,
+        "volume_mm3": 48987.4
+      },
+      "BatteryCradle.stl": {
+        "facets": 732,
+        "closed_solid": true,
+        "volume_mm3": 13036.4
+      },
+      "CrossBrace.stl": {
+        "facets": 12,
+        "closed_solid": true,
+        "volume_mm3": 4032.0
+      },
+      "DeepArm.stl": {
+        "facets": 1428,
+        "closed_solid": true,
+        "volume_mm3": 3904.5
+      },
+      "PropGuard.stl": {
+        "facets": 1444,
+        "closed_solid": true,
+        "volume_mm3": 13314.7
+      },
+      "RollBar.stl": {
+        "facets": 416,
+        "closed_solid": true,
+        "volume_mm3": 2803.4
+      },
+      "TallLeg.stl": {
+        "facets": 416,
+        "closed_solid": true,
+        "volume_mm3": 6726.5
+      }
+    }
+  }
+}

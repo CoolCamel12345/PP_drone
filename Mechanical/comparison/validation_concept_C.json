@@ -1,0 +1,247 @@
+{
+ "concept": "C",
+ "parts": [
+  {
+   "part": "C_battery_cradle",
+   "non_manifold_edges": 0,
+   "volume_mm3": 6134.1,
+   "stl_volume_mm3": 6134.1,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -15.5,
+     -37.0,
+     2.0
+    ],
+    [
+     15.5,
+     37.0,
+     19.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "C_fc_pod",
+   "non_manifold_edges": 0,
+   "volume_mm3": 4845.8,
+   "stl_volume_mm3": 4845.8,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -20.0,
+     -20.0,
+     -13.4
+    ],
+    [
+     20.0,
+     20.0,
+     -2.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "C_fc_pod_cover",
+   "non_manifold_edges": 0,
+   "volume_mm3": 1829.4,
+   "stl_volume_mm3": 1829.4,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -20.0,
+     -20.0,
+     -14.6
+    ],
+    [
+     20.0,
+     20.0,
+     -13.4
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "C_frame_plate",
+   "non_manifold_edges": 0,
+   "volume_mm3": 16382.8,
+   "stl_volume_mm3": 16382.8,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -67.5,
+     -52.5,
+     -2.0
+    ],
+    [
+     67.5,
+     52.5,
+     2.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "C_nose_fairing",
+   "non_manifold_edges": 0,
+   "volume_mm3": 2017.6,
+   "stl_volume_mm3": 2017.6,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     18.0,
+     -6.9,
+     2.0
+    ],
+    [
+     65.0,
+     6.9,
+     10.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "C_skid_rail_L",
+   "non_manifold_edges": 0,
+   "volume_mm3": 1135.1,
+   "stl_volume_mm3": 1135.1,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -46.0,
+     19.0,
+     -25.0
+    ],
+    [
+     46.0,
+     23.0,
+     -21.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "C_skid_rail_R",
+   "non_manifold_edges": 0,
+   "volume_mm3": 1135.1,
+   "stl_volume_mm3": 1135.1,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -46.0,
+     -23.0,
+     -25.0
+    ],
+    [
+     46.0,
+     -19.0,
+     -21.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "C_skid_strut_LA",
+   "non_manifold_edges": 0,
+   "volume_mm3": 349.7,
+   "stl_volume_mm3": 349.7,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -34.0,
+     19.6,
+     -23.0
+    ],
+    [
+     -25.0,
+     22.4,
+     -2.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "C_skid_strut_LF",
+   "non_manifold_edges": 0,
+   "volume_mm3": 349.7,
+   "stl_volume_mm3": 349.7,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     25.0,
+     19.6,
+     -23.0
+    ],
+    [
+     34.0,
+     22.4,
+     -2.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "C_skid_strut_RA",
+   "non_manifold_edges": 0,
+   "volume_mm3": 349.7,
+   "stl_volume_mm3": 349.7,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -34.0,
+     -22.4,
+     -23.0
+    ],
+    [
+     -25.0,
+     -19.6,
+     -2.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "C_skid_strut_RF",
+   "non_manifold_edges": 0,
+   "volume_mm3": 349.7,
+   "stl_volume_mm3": 349.7,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     25.0,
+     -22.4,
+     -23.0
+    ],
+    [
+     34.0,
+     -19.6,
+     -2.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "C_tail_fairing",
+   "non_manifold_edges": 0,
+   "volume_mm3": 777.3,
+   "stl_volume_mm3": 777.3,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -65.4,
+     -5.2,
+     2.0
+    ],
+    [
+     -46.0,
+     5.2,
+     7.1
+    ]
+   ],
+   "valid": true
+  }
+ ],
+ "all_valid": true,
+ "n": 12
+}

@@ -1,0 +1,241 @@
+{
+ "concept": "A",
+ "title": "CONCEPT A - COMPACT TACTICAL",
+ "span_mm": [
+  150.0,
+  159.2,
+  57.9
+ ],
+ "parts": [
+  {
+   "name": "A_deck_lower_with_arms",
+   "kind": "printed",
+   "volume_mm3": 33257.5,
+   "mass_100pct_g": 41.24
+  },
+  {
+   "name": "A_cover_upper",
+   "kind": "printed",
+   "volume_mm3": 13049.4,
+   "mass_100pct_g": 16.18
+  },
+  {
+   "name": "A_sensor_window",
+   "kind": "marking"
+  },
+  {
+   "name": "A_FC_ESC_stack_PLACEHOLDER",
+   "kind": "hardware"
+  },
+  {
+   "name": "A_deck_screw_-26_-14",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_deck_screw_-26_14",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_deck_screw_6_-15",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_deck_screw_6_15",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_battery_pod",
+   "kind": "printed",
+   "volume_mm3": 16667.6,
+   "mass_100pct_g": 20.67
+  },
+  {
+   "name": "A_pod_door",
+   "kind": "printed",
+   "volume_mm3": 1914.6,
+   "mass_100pct_g": 2.37
+  },
+  {
+   "name": "A_pod_latch_accent",
+   "kind": "marking"
+  },
+  {
+   "name": "A_battery_PLACEHOLDER_64x28x20",
+   "kind": "hardware"
+  },
+  {
+   "name": "A_pod_screw_-30_-9",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_pod_screw_-30_9",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_pod_screw_22_-10",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_pod_screw_22_10",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_foot_FL",
+   "kind": "printed",
+   "volume_mm3": 1620.3,
+   "mass_100pct_g": 2.01
+  },
+  {
+   "name": "A_foot_pad_FL",
+   "kind": "hardware"
+  },
+  {
+   "name": "A_foot_FR",
+   "kind": "printed",
+   "volume_mm3": 1620.3,
+   "mass_100pct_g": 2.01
+  },
+  {
+   "name": "A_foot_pad_FR",
+   "kind": "hardware"
+  },
+  {
+   "name": "A_foot_RR",
+   "kind": "printed",
+   "volume_mm3": 1620.3,
+   "mass_100pct_g": 2.01
+  },
+  {
+   "name": "A_foot_pad_RR",
+   "kind": "hardware"
+  },
+  {
+   "name": "A_foot_RL",
+   "kind": "printed",
+   "volume_mm3": 1620.3,
+   "mass_100pct_g": 2.01
+  },
+  {
+   "name": "A_foot_pad_RL",
+   "kind": "hardware"
+  },
+  {
+   "name": "A_motor_FL",
+   "kind": "hardware"
+  },
+  {
+   "name": "A_prop_FL",
+   "kind": "prop"
+  },
+  {
+   "name": "A_motor_screw_FL_-4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_motor_screw_FL_-4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_motor_screw_FL_4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_motor_screw_FL_4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_motor_FR",
+   "kind": "hardware"
+  },
+  {
+   "name": "A_prop_FR",
+   "kind": "prop"
+  },
+  {
+   "name": "A_motor_screw_FR_-4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_motor_screw_FR_-4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_motor_screw_FR_4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_motor_screw_FR_4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_motor_RR",
+   "kind": "hardware"
+  },
+  {
+   "name": "A_prop_RR",
+   "kind": "prop"
+  },
+  {
+   "name": "A_motor_screw_RR_-4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_motor_screw_RR_-4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_motor_screw_RR_4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_motor_screw_RR_4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_motor_RL",
+   "kind": "hardware"
+  },
+  {
+   "name": "A_prop_RL",
+   "kind": "prop"
+  },
+  {
+   "name": "A_motor_screw_RL_-4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_motor_screw_RL_-4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_motor_screw_RL_4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_motor_screw_RL_4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "A_label.001",
+   "kind": "marking"
+  },
+  {
+   "name": "A_accent_stripe",
+   "kind": "marking"
+  }
+ ],
+ "printed_volume_mm3": 71370.0,
+ "printed_mass_100pct_upper_bound_g": 88.5,
+ "checks": {
+  "prop_gap_mm": 14.0,
+  "vertical_clearance_mm": 3.5,
+  "prop_overlap": false,
+  "pass": true
+ },
+ "assumptions": [
+  "Hardware envelopes are candidate/placeholder values (BOM.md)",
+  "Prop blade plane estimated 17.5 mm above motor base; real hub/shaft retention unverified",
+  "Mass shown is a 100%-infill geometric upper bound; no slicer or structural analysis run"
+ ],
+ "stl_files": 8
+}

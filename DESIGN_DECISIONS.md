@@ -115,6 +115,13 @@ This log records consequential choices, alternatives, rationale, assumptions, an
 - **Rationale:** The values were unmeasured assumptions (2e-4 to 3e-4 N·m·s/rad). Ignoring damping is simple and conservative: real damping would only add stability margin. Re-add only if bench or flight-derived data justify it.
 - **Verification:** unit tests 24/24, all seven scenarios bit-identical to the prior code, pilot validation 44/44 after removal.
 
+### DD-015 — Mechanical concept direction (2026-12-20)
+
+- **Status:** Proposed (needs project-lead approval). Conceptual geometry only.
+- **Decision (proposed):** Develop Concept B (Modular Industrial: two-plate chassis, replaceable arms and motor cassettes, top service hatch) as the next baseline, borrowing visual cues from Concept A and weight discipline from Concept C. Concept D's prop guards are a possible later variant.
+- **Rationale:** highest unweighted judgement score (B 35, C 31, A 29, D 24 of 45), all flat printable parts, easy FC access, crash-repairable. See [Mechanical/comparison/ENGINEERING_COMPARISON.md](Mechanical/comparison/ENGINEERING_COMPARISON.md).
+- **Open / not validated:** no structural, aerodynamic or thermal analysis; Blender and FreeCAD models differ in layout details; hardware dimensions are placeholders; B hatch has 3.75 mm plan clearance to the prop disc in the FreeCAD model; B is the tallest concept (CG unassessed).
+
 ## 3. Open decisions
 
 1. Define arm joint, fastener count, repair time target, and serviceability.

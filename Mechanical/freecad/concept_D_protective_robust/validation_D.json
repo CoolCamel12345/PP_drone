@@ -1,0 +1,273 @@
+{
+  "concept": "D",
+  "file": "/Users/warrenschindler/Documents/PP_drone/PP_drone/Mechanical/freecad/concept_D_protective_robust/PPDrone_Concept_D_Master.FCStd",
+  "date": "2026-12-20",
+  "note": "Geometric checks only. Mass is an upper-bound geometric estimate (PLA 1.24 g/cm3, 100% infill), NOT slicer output. No structural/flight validation.",
+  "bodies": {
+    "ArmourTub": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 48991.23,
+      "bbox_mm": [
+        -53.74,
+        -53.74,
+        0.0,
+        53.74,
+        53.74,
+        24.0
+      ]
+    },
+    "ArmourLid": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 25533.1,
+      "bbox_mm": [
+        -46.0,
+        -29.0,
+        0.0,
+        46.0,
+        29.0,
+        16.0
+      ]
+    },
+    "RollBar": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 2803.05,
+      "bbox_mm": [
+        -4.0,
+        -26.0,
+        -0.0,
+        4.0,
+        26.0,
+        16.0
+      ]
+    },
+    "DeepArm": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 3903.07,
+      "bbox_mm": [
+        -9.0,
+        -7.0,
+        0.0,
+        26.0,
+        7.0,
+        18.0
+      ]
+    },
+    "PropGuard": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 13322.66,
+      "bbox_mm": [
+        -45.75,
+        -45.75,
+        0.0,
+        45.75,
+        45.75,
+        15.0
+      ]
+    },
+    "TallLeg": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 6725.57,
+      "bbox_mm": [
+        -9.0,
+        -4.0,
+        -0.0,
+        34.0,
+        4.0,
+        46.0
+      ]
+    },
+    "CrossBrace": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 4032.0,
+      "bbox_mm": [
+        -3.0,
+        -56.0,
+        0.0,
+        3.0,
+        56.0,
+        6.0
+      ]
+    },
+    "BatteryCradle": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 13036.04,
+      "bbox_mm": [
+        -30.0,
+        -19.4,
+        -24.9,
+        30.0,
+        19.4,
+        0.0
+      ]
+    },
+    "PROPDISC_template": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 4596.35,
+      "bbox_mm": [
+        -38.25,
+        -38.25,
+        0.0,
+        38.25,
+        38.25,
+        1.0
+      ]
+    },
+    "PLACEHOLDER_Motor": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 5722.87,
+      "bbox_mm": [
+        -9.95,
+        -9.95,
+        0.0,
+        9.95,
+        9.95,
+        18.4
+      ]
+    },
+    "PLACEHOLDER_Battery": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 35840.0,
+      "bbox_mm": [
+        -32.0,
+        -14.0,
+        0.0,
+        32.0,
+        14.0,
+        20.0
+      ]
+    },
+    "PLACEHOLDER_FC_Stack": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 8070.36,
+      "bbox_mm": [
+        -16.0,
+        -16.0,
+        0.0,
+        16.0,
+        16.0,
+        8.0
+      ]
+    }
+  },
+  "assembly_bbox_mm": {
+    "x": [
+      -95.25,
+      95.25
+    ],
+    "y": [
+      -95.25,
+      95.25
+    ],
+    "z": [
+      -34.0,
+      56.0
+    ],
+    "L_W_H": [
+      190.5,
+      190.5,
+      90.0
+    ]
+  },
+  "link_count": {
+    "printed": 18,
+    "propdiscs": 4,
+    "placeholders": 6
+  },
+  "prop_disc_gaps_mm": {
+    "PROPDISC_FL-PROPDISC_FR": 22.5,
+    "PROPDISC_FL-PROPDISC_RR": 63.51,
+    "PROPDISC_FL-PROPDISC_RL": 22.5,
+    "PROPDISC_FR-PROPDISC_RR": 22.5,
+    "PROPDISC_FR-PROPDISC_RL": 63.51,
+    "PROPDISC_RR-PROPDISC_RL": 22.5
+  },
+  "interferences_gt_1mm3_informational": [
+    [
+      "TallLeg_FL",
+      "CrossBrace_F",
+      311.3
+    ],
+    [
+      "TallLeg_FR",
+      "CrossBrace_F",
+      311.3
+    ],
+    [
+      "TallLeg_RR",
+      "CrossBrace_R",
+      311.3
+    ],
+    [
+      "TallLeg_RL",
+      "CrossBrace_R",
+      311.3
+    ]
+  ],
+  "printed_volume_mm3_per_instance": {
+    "ArmourTub_inst": 48991.2,
+    "ArmourLid_inst": 25533.1,
+    "RollBar_inst": 2803.0,
+    "BatteryCradle_inst": 13036.0,
+    "DeepArm_FL": 3903.1,
+    "TallLeg_FL": 6725.6,
+    "PropGuard_FL": 13322.7,
+    "DeepArm_FR": 3903.1,
+    "TallLeg_FR": 6725.6,
+    "PropGuard_FR": 13322.7,
+    "DeepArm_RR": 3903.1,
+    "TallLeg_RR": 6725.6,
+    "PropGuard_RR": 13322.7,
+    "DeepArm_RL": 3903.1,
+    "TallLeg_RL": 6725.6,
+    "PropGuard_RL": 13322.7,
+    "CrossBrace_F": 4032.0,
+    "CrossBrace_R": 4032.0
+  },
+  "printed_total_volume_cm3": 194.23,
+  "printed_mass_upper_bound_g_PLA_1.24_100pct_infill": 240.8,
+  "mass_note": {
+    "motor_4x_g": "not estimated (candidate hardware)",
+    "note": "Mass excludes electronics, motors, props, fasteners, battery."
+  },
+  "checks": {
+    "no_objects_in_error_after_reopen_recompute": {
+      "pass": true,
+      "detail": []
+    },
+    "all_bodies_valid_single_solid_positive_volume": {
+      "pass": true,
+      "detail": []
+    },
+    "every_pad_adds_and_pocket_fillet_removes_volume": {
+      "pass": true,
+      "detail": []
+    },
+    "all_sketches_solved_and_fully_constrained": {
+      "pass": true,
+      "detail": []
+    },
+    "four_prop_discs_present": {
+      "pass": true,
+      "detail": 4
+    },
+    "prop_disc_min_gap_>=8mm": {
+      "pass": true,
+      "detail": 22.5
+    },
+    "no_printed_part_intersects_prop_disc": {
+      "pass": true,
+      "detail": []
+    },
+    "printed_to_prop_disc_clearance_>=3mm": {
+      "pass": true,
+      "detail": {
+        "min_mm": 3.5,
+        "pair": [
+          "PropGuard_FL",
+          "PROPDISC_FL"
+        ]
+      }
+    }
+  },
+  "overall_pass": true
+}

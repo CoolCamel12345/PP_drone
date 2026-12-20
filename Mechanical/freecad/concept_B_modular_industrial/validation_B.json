@@ -1,0 +1,229 @@
+{
+  "concept": "B",
+  "file": "/Users/warrenschindler/Documents/PP_drone/PP_drone/Mechanical/freecad/concept_B_modular_industrial/PPDrone_Concept_B_Master.FCStd",
+  "date": "2026-12-20",
+  "note": "Geometric checks only. Mass is an upper-bound geometric estimate (PLA 1.24 g/cm3, 100% infill), NOT slicer output. No structural/flight validation.",
+  "bodies": {
+    "BottomPlate": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 12515.15,
+      "bbox_mm": [
+        -32.0,
+        -32.0,
+        0.0,
+        32.0,
+        32.0,
+        7.0
+      ]
+    },
+    "TopPlate": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 11818.01,
+      "bbox_mm": [
+        -32.0,
+        -32.0,
+        0.0,
+        32.0,
+        32.0,
+        6.0
+      ]
+    },
+    "Hatch": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 4840.61,
+      "bbox_mm": [
+        -18.0,
+        -29.0,
+        0.0,
+        18.0,
+        29.0,
+        12.6
+      ]
+    },
+    "Arm": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 4059.65,
+      "bbox_mm": [
+        -7.5,
+        -6.0,
+        -0.0,
+        46.04,
+        6.0,
+        21.0
+      ]
+    },
+    "MotorCassette": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 1214.74,
+      "bbox_mm": [
+        -13.0,
+        -8.0,
+        0.0,
+        13.0,
+        8.0,
+        5.0
+      ]
+    },
+    "Skid": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 6000.52,
+      "bbox_mm": [
+        -48.0,
+        -4.0,
+        -0.0,
+        48.0,
+        4.0,
+        22.0
+      ]
+    },
+    "PROPDISC_template": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 4596.35,
+      "bbox_mm": [
+        -38.25,
+        -38.25,
+        0.0,
+        38.25,
+        38.25,
+        1.0
+      ]
+    },
+    "PLACEHOLDER_Motor": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 5722.87,
+      "bbox_mm": [
+        -9.95,
+        -9.95,
+        0.0,
+        9.95,
+        9.95,
+        18.4
+      ]
+    },
+    "PLACEHOLDER_Battery": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 35840.0,
+      "bbox_mm": [
+        -32.0,
+        -14.0,
+        0.0,
+        32.0,
+        14.0,
+        20.0
+      ]
+    },
+    "PLACEHOLDER_FC_Stack": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 8070.36,
+      "bbox_mm": [
+        -16.0,
+        -16.0,
+        0.0,
+        16.0,
+        16.0,
+        8.0
+      ]
+    }
+  },
+  "assembly_bbox_mm": {
+    "x": [
+      -84.95,
+      84.95
+    ],
+    "y": [
+      -84.95,
+      84.95
+    ],
+    "z": [
+      -35.5,
+      26.1
+    ],
+    "L_W_H": [
+      169.9,
+      169.9,
+      61.6
+    ]
+  },
+  "link_count": {
+    "printed": 13,
+    "propdiscs": 4,
+    "placeholders": 6
+  },
+  "prop_disc_gaps_mm": {
+    "PROPDISC_FL-PROPDISC_FR": 16.9,
+    "PROPDISC_FL-PROPDISC_RR": 55.59,
+    "PROPDISC_FL-PROPDISC_RL": 16.9,
+    "PROPDISC_FR-PROPDISC_RR": 16.9,
+    "PROPDISC_FR-PROPDISC_RL": 55.59,
+    "PROPDISC_RR-PROPDISC_RL": 16.9
+  },
+  "interferences_gt_1mm3_informational": [
+    [
+      "Hatch_inst",
+      "PLACEHOLDER_FC_Stack_inst",
+      1.1
+    ]
+  ],
+  "printed_volume_mm3_per_instance": {
+    "BottomPlate_inst": 12515.1,
+    "TopPlate_inst": 11818.0,
+    "Hatch_inst": 4840.6,
+    "Skid_L": 6000.5,
+    "Skid_R": 6000.5,
+    "Arm_FL": 4059.7,
+    "MotorCassette_FL": 1214.7,
+    "Arm_FR": 4059.7,
+    "MotorCassette_FR": 1214.7,
+    "Arm_RR": 4059.7,
+    "MotorCassette_RR": 1214.7,
+    "Arm_RL": 4059.7,
+    "MotorCassette_RL": 1214.7
+  },
+  "printed_total_volume_cm3": 62.27,
+  "printed_mass_upper_bound_g_PLA_1.24_100pct_infill": 77.2,
+  "mass_note": {
+    "motor_4x_g": "not estimated (candidate hardware)",
+    "note": "Mass excludes electronics, motors, props, fasteners, battery."
+  },
+  "checks": {
+    "no_objects_in_error_after_reopen_recompute": {
+      "pass": true,
+      "detail": []
+    },
+    "all_bodies_valid_single_solid_positive_volume": {
+      "pass": true,
+      "detail": []
+    },
+    "every_pad_adds_and_pocket_fillet_removes_volume": {
+      "pass": true,
+      "detail": []
+    },
+    "all_sketches_solved_and_fully_constrained": {
+      "pass": true,
+      "detail": []
+    },
+    "four_prop_discs_present": {
+      "pass": true,
+      "detail": 4
+    },
+    "prop_disc_min_gap_>=8mm": {
+      "pass": true,
+      "detail": 16.9
+    },
+    "no_printed_part_intersects_prop_disc": {
+      "pass": true,
+      "detail": []
+    },
+    "printed_to_prop_disc_clearance_>=3mm": {
+      "pass": true,
+      "detail": {
+        "min_mm": 3.75,
+        "pair": [
+          "Hatch_inst",
+          "PROPDISC_FL"
+        ]
+      }
+    }
+  },
+  "overall_pass": true
+}

@@ -1,0 +1,309 @@
+{
+ "concept": "B",
+ "title": "CONCEPT B - MODULAR INDUSTRIAL",
+ "span_mm": [
+  152.9,
+  162.1,
+  70.9
+ ],
+ "parts": [
+  {
+   "name": "B_plate_bottom",
+   "kind": "printed",
+   "volume_mm3": 7322.9,
+   "mass_100pct_g": 9.08
+  },
+  {
+   "name": "B_plate_top",
+   "kind": "printed",
+   "volume_mm3": 7979.6,
+   "mass_100pct_g": 9.89
+  },
+  {
+   "name": "B_standoff_0",
+   "kind": "hardware"
+  },
+  {
+   "name": "B_standoff_1",
+   "kind": "hardware"
+  },
+  {
+   "name": "B_standoff_2",
+   "kind": "hardware"
+  },
+  {
+   "name": "B_standoff_3",
+   "kind": "hardware"
+  },
+  {
+   "name": "B_standoff_4",
+   "kind": "hardware"
+  },
+  {
+   "name": "B_standoff_5",
+   "kind": "hardware"
+  },
+  {
+   "name": "B_arm_FL",
+   "kind": "printed",
+   "volume_mm3": 3421.5,
+   "mass_100pct_g": 4.24
+  },
+  {
+   "name": "B_motor_cassette_FL",
+   "kind": "printed",
+   "volume_mm3": 877.7,
+   "mass_100pct_g": 1.09
+  },
+  {
+   "name": "B_motor_FL",
+   "kind": "hardware"
+  },
+  {
+   "name": "B_prop_FL",
+   "kind": "prop"
+  },
+  {
+   "name": "B_clamp_screw_FL_27",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_clamp_screw_FL_33",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_cassette_screw_FL_61",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_cassette_screw_FL_71",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_arm_FR",
+   "kind": "printed",
+   "volume_mm3": 3421.5,
+   "mass_100pct_g": 4.24
+  },
+  {
+   "name": "B_motor_cassette_FR",
+   "kind": "printed",
+   "volume_mm3": 877.7,
+   "mass_100pct_g": 1.09
+  },
+  {
+   "name": "B_motor_FR",
+   "kind": "hardware"
+  },
+  {
+   "name": "B_prop_FR",
+   "kind": "prop"
+  },
+  {
+   "name": "B_clamp_screw_FR_27",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_clamp_screw_FR_33",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_cassette_screw_FR_61",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_cassette_screw_FR_71",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_arm_RR",
+   "kind": "printed",
+   "volume_mm3": 3421.5,
+   "mass_100pct_g": 4.24
+  },
+  {
+   "name": "B_motor_cassette_RR",
+   "kind": "printed",
+   "volume_mm3": 877.7,
+   "mass_100pct_g": 1.09
+  },
+  {
+   "name": "B_motor_RR",
+   "kind": "hardware"
+  },
+  {
+   "name": "B_prop_RR",
+   "kind": "prop"
+  },
+  {
+   "name": "B_clamp_screw_RR_27",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_clamp_screw_RR_33",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_cassette_screw_RR_61",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_cassette_screw_RR_71",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_arm_RL",
+   "kind": "printed",
+   "volume_mm3": 3421.5,
+   "mass_100pct_g": 4.24
+  },
+  {
+   "name": "B_motor_cassette_RL",
+   "kind": "printed",
+   "volume_mm3": 877.7,
+   "mass_100pct_g": 1.09
+  },
+  {
+   "name": "B_motor_RL",
+   "kind": "hardware"
+  },
+  {
+   "name": "B_prop_RL",
+   "kind": "prop"
+  },
+  {
+   "name": "B_clamp_screw_RL_27",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_clamp_screw_RL_33",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_cassette_screw_RL_61",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_cassette_screw_RL_71",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_FC_ESC_stack_PLACEHOLDER",
+   "kind": "hardware"
+  },
+  {
+   "name": "B_service_hatch",
+   "kind": "printed",
+   "volume_mm3": 6303.3,
+   "mass_100pct_g": 7.82
+  },
+  {
+   "name": "B_hatch_screw_15.5_15.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_hatch_screw_15.5_-15.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_hatch_screw_-15.5_15.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_hatch_screw_-15.5_-15.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_label.001",
+   "kind": "marking"
+  },
+  {
+   "name": "B_label_B.001",
+   "kind": "marking"
+  },
+  {
+   "name": "B_accent_latch_bar",
+   "kind": "marking"
+  },
+  {
+   "name": "B_battery_tray",
+   "kind": "printed",
+   "volume_mm3": 11408.4,
+   "mass_100pct_g": 14.15
+  },
+  {
+   "name": "B_battery_PLACEHOLDER_64x28x20",
+   "kind": "hardware"
+  },
+  {
+   "name": "B_battery_strap",
+   "kind": "hardware"
+  },
+  {
+   "name": "B_skid_L",
+   "kind": "printed",
+   "volume_mm3": 2230.6,
+   "mass_100pct_g": 2.77
+  },
+  {
+   "name": "B_skid_strut_LF",
+   "kind": "printed",
+   "volume_mm3": 1479.5,
+   "mass_100pct_g": 1.83
+  },
+  {
+   "name": "B_strut_screw_1_1",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_skid_strut_LA",
+   "kind": "printed",
+   "volume_mm3": 1479.5,
+   "mass_100pct_g": 1.83
+  },
+  {
+   "name": "B_strut_screw_-1_1",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_skid_R",
+   "kind": "printed",
+   "volume_mm3": 2230.6,
+   "mass_100pct_g": 2.77
+  },
+  {
+   "name": "B_skid_strut_RF",
+   "kind": "printed",
+   "volume_mm3": 1479.5,
+   "mass_100pct_g": 1.83
+  },
+  {
+   "name": "B_strut_screw_1_-1",
+   "kind": "fastener"
+  },
+  {
+   "name": "B_skid_strut_RA",
+   "kind": "printed",
+   "volume_mm3": 1479.5,
+   "mass_100pct_g": 1.83
+  },
+  {
+   "name": "B_strut_screw_-1_-1",
+   "kind": "fastener"
+  }
+ ],
+ "printed_volume_mm3": 60590.0,
+ "printed_mass_100pct_upper_bound_g": 75.1,
+ "checks": {
+  "prop_gap_mm": 16.84,
+  "vertical_clearance_mm": 17.5,
+  "prop_overlap": false,
+  "pass": true
+ },
+ "assumptions": [
+  "Arms, cassettes, plates are independent printed parts; hardware dims are candidate/placeholder",
+  "Arm clamp stack assumes 6 mm arm between two 3 mm plates; bolt lengths TBD with real print tolerances",
+  "Mass shown is a 100%-infill geometric upper bound; no slicer or structural analysis run"
+ ],
+ "stl_files": 18
+}

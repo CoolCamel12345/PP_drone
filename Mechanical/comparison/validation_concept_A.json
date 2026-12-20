@@ -1,0 +1,167 @@
+{
+ "concept": "A",
+ "parts": [
+  {
+   "part": "A_battery_pod",
+   "non_manifold_edges": 0,
+   "volume_mm3": 16667.6,
+   "stl_volume_mm3": 16667.6,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -36.0,
+     -18.0,
+     -30.0
+    ],
+    [
+     34.0,
+     18.0,
+     -6.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "A_cover_upper",
+   "non_manifold_edges": 0,
+   "volume_mm3": 13049.4,
+   "stl_volume_mm3": 13049.4,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -39.8,
+     -21.2,
+     0.0
+    ],
+    [
+     39.3,
+     21.2,
+     13.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "A_deck_lower_with_arms",
+   "non_manifold_edges": 0,
+   "volume_mm3": 33257.5,
+   "stl_volume_mm3": 33257.5,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -56.3,
+     -56.3,
+     -6.0
+    ],
+    [
+     56.3,
+     56.3,
+     0.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "A_foot_FL",
+   "non_manifold_edges": 0,
+   "volume_mm3": 1620.3,
+   "stl_volume_mm3": 1620.3,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     30.2,
+     30.2,
+     -32.5
+    ],
+    [
+     41.8,
+     41.8,
+     -6.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "A_foot_FR",
+   "non_manifold_edges": 0,
+   "volume_mm3": 1620.3,
+   "stl_volume_mm3": 1620.3,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     30.2,
+     -41.8,
+     -32.5
+    ],
+    [
+     41.8,
+     -30.2,
+     -6.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "A_foot_RL",
+   "non_manifold_edges": 0,
+   "volume_mm3": 1620.3,
+   "stl_volume_mm3": 1620.3,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -41.8,
+     30.2,
+     -32.5
+    ],
+    [
+     -30.2,
+     41.8,
+     -6.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "A_foot_RR",
+   "non_manifold_edges": 0,
+   "volume_mm3": 1620.3,
+   "stl_volume_mm3": 1620.3,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -41.8,
+     -41.8,
+     -32.5
+    ],
+    [
+     -30.2,
+     -30.2,
+     -6.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "A_pod_door",
+   "non_manifold_edges": 0,
+   "volume_mm3": 1914.6,
+   "stl_volume_mm3": 1914.6,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -38.4,
+     -17.5,
+     -29.5
+    ],
+    [
+     -36.0,
+     17.5,
+     -6.5
+    ]
+   ],
+   "valid": true
+  }
+ ],
+ "all_valid": true,
+ "n": 8
+}

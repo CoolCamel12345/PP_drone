@@ -1,0 +1,367 @@
+{
+ "concept": "B",
+ "parts": [
+  {
+   "part": "B_arm_FL",
+   "non_manifold_edges": 0,
+   "volume_mm3": 3421.5,
+   "stl_volume_mm3": 3421.5,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     7.1,
+     7.1,
+     1.0
+    ],
+    [
+     54.4,
+     54.4,
+     7.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "B_arm_FR",
+   "non_manifold_edges": 0,
+   "volume_mm3": 3421.5,
+   "stl_volume_mm3": 3421.5,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     7.1,
+     -54.4,
+     1.0
+    ],
+    [
+     54.4,
+     -7.1,
+     7.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "B_arm_RL",
+   "non_manifold_edges": 0,
+   "volume_mm3": 3421.5,
+   "stl_volume_mm3": 3421.5,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -54.4,
+     7.1,
+     1.0
+    ],
+    [
+     -7.1,
+     54.4,
+     7.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "B_arm_RR",
+   "non_manifold_edges": 0,
+   "volume_mm3": 3421.5,
+   "stl_volume_mm3": 3421.5,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -54.4,
+     -54.4,
+     1.0
+    ],
+    [
+     -7.1,
+     -7.1,
+     7.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "B_battery_tray",
+   "non_manifold_edges": 0,
+   "volume_mm3": 11408.4,
+   "stl_volume_mm3": 11408.4,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -36.0,
+     -17.5,
+     -26.0
+    ],
+    [
+     36.0,
+     17.5,
+     -2.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "B_motor_cassette_FL",
+   "non_manifold_edges": 0,
+   "volume_mm3": 877.7,
+   "stl_volume_mm3": 877.7,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     33.4,
+     33.4,
+     7.0
+    ],
+    [
+     59.4,
+     59.4,
+     10.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "B_motor_cassette_FR",
+   "non_manifold_edges": 0,
+   "volume_mm3": 877.7,
+   "stl_volume_mm3": 877.7,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     33.4,
+     -59.4,
+     7.0
+    ],
+    [
+     59.4,
+     -33.4,
+     10.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "B_motor_cassette_RL",
+   "non_manifold_edges": 0,
+   "volume_mm3": 877.7,
+   "stl_volume_mm3": 877.7,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -59.4,
+     33.4,
+     7.0
+    ],
+    [
+     -33.4,
+     59.4,
+     10.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "B_motor_cassette_RR",
+   "non_manifold_edges": 0,
+   "volume_mm3": 877.7,
+   "stl_volume_mm3": 877.7,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -59.4,
+     -59.4,
+     7.0
+    ],
+    [
+     -33.4,
+     -33.4,
+     10.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "B_plate_bottom",
+   "non_manifold_edges": 0,
+   "volume_mm3": 7322.9,
+   "stl_volume_mm3": 7322.8,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -34.0,
+     -24.0,
+     -2.0
+    ],
+    [
+     34.0,
+     24.0,
+     1.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "B_plate_top",
+   "non_manifold_edges": 0,
+   "volume_mm3": 7979.6,
+   "stl_volume_mm3": 7979.6,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -34.0,
+     -24.0,
+     7.0
+    ],
+    [
+     34.0,
+     24.0,
+     10.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "B_service_hatch",
+   "non_manifold_edges": 0,
+   "volume_mm3": 6303.3,
+   "stl_volume_mm3": 6303.3,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -19.0,
+     -19.0,
+     10.0
+    ],
+    [
+     19.0,
+     19.0,
+     22.5
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "B_skid_L",
+   "non_manifold_edges": 0,
+   "volume_mm3": 2230.6,
+   "stl_volume_mm3": 2230.6,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -40.0,
+     27.0,
+     -37.0
+    ],
+    [
+     40.0,
+     33.0,
+     -31.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "B_skid_R",
+   "non_manifold_edges": 0,
+   "volume_mm3": 2230.6,
+   "stl_volume_mm3": 2230.6,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -40.0,
+     -33.0,
+     -37.0
+    ],
+    [
+     40.0,
+     -27.0,
+     -31.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "B_skid_strut_LA",
+   "non_manifold_edges": 0,
+   "volume_mm3": 1479.5,
+   "stl_volume_mm3": 1479.5,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -32.0,
+     19.1,
+     -33.0
+    ],
+    [
+     -24.0,
+     32.9,
+     -2.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "B_skid_strut_LF",
+   "non_manifold_edges": 0,
+   "volume_mm3": 1479.5,
+   "stl_volume_mm3": 1479.5,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     24.0,
+     19.1,
+     -33.0
+    ],
+    [
+     32.0,
+     32.9,
+     -2.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "B_skid_strut_RA",
+   "non_manifold_edges": 0,
+   "volume_mm3": 1479.5,
+   "stl_volume_mm3": 1479.5,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -32.0,
+     -32.9,
+     -33.0
+    ],
+    [
+     -24.0,
+     -19.1,
+     -2.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "B_skid_strut_RF",
+   "non_manifold_edges": 0,
+   "volume_mm3": 1479.5,
+   "stl_volume_mm3": 1479.5,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     24.0,
+     -32.9,
+     -33.0
+    ],
+    [
+     32.0,
+     -19.1,
+     -2.0
+    ]
+   ],
+   "valid": true
+  }
+ ],
+ "all_valid": true,
+ "n": 18
+}

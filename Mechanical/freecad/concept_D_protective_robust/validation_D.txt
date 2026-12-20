@@ -1,0 +1,12 @@
+Concept D validation (2026-12-20) - geometric checks only
+  [PASS] no_objects_in_error_after_reopen_recompute  
+  [PASS] all_bodies_valid_single_solid_positive_volume  
+  [PASS] every_pad_adds_and_pocket_fillet_removes_volume  
+  [PASS] all_sketches_solved_and_fully_constrained  
+  [PASS] four_prop_discs_present  4
+  [PASS] prop_disc_min_gap_>=8mm  22.5
+  [PASS] no_printed_part_intersects_prop_disc  
+  [PASS] printed_to_prop_disc_clearance_>=3mm  {'min_mm': 3.5, 'pair': ('PropGuard_FL', 'PROPDISC_FL')}
+  assembly L x W x H (mm): [190.5, 190.5, 90.0]
+  printed volume 194.23 cm3 -> upper-bound mass 240.8 g (PLA, 100% infill, geometric, not slicer)
+  informational interferences (>1 mm3): 4  [('TallLeg_FL', 'CrossBrace_F', 311.3), ('TallLeg_FR', 'CrossBrace_F', 311.3), ('TallLeg_RR', 'CrossBrace_R', 311.3), ('TallLeg_RL', 'CrossBrace_R', 311.3)]

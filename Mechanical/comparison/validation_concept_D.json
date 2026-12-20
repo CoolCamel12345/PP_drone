@@ -1,0 +1,367 @@
+{
+ "concept": "D",
+ "parts": [
+  {
+   "part": "D_battery_hull",
+   "non_manifold_edges": 0,
+   "volume_mm3": 15911.8,
+   "stl_volume_mm3": 15911.8,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -33.0,
+     -20.0,
+     -28.0
+    ],
+    [
+     33.0,
+     20.0,
+     -6.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "D_chassis_plate_with_arms",
+   "non_manifold_edges": 0,
+   "volume_mm3": 41645.7,
+   "stl_volume_mm3": 41645.7,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -61.5,
+     -61.5,
+     -10.0
+    ],
+    [
+     61.5,
+     61.5,
+     -2.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "D_hull_door",
+   "non_manifold_edges": 0,
+   "volume_mm3": 2111.3,
+   "stl_volume_mm3": 2111.4,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -35.6,
+     -19.5,
+     -27.5
+    ],
+    [
+     -33.0,
+     19.5,
+     -6.5
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "D_leg_FL",
+   "non_manifold_edges": 0,
+   "volume_mm3": 2218.2,
+   "stl_volume_mm3": 2218.2,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     26.7,
+     26.7,
+     -41.0
+    ],
+    [
+     40.4,
+     40.4,
+     -10.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "D_leg_FR",
+   "non_manifold_edges": 0,
+   "volume_mm3": 2218.2,
+   "stl_volume_mm3": 2218.2,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     26.7,
+     -40.4,
+     -41.0
+    ],
+    [
+     40.4,
+     -26.7,
+     -10.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "D_leg_RL",
+   "non_manifold_edges": 0,
+   "volume_mm3": 2218.2,
+   "stl_volume_mm3": 2218.2,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -40.4,
+     26.7,
+     -41.0
+    ],
+    [
+     -26.7,
+     40.4,
+     -10.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "D_leg_RR",
+   "non_manifold_edges": 0,
+   "volume_mm3": 2218.2,
+   "stl_volume_mm3": 2218.2,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -40.4,
+     -40.4,
+     -41.0
+    ],
+    [
+     -26.7,
+     -26.7,
+     -10.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "D_nose_visor",
+   "non_manifold_edges": 0,
+   "volume_mm3": 804.1,
+   "stl_volume_mm3": 804.1,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     27.0,
+     -8.6,
+     -2.0
+    ],
+    [
+     33.5,
+     8.6,
+     7.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "D_prop_guard_FL",
+   "non_manifold_edges": 0,
+   "volume_mm3": 12059.9,
+   "stl_volume_mm3": 12059.9,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     4.5,
+     4.5,
+     4.5
+    ],
+    [
+     94.5,
+     94.5,
+     17.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "D_prop_guard_FR",
+   "non_manifold_edges": 0,
+   "volume_mm3": 12059.9,
+   "stl_volume_mm3": 12059.9,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     4.5,
+     -94.5,
+     4.5
+    ],
+    [
+     94.5,
+     -4.5,
+     17.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "D_prop_guard_RL",
+   "non_manifold_edges": 0,
+   "volume_mm3": 12059.9,
+   "stl_volume_mm3": 12059.9,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -94.5,
+     4.5,
+     4.5
+    ],
+    [
+     -4.5,
+     94.5,
+     17.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "D_prop_guard_RR",
+   "non_manifold_edges": 0,
+   "volume_mm3": 12059.9,
+   "stl_volume_mm3": 12059.9,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -94.5,
+     -94.5,
+     4.5
+    ],
+    [
+     -4.5,
+     -4.5,
+     17.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "D_roll_arch_front",
+   "non_manifold_edges": 0,
+   "volume_mm3": 1427.1,
+   "stl_volume_mm3": 1427.2,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     3.0,
+     -25.5,
+     -2.0
+    ],
+    [
+     8.0,
+     25.5,
+     19.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "D_roll_arch_rear",
+   "non_manifold_edges": 0,
+   "volume_mm3": 1427.1,
+   "stl_volume_mm3": 1427.2,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -8.0,
+     -25.5,
+     -2.0
+    ],
+    [
+     -3.0,
+     25.5,
+     19.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "D_roll_arch_spine",
+   "non_manifold_edges": 0,
+   "volume_mm3": 759.3,
+   "stl_volume_mm3": 759.3,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -8.0,
+     -5.0,
+     14.2
+    ],
+    [
+     8.0,
+     5.0,
+     19.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "D_shell_upper",
+   "non_manifold_edges": 0,
+   "volume_mm3": 5971.4,
+   "stl_volume_mm3": 5971.4,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -31.0,
+     -20.0,
+     -2.0
+    ],
+    [
+     31.0,
+     20.0,
+     8.0
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "D_skid_rail_L",
+   "non_manifold_edges": 0,
+   "volume_mm3": 2167.7,
+   "stl_volume_mm3": 2167.7,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -52.0,
+     33.9,
+     -41.6
+    ],
+    [
+     52.0,
+     39.1,
+     -36.4
+    ]
+   ],
+   "valid": true
+  },
+  {
+   "part": "D_skid_rail_R",
+   "non_manifold_edges": 0,
+   "volume_mm3": 2167.7,
+   "stl_volume_mm3": 2167.7,
+   "stl_matches": true,
+   "bbox_mm": [
+    [
+     -52.0,
+     -39.1,
+     -41.6
+    ],
+    [
+     52.0,
+     -33.9,
+     -36.4
+    ]
+   ],
+   "valid": true
+  }
+ ],
+ "all_valid": true,
+ "n": 18
+}

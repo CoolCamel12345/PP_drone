@@ -1,0 +1,313 @@
+{
+ "concept": "D",
+ "title": "CONCEPT D - PROTECTIVE / ROBUST",
+ "span_mm": [
+  189.0,
+  189.0,
+  65.9
+ ],
+ "parts": [
+  {
+   "name": "D_chassis_plate_with_arms",
+   "kind": "printed",
+   "volume_mm3": 41645.7,
+   "mass_100pct_g": 51.64
+  },
+  {
+   "name": "D_battery_hull",
+   "kind": "printed",
+   "volume_mm3": 15911.8,
+   "mass_100pct_g": 19.73
+  },
+  {
+   "name": "D_hull_door",
+   "kind": "printed",
+   "volume_mm3": 2111.3,
+   "mass_100pct_g": 2.62
+  },
+  {
+   "name": "D_door_latch_accent",
+   "kind": "marking"
+  },
+  {
+   "name": "D_battery_PLACEHOLDER_64x28x20",
+   "kind": "hardware"
+  },
+  {
+   "name": "D_hull_screw_28",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_hull_screw_-28",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_hull_screw_y17.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_hull_screw_y-17.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_shell_upper",
+   "kind": "printed",
+   "volume_mm3": 5971.4,
+   "mass_100pct_g": 7.4
+  },
+  {
+   "name": "D_nose_visor",
+   "kind": "printed",
+   "volume_mm3": 804.1,
+   "mass_100pct_g": 1.0
+  },
+  {
+   "name": "D_sensor_lens",
+   "kind": "marking"
+  },
+  {
+   "name": "D_FC_ESC_stack_PLACEHOLDER",
+   "kind": "hardware"
+  },
+  {
+   "name": "D_shell_screw_28",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_shell_screw_-28",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_shell_screw_y17.0",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_shell_screw_y-17.0",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_label.001",
+   "kind": "marking"
+  },
+  {
+   "name": "D_roll_arch_front",
+   "kind": "printed",
+   "volume_mm3": 1427.1,
+   "mass_100pct_g": 1.77
+  },
+  {
+   "name": "D_roll_arch_rear",
+   "kind": "printed",
+   "volume_mm3": 1427.1,
+   "mass_100pct_g": 1.77
+  },
+  {
+   "name": "D_roll_arch_spine",
+   "kind": "printed",
+   "volume_mm3": 759.3,
+   "mass_100pct_g": 0.94
+  },
+  {
+   "name": "D_prop_guard_FL",
+   "kind": "printed",
+   "volume_mm3": 12059.9,
+   "mass_100pct_g": 14.95
+  },
+  {
+   "name": "D_motor_FL",
+   "kind": "hardware"
+  },
+  {
+   "name": "D_prop_FL",
+   "kind": "prop"
+  },
+  {
+   "name": "D_motor_screw_FL_-4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_motor_screw_FL_-4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_motor_screw_FL_4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_motor_screw_FL_4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_prop_guard_FR",
+   "kind": "printed",
+   "volume_mm3": 12059.9,
+   "mass_100pct_g": 14.95
+  },
+  {
+   "name": "D_motor_FR",
+   "kind": "hardware"
+  },
+  {
+   "name": "D_prop_FR",
+   "kind": "prop"
+  },
+  {
+   "name": "D_motor_screw_FR_-4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_motor_screw_FR_-4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_motor_screw_FR_4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_motor_screw_FR_4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_prop_guard_RR",
+   "kind": "printed",
+   "volume_mm3": 12059.9,
+   "mass_100pct_g": 14.95
+  },
+  {
+   "name": "D_motor_RR",
+   "kind": "hardware"
+  },
+  {
+   "name": "D_prop_RR",
+   "kind": "prop"
+  },
+  {
+   "name": "D_motor_screw_RR_-4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_motor_screw_RR_-4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_motor_screw_RR_4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_motor_screw_RR_4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_prop_guard_RL",
+   "kind": "printed",
+   "volume_mm3": 12059.9,
+   "mass_100pct_g": 14.95
+  },
+  {
+   "name": "D_motor_RL",
+   "kind": "hardware"
+  },
+  {
+   "name": "D_prop_RL",
+   "kind": "prop"
+  },
+  {
+   "name": "D_motor_screw_RL_-4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_motor_screw_RL_-4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_motor_screw_RL_4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_motor_screw_RL_4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_leg_FL",
+   "kind": "printed",
+   "volume_mm3": 2218.2,
+   "mass_100pct_g": 2.75
+  },
+  {
+   "name": "D_leg_pad_FL",
+   "kind": "hardware"
+  },
+  {
+   "name": "D_leg_screw_FL",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_leg_FR",
+   "kind": "printed",
+   "volume_mm3": 2218.2,
+   "mass_100pct_g": 2.75
+  },
+  {
+   "name": "D_leg_pad_FR",
+   "kind": "hardware"
+  },
+  {
+   "name": "D_leg_screw_FR",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_leg_RR",
+   "kind": "printed",
+   "volume_mm3": 2218.2,
+   "mass_100pct_g": 2.75
+  },
+  {
+   "name": "D_leg_pad_RR",
+   "kind": "hardware"
+  },
+  {
+   "name": "D_leg_screw_RR",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_leg_RL",
+   "kind": "printed",
+   "volume_mm3": 2218.2,
+   "mass_100pct_g": 2.75
+  },
+  {
+   "name": "D_leg_pad_RL",
+   "kind": "hardware"
+  },
+  {
+   "name": "D_leg_screw_RL",
+   "kind": "fastener"
+  },
+  {
+   "name": "D_skid_rail_L",
+   "kind": "printed",
+   "volume_mm3": 2167.7,
+   "mass_100pct_g": 2.69
+  },
+  {
+   "name": "D_skid_rail_R",
+   "kind": "printed",
+   "volume_mm3": 2167.7,
+   "mass_100pct_g": 2.69
+  }
+ ],
+ "printed_volume_mm3": 131506.0,
+ "printed_mass_100pct_upper_bound_g": 163.1,
+ "checks": {
+  "prop_gap_mm": 22.5,
+  "vertical_clearance_mm": 5.5,
+  "prop_overlap": false,
+  "pass": true
+ },
+ "assumptions": [
+  "Prop guards are partial-height hoops with 2.75 mm radial tip clearance; guard drag/thrust loss and vibration NOT evaluated",
+  "Guard clamp collar assumes a plain \u00d819.9 mm motor bell; real motor can interface must be verified",
+  "Hardware dims are candidate/placeholder; mass is a 100%-infill geometric upper bound; no structural analysis"
+ ],
+ "stl_files": 18
+}

@@ -32,10 +32,13 @@ PP Drone is an educational first-quadcopter project supporting a longer-term eVT
 
 - **Simulink flight-controller Phase 1 (2026-12-20):** audit, bus interfaces and an eight-subsystem architecture skeleton (`Simulation/Simulink/fc/`, compiles, no control logic yet); `ppdr.plant_step` extracted from `sim_step` as the single shared physics step (bit-identical on all seven scenarios; 24/24, 55/55, 44/44). DD-013 approved by the project lead; DD-011 accepted; DD-014 records the angular-damping and roll-sign decisions. A System Composer control-loop schematic was added (`Simulation/Simulink/fc/PPDrone_ControlLoop_SysComposer.slx`, `reports/diagrams/fc_system_composer.png`). See `reports/FLIGHT_CONTROLLER_ARCHITECTURE.md`. Phases 2 to 4 (reproduce, build inner loops, integrate) not started.
 
+- **Mechanical concept sprint (2026-12-20):** four airframe concepts in `Mechanical/` (Blender models + 20 renders, parametric FreeCAD masters, STEP/STL, comparison, progress log). Geometric checks pass (prop gaps, clearances, watertight meshes, FreeCAD recompute). Not structurally analysed; hardware dims are placeholders; Blender and FreeCAD layouts differ in detail. Concept B proposed as direction (DD-015, awaiting approval). Start at `Mechanical/README.md`.
+
 ## Active Tasks
 
 | Task | Assigned agent | Status | Dependencies | Expected deliverable |
 |---|---|---|---|---|
+| Mechanical concept sprint: FreeCAD parametric models | freecad-cad-engineer (subagent) | Done 2026-12-20 | `Mechanical/design_notes/CONCEPT_SPEC.md` | FreeCAD masters, STEP/STL, validation; see `agents/freecad-cad-engineer.md` |
 | Lead integration review: configuration, state/log API, test coverage, docs | Codex (lead) | In progress | Component modules delivered | Coherent simulation package and documented limitations |
 | Run and inspect seven repeatable scenarios | Claude Code (lead) | Done 2026-12-20 | MATLAB R2026b batch | `reports/SCENARIO_FINDINGS.md`, `reports/scenarios/`; gain set v2 proposed as DD-011 |
 | Close propulsion candidate interfaces and exact-pair performance evidence | None | Not started | Select/obtain motor and prop sample; appropriate test equipment | Retention fit, thrust/current/temperature results for exact 3S pairing |

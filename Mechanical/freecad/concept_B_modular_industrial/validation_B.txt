@@ -1,0 +1,12 @@
+Concept B validation (2026-12-20) - geometric checks only
+  [PASS] no_objects_in_error_after_reopen_recompute  
+  [PASS] all_bodies_valid_single_solid_positive_volume  
+  [PASS] every_pad_adds_and_pocket_fillet_removes_volume  
+  [PASS] all_sketches_solved_and_fully_constrained  
+  [PASS] four_prop_discs_present  4
+  [PASS] prop_disc_min_gap_>=8mm  16.9
+  [PASS] no_printed_part_intersects_prop_disc  
+  [PASS] printed_to_prop_disc_clearance_>=3mm  {'min_mm': 3.75, 'pair': ('Hatch_inst', 'PROPDISC_FL')}
+  assembly L x W x H (mm): [169.9, 169.9, 61.6]
+  printed volume 62.27 cm3 -> upper-bound mass 77.2 g (PLA, 100% infill, geometric, not slicer)
+  informational interferences (>1 mm3): 1  [('Hatch_inst', 'PLACEHOLDER_FC_Stack_inst', 1.1)]

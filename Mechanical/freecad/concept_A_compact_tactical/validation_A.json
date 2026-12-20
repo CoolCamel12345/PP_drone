@@ -1,0 +1,188 @@
+{
+  "concept": "A",
+  "file": "/Users/warrenschindler/Documents/PP_drone/PP_drone/Mechanical/freecad/concept_A_compact_tactical/PPDrone_Concept_A_Master.FCStd",
+  "date": "2026-12-20",
+  "note": "Geometric checks only. Mass is an upper-bound geometric estimate (PLA 1.24 g/cm3, 100% infill), NOT slicer output. No structural/flight validation.",
+  "bodies": {
+    "ShellLower": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 34159.04,
+      "bbox_mm": [
+        -56.25,
+        -56.25,
+        -14.0,
+        56.25,
+        56.25,
+        16.0
+      ]
+    },
+    "ShellUpper": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 19488.42,
+      "bbox_mm": [
+        -52.0,
+        -24.0,
+        0.0,
+        52.0,
+        24.0,
+        16.0
+      ]
+    },
+    "BatteryDrawer": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 8402.36,
+      "bbox_mm": [
+        -0.0,
+        -17.3,
+        -0.0,
+        68.0,
+        17.3,
+        22.2
+      ]
+    },
+    "PROPDISC_template": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 4596.35,
+      "bbox_mm": [
+        -38.25,
+        -38.25,
+        0.0,
+        38.25,
+        38.25,
+        1.0
+      ]
+    },
+    "PLACEHOLDER_Motor": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 5722.87,
+      "bbox_mm": [
+        -9.95,
+        -9.95,
+        0.0,
+        9.95,
+        9.95,
+        18.4
+      ]
+    },
+    "PLACEHOLDER_Battery": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 35840.0,
+      "bbox_mm": [
+        -32.0,
+        -14.0,
+        0.0,
+        32.0,
+        14.0,
+        20.0
+      ]
+    },
+    "PLACEHOLDER_FC_Stack": {
+      "valid_single_solid_vol>0": true,
+      "volume_mm3": 8070.36,
+      "bbox_mm": [
+        -16.0,
+        -16.0,
+        0.0,
+        16.0,
+        16.0,
+        8.0
+      ]
+    }
+  },
+  "assembly_bbox_mm": {
+    "x": [
+      -83.5,
+      83.5
+    ],
+    "y": [
+      -83.5,
+      83.5
+    ],
+    "z": [
+      -14.0,
+      36.9
+    ],
+    "L_W_H": [
+      167.0,
+      167.0,
+      50.9
+    ]
+  },
+  "link_count": {
+    "printed": 3,
+    "propdiscs": 4,
+    "placeholders": 6
+  },
+  "prop_disc_gaps_mm": {
+    "PROPDISC_FL-PROPDISC_FR": 14.0,
+    "PROPDISC_FL-PROPDISC_RR": 51.49,
+    "PROPDISC_FL-PROPDISC_RL": 14.0,
+    "PROPDISC_FR-PROPDISC_RR": 14.0,
+    "PROPDISC_FR-PROPDISC_RL": 51.49,
+    "PROPDISC_RR-PROPDISC_RL": 14.0
+  },
+  "interferences_gt_1mm3_informational": [
+    [
+      "ShellLower_inst",
+      "BatteryDrawer_inst",
+      4.1
+    ],
+    [
+      "BatteryDrawer_inst",
+      "PLACEHOLDER_FC_Stack_inst",
+      16.2
+    ]
+  ],
+  "printed_volume_mm3_per_instance": {
+    "ShellLower_inst": 34159.0,
+    "ShellUpper_inst": 19488.4,
+    "BatteryDrawer_inst": 8402.4
+  },
+  "printed_total_volume_cm3": 62.05,
+  "printed_mass_upper_bound_g_PLA_1.24_100pct_infill": 76.9,
+  "mass_note": {
+    "motor_4x_g": "not estimated (candidate hardware)",
+    "note": "Mass excludes electronics, motors, props, fasteners, battery."
+  },
+  "checks": {
+    "no_objects_in_error_after_reopen_recompute": {
+      "pass": true,
+      "detail": []
+    },
+    "all_bodies_valid_single_solid_positive_volume": {
+      "pass": true,
+      "detail": []
+    },
+    "every_pad_adds_and_pocket_fillet_removes_volume": {
+      "pass": true,
+      "detail": []
+    },
+    "all_sketches_solved_and_fully_constrained": {
+      "pass": true,
+      "detail": []
+    },
+    "four_prop_discs_present": {
+      "pass": true,
+      "detail": 4
+    },
+    "prop_disc_min_gap_>=8mm": {
+      "pass": true,
+      "detail": 14.0
+    },
+    "no_printed_part_intersects_prop_disc": {
+      "pass": true,
+      "detail": []
+    },
+    "printed_to_prop_disc_clearance_>=3mm": {
+      "pass": true,
+      "detail": {
+        "min_mm": 5.9,
+        "pair": [
+          "ShellUpper_inst",
+          "PROPDISC_FL"
+        ]
+      }
+    }
+  },
+  "overall_pass": true
+}

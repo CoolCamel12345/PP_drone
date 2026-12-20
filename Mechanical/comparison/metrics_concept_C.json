@@ -1,0 +1,273 @@
+{
+ "concept": "C",
+ "title": "CONCEPT C - AEROSPACE MINIMALIST",
+ "span_mm": [
+  135.0,
+  105.0,
+  49.8
+ ],
+ "parts": [
+  {
+   "name": "C_frame_plate",
+   "kind": "printed",
+   "volume_mm3": 16382.8,
+   "mass_100pct_g": 20.31
+  },
+  {
+   "name": "C_nose_fairing",
+   "kind": "printed",
+   "volume_mm3": 2017.6,
+   "mass_100pct_g": 2.5
+  },
+  {
+   "name": "C_sensor_window",
+   "kind": "marking"
+  },
+  {
+   "name": "C_accent_seam",
+   "kind": "marking"
+  },
+  {
+   "name": "C_tail_fairing",
+   "kind": "printed",
+   "volume_mm3": 777.3,
+   "mass_100pct_g": 0.96
+  },
+  {
+   "name": "C_label.001",
+   "kind": "marking"
+  },
+  {
+   "name": "C_battery_cradle",
+   "kind": "printed",
+   "volume_mm3": 6134.1,
+   "mass_100pct_g": 7.61
+  },
+  {
+   "name": "C_battery_PLACEHOLDER_64x28x20_transverse",
+   "kind": "hardware"
+  },
+  {
+   "name": "C_battery_strap",
+   "kind": "hardware"
+  },
+  {
+   "name": "C_cradle_screw_4.0",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_cradle_screw_-4.0",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_fc_pod",
+   "kind": "printed",
+   "volume_mm3": 4845.8,
+   "mass_100pct_g": 6.01
+  },
+  {
+   "name": "C_fc_pod_cover",
+   "kind": "printed",
+   "volume_mm3": 1829.4,
+   "mass_100pct_g": 2.27
+  },
+  {
+   "name": "C_FC_ESC_stack_PLACEHOLDER",
+   "kind": "hardware"
+  },
+  {
+   "name": "C_cover_screw_15.5_15.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_cover_screw_15.5_-15.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_cover_screw_-15.5_15.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_cover_screw_-15.5_-15.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_pod_screw_17.5_5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_pod_screw_17.5_-5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_pod_screw_-17.5_5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_pod_screw_-17.5_-5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_skid_rail_L",
+   "kind": "printed",
+   "volume_mm3": 1135.1,
+   "mass_100pct_g": 1.41
+  },
+  {
+   "name": "C_skid_strut_LF",
+   "kind": "printed",
+   "volume_mm3": 349.7,
+   "mass_100pct_g": 0.43
+  },
+  {
+   "name": "C_strut_screw_1_1",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_skid_strut_LA",
+   "kind": "printed",
+   "volume_mm3": 349.7,
+   "mass_100pct_g": 0.43
+  },
+  {
+   "name": "C_strut_screw_-1_1",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_skid_rail_R",
+   "kind": "printed",
+   "volume_mm3": 1135.1,
+   "mass_100pct_g": 1.41
+  },
+  {
+   "name": "C_skid_strut_RF",
+   "kind": "printed",
+   "volume_mm3": 349.7,
+   "mass_100pct_g": 0.43
+  },
+  {
+   "name": "C_strut_screw_1_-1",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_skid_strut_RA",
+   "kind": "printed",
+   "volume_mm3": 349.7,
+   "mass_100pct_g": 0.43
+  },
+  {
+   "name": "C_strut_screw_-1_-1",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_motor_FL",
+   "kind": "hardware"
+  },
+  {
+   "name": "C_prop_FL",
+   "kind": "prop"
+  },
+  {
+   "name": "C_motor_screw_FL_-4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_motor_screw_FL_-4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_motor_screw_FL_4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_motor_screw_FL_4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_motor_FR",
+   "kind": "hardware"
+  },
+  {
+   "name": "C_prop_FR",
+   "kind": "prop"
+  },
+  {
+   "name": "C_motor_screw_FR_-4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_motor_screw_FR_-4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_motor_screw_FR_4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_motor_screw_FR_4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_motor_RR",
+   "kind": "hardware"
+  },
+  {
+   "name": "C_prop_RR",
+   "kind": "prop"
+  },
+  {
+   "name": "C_motor_screw_RR_-4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_motor_screw_RR_-4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_motor_screw_RR_4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_motor_screw_RR_4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_motor_RL",
+   "kind": "hardware"
+  },
+  {
+   "name": "C_prop_RL",
+   "kind": "prop"
+  },
+  {
+   "name": "C_motor_screw_RL_-4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_motor_screw_RL_-4.5_4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_motor_screw_RL_4.5_-4.5",
+   "kind": "fastener"
+  },
+  {
+   "name": "C_motor_screw_RL_4.5_4.5",
+   "kind": "fastener"
+  }
+ ],
+ "printed_volume_mm3": 35656.0,
+ "printed_mass_100pct_upper_bound_g": 44.2,
+ "checks": {
+  "prop_gap_mm": 9.5,
+  "vertical_clearance_mm": 14.83,
+  "prop_overlap": false,
+  "pass": true
+ },
+ "assumptions": [
+  "Transverse battery assumes the central corridor between prop discs is >= battery width (28 mm) - verified by clearance check",
+  "Cantilevered battery cradle and 4 mm skeletal plate stiffness are UNVERIFIED (no analysis)",
+  "Hardware dims are candidate/placeholder; mass is a 100%-infill geometric upper bound"
+ ],
+ "stl_files": 12
+}
