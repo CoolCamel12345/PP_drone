@@ -1,0 +1,5 @@
+# KiCad temporary lock files
+outputs/*.lck
+outputs/~*
+# macOS metadata
+.DS_Store
