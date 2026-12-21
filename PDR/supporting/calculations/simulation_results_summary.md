@@ -30,23 +30,23 @@ Linearised state: `x = [pos(3), vel(3), dtheta(3)=[roll pitch yaw], w(3), Omega(
 Closed-loop linearised map (`analyze_linear_model`): 27 states = the 13 plant states above (with dtheta) + 3 rate-PID integrators + 3 rate-D filters + 3 previous rate measurements + 2 altitude-PID states (integrator, filtered vertical-velocity damping).
 
 ### 1.2 Rigid-body equations (`+ppdr/rigid_body_rhs.m`)
-```
-p_dot = v
-m * v_dot = R(q) * [0; 0; -sum_i T_i]  +  [0; 0; -m*g]  +  R(q) * ( -diag(c) * R(q)' * v )     c = [0.08, 0.08, 0.12] N/(m/s) (linear drag, assumed)
-q_dot     = 0.5 * Omega_mat(w) * q                               (quaternion kinematics; Omega_mat = [0 -w'; w -[w]x])
-I * w_dot = sum_i ( r_i x [0; 0; -T_i] )  +  [0; 0; sum_i (-s_i * kQ * T_i)]  -  w x (I*w)
-```
-- Thrust acts along body -Z; `r_i` are motor positions in FRD: FL (+a,-a), FR (+a,+a), RR (-a,+a), RL (-a,-a) with `a = L/sqrt(2)`, `L = 0.064 m`, so `a = 0.04525 m`.
+$$\dot{\mathbf p}=\mathbf v,\qquad m\,\dot{\mathbf v}=R(\mathbf q)\Big[0,\,0,\,-\sum_{i=1}^{4}T_i\Big]^{\top}+[0,\,0,\,-mg]^{\top}-R(\mathbf q)\,\mathrm{diag}(\mathbf c)\,R(\mathbf q)^{\top}\mathbf v$$
+
+with linear drag $\mathbf c=[0.08,\,0.08,\,0.12]\ \mathrm{N\,s/m}$ (assumed).
+
+$$\dot{\mathbf q}=\tfrac12\,\Omega(\boldsymbol\omega)\,\mathbf q,\qquad \Omega(\boldsymbol\omega)=\begin{bmatrix}0&-\boldsymbol\omega^{\top}\\ \boldsymbol\omega&-[\boldsymbol\omega]_\times\end{bmatrix}$$
+
+$$I\,\dot{\boldsymbol\omega}=\sum_{i=1}^{4}\mathbf r_i\times\begin{bmatrix}0\\0\\-T_i\end{bmatrix}+\begin{bmatrix}0\\0\\-\sum_i s_i k_Q T_i\end{bmatrix}-\boldsymbol\omega\times(I\,\boldsymbol\omega)$$
+- Thrust acts along body -Z; `r_i` are motor positions in FRD: FL (+a,-a), FR (+a,+a), RR (-a,+a), RL (-a,-a) with $a=L/\sqrt2$, $L=0.064\ \mathrm{m}$, so $a=0.04525\ \mathrm{m}$.
 - Spin signs `s = [+1, -1, +1, -1]` (FL, FR, RR, RL); reaction torque about body Z is `-s_i * kQ * T_i`, `kQ = 0.006 m` (assumed).
 - Not modelled: gyroscopic rotor torque, rotor-inertia reaction, aerodynamic angular damping (deliberately zero, DD-014), blade flapping, ground effect, prop wash, battery sag.
 
 ### 1.3 Rotor thrust and motor lag (`+ppdr/propulsion.m`)
-```
-Omega_target_i = interp1( [0; throttle%] , [0; rpm_table] , 100*u_i )                  (linear, table anchored at 0)
-Omega_i[k+1]   = Omega_i[k] + (1 - exp(-dt/tau)) * ( Omega_target_i - Omega_i[k] )     tau = 0.040 s (assumed)
-T_i = interp1( [0; rpm_table] , [0; thrust_table_N] , Omega_i[k+1] )
-I_i = interp1( [0; rpm_table] , [0; current_table_A] , Omega_i[k+1] )               battery current = sum I_i
-```
+$$\Omega^{\mathrm{tgt}}_i=\mathrm{interp}\big(\{0,\text{throttle}\%\},\{0,\mathrm{rpm}\},100\,u_i\big)$$
+
+$$\Omega_i[k+1]=\Omega_i[k]+\big(1-e^{-\Delta t/\tau}\big)\big(\Omega^{\mathrm{tgt}}_i-\Omega_i[k]\big),\qquad \tau=0.040\ \mathrm{s}\ \text{(assumed)}$$
+
+$$T_i=\mathrm{interp}\big(\{0,\mathrm{rpm}\},\{0,T_{\mathrm{table}}\},\Omega_i[k+1]\big),\qquad I_{\mathrm{batt}}=\sum_i I_i$$
 The table is the 1606 3900KV + Gemfan 3016-3, 4S (14.8 V) measurement; no voltage scaling is applied.
 
 ### 1.4 Mixer (`default_config.m`)
@@ -62,10 +62,10 @@ Signs are provisional and are checked against the dynamics by `test_physics_vali
 ### 1.5 Controller (`+ppdr/controller_step.m`, gain set v2 from `default_config.m`)
 Cascade, all evaluated every 2 ms step:
 1. Altitude PID: `collective = u_hover + PID_alt(z_ref - z, -vz)`; kp 0.25, ki 0.04, kd 0.20 (acting on filtered -vz, filter 0.02 s), integral limit 0.5, output limit +/-0.10; `u_hover = 0.42700`.
-2. Position PD to acceleration: `a = kp (p_ref - p) - kd v`, kp = 1.0, kd = 1.4 (per horizontal axis), limit 2.0 m/s^2; rotated into the heading frame by measured yaw (fixed 2026-12-20): `a_fwd = ax cos(psi) - ay sin(psi)`, `a_right = -ax sin(psi) - ay cos(psi)`.
+2. Position PD to acceleration: `a = kp (p_ref - p) - kd v`, kp = 1.0, kd = 1.4 (per horizontal axis), limit $2.0\ \mathrm{m/s^2}$; rotated into the heading frame by measured yaw (fixed 2026-12-20): `a_fwd = ax cos(psi) - ay sin(psi)`, `a_right = -ax sin(psi) - ay cos(psi)`.
 3. Tilt setpoints: `roll_ref = a_right/g`, `pitch_ref = -a_fwd/g`, clamped to +/-15 deg; `yaw_ref` from the command.
 4. Attitude P to rate setpoint: kp roll/pitch 4.0, yaw 2.0 (1/s); rate limits [3, 3, 2] rad/s.
-5. Rate PID (derivative on measurement): roll/pitch kp 0.004, ki 0.0013, kd 5e-5, derivative filter 0.02 s, integral limit 0.15, output limit 0.25; yaw kp 0.04, ki 0.02, kd 0, integral limit 0.10, output limit 0.20. Back-calculation anti-windup gain 0.5.
+5. Rate PID (derivative on measurement): roll/pitch kp 0.004, ki 0.0013, $k_d=5\times10^{-5}$, derivative filter 0.02 s, integral limit 0.15, output limit 0.25; yaw kp 0.04, ki 0.02, kd 0, integral limit 0.10, output limit 0.20. Back-calculation anti-windup gain 0.5.
 6. Mixer (1.4).
 
 ### 1.6 Sample times
@@ -118,13 +118,13 @@ Overall maximum Re(s) = -0.1892 1/s (stable). Two eigenvalues at |s| ~ 11 000 1/
 | Parameter | Value in simulation | Basis | Comparison to project data |
 |---|---|---|---|
 | Mass | 0.350 kg | assumption ("user brief provisional mass", `default_config.m`) | BOM.md all-up estimate 137 to 176 g (estimate): the simulated vehicle is 2.0 to 2.6 x heavier |
-| Inertia (diag) | 5e-4 / 5e-4 / 8e-4 kg m^2 | assumption, unmeasured | not derived from CAD; not measured |
+| Inertia (diag) | $5\times10^{-4}$ / $5\times10^{-4}$ / $8\times10^{-4}\ \mathrm{kg\,m^2}$ | assumption, unmeasured | not derived from CAD; not measured |
 | Arm length (centre to motor) | 0.064 m | assumption, Rev A estimate | consistent with BOM 128 mm diagonal motor spacing |
 | Propeller diameter | 0.0765 m | Gemfan 3016 nominal | BOM lists 76.49 mm |
 | Reaction-torque ratio kQ | 0.006 m | assumption | not measured; yaw gains were set from it |
 | Motor lag tau | 0.040 s (first order) | assumption | no ESC/motor measurement |
 | Linear drag | [0.08, 0.08, 0.12] N/(m/s) | assumption | not measured |
-| Gravity / air density | 9.81 m/s^2 / 1.225 kg/m^3 | standard values | none |
+| Gravity / air density | $9.81\ \mathrm{m/s^2}$ / $1.225\ \mathrm{kg/m^3}$ | standard values | none |
 | Propulsion table | 1606 3900KV + Gemfan 3016-3, 4S 14.8 V | measured table, other hardware | candidate is iFlight XING2 1404 3000KV on 3S; **not the same motor, voltage or thrust curve** |
 | Battery voltage | 14.8 V (reporting only) | reference case | candidate 3S 11.1 V; no sag modelled |
 | Sensors | ideal (measured = true) | default | placeholder noise model exists, off; no value measured |

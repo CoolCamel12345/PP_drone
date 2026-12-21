@@ -3,6 +3,7 @@ import json, os, sys
 from deck_common import *
 import bom_data as B
 from risk_data import RISKS
+from eqkit import eq
 
 CALC = json.load(open(os.path.join(PDR, "supporting", "calculations", "propulsion_screening.json")))
 
@@ -96,9 +97,9 @@ def build(deck):
     rows = [["Layer", "Implementation in the MATLAB reference", "Parameters, gain set v2", "Simulink"],
             ["Command processing", "Stick deadband and expo, max angle, yaw reference integrator", "cfg.pilot.*", cell("Planned, Phase 2-3", AMBER)],
             ["Altitude", "PID with filtered vertical-velocity damping; hover feed-forward", "kp 0.25, ki 0.04, kd 0.20; u_hover 0.427", cell("Stub", AMBER)],
-            ["Position and modes", "PD to acceleration, heading-frame rotation, tilt limit 15 deg", "kp 1.0, kd 1.4; 2 m/s^2 limit", cell("Later stage", AMBER)],
+            ["Position and modes", "PD to acceleration, heading-frame rotation, tilt limit 15 deg", "kp 1.0, kd 1.4; 2 m/s\u00b2 limit", cell("Later stage", AMBER)],
             ["Attitude", "P controller with yaw wrap to rate setpoint", "kp 4.0, 4.0, 2.0 1/s; rate limits 3, 3, 2 rad/s", cell("Planned, Phase 2-3", AMBER)],
-            ["Angular rate", "PID, derivative on measurement, 0.02 s filter, clamped integral", "Roll/pitch kp 0.004, ki 0.0013, kd 5e-5; yaw kp 0.04, ki 0.02", cell("Planned, Phase 2-3", AMBER)],
+            ["Angular rate", "PID, derivative on measurement, 0.02 s filter, clamped integral", "Roll/pitch kp 0.004, ki 0.0013, kd 0.00005; yaw kp 0.04, ki 0.02", cell("Planned, Phase 2-3", AMBER)],
             ["Motor mixer", "X-quad matrix, clamp 0 to 1, saturation flag; order FL, FR, RR, RL", "Anti-windup gain 0.5, one-step delay", cell("Planned, Phase 2-3", AMBER)],
             ["State estimation", "Ideal state in simulation; optional placeholder noise model", "Complementary filter later", cell("Not built", RED)],
             ["Safety and failsafe", "Arm gate: outputs zero when disarmed", "Kill and failsafe logic to add", cell("Partial skeleton", AMBER)]]
@@ -132,19 +133,28 @@ def build(deck):
     s = std(deck, "07  Simulation and engineering analysis", "Simulation model: what is modelled, and how it differs from the build", "sim",
             "Source: simulation_results_summary.md sections 1 and 4; Simulation/MATLAB/+ppdr. CG-model values from cg_inertia_concept_B.md.")
     panel(s, CM, 1.3, 5.75, 5.65, "6-DOF rigid body (as implemented)")
-    s.text(CM + 0.15, 1.62, 5.45, 5.3, [
-        dict(text="m dv/dt = R(q) [0; 0; -sum T_i] - m g z - R D R' v", after=5, size=10.5),
-        dict(text="dq/dt = 0.5 Omega(w) q   (scalar-first quaternion, body to ENU)", after=5, size=10.5),
-        dict(text="I dw/dt = sum( r_i x F_i ) + yaw reaction - w x (I w)", after=5, size=10.5),
-        dict(text="T_i = f(rpm_i) from a measured table; rpm lag tau = 40 ms", after=5, size=10.5),
-        dict(text="u = clamp( M [collective; roll; pitch; yaw], 0, 1 )", after=9, size=10.5),
-        dict(text="Frames: world ENU, body FRD, motor order FL, FR, RR, RL. Explicit Euler, 2 ms step (500 Hz).", color=MUTED, size=9.5, after=5),
-        dict(text="Not modelled: sensor noise (optional placeholder), ESC dynamics, battery sag, ground effect, flapping, gyroscopic rotor torque, thermal limits, structural flexibility.", color=AMBER, size=9.5),
-    ], size=10.5)
+    from PIL import Image
+    EQS = [r"m\,\dot{\mathbf{v}} = R(\mathbf{q})\,\left[0,\,0,\,-\sum_{i=1}^{4}T_i\right]^{\top} - m g\,\hat{\mathbf{z}} - R\,D\,R^{\top}\mathbf{v}",
+           r"\dot{\mathbf{q}} = \frac{1}{2}\,\Omega(\vec{\omega})\,\mathbf{q}",
+           r"I\,\dot{\vec{\omega}} = \sum_{i=1}^{4}\mathbf{r}_i \times \mathbf{F}_i + \vec{\tau}_{\mathrm{yaw}} - \vec{\omega} \times \left(I\,\vec{\omega}\right)",
+           r"T_i = f(\mathrm{rpm}_i), \qquad \dot{\mathrm{rpm}}_i = \left(\mathrm{rpm}_i^{\mathrm{cmd}} - \mathrm{rpm}_i\right)/\tau, \quad \tau = 40\ \mathrm{ms}",
+           r"\mathbf{u} = \mathrm{clip}_{[0,1]}\!\left(M\,[\,c,\ \tau_x,\ \tau_y,\ \tau_z\,]^{\top}\right)"]
+    pics = [eq(tex, size=20) for tex in EQS]
+    dims = [Image.open(p_).size for p_ in pics]
+    sc = min(min(5.3 / (iw / 300.0), 0.62 / (ih / 300.0)) for iw, ih in dims)
+    yy = 1.68
+    for pth, (iw, ih) in zip(pics, dims):
+        w, h = iw / 300.0 * sc, ih / 300.0 * sc
+        s.image(pth, CM + 0.25, yy + (0.62 - h) / 2, w, h, fit="contain", align="l")
+        yy += 0.78
+    s.text(CM + 0.15, 5.6, 5.45, 1.3, [
+        dict(text="v, q, \u03c9: velocity, attitude quaternion (body to ENU), body rates. T: rotor thrust. D: drag matrix. M: mixer. Explicit Euler, 2 ms step (500 Hz). Frames: ENU world, FRD body; motor order FL, FR, RR, RL.", color=MUTED, size=9, after=4),
+        dict(text="Not modelled: sensor noise (optional placeholder), ESC dynamics, battery sag, ground effect, flapping, gyroscopic rotor torque, thermal limits, structural flexibility.", color=AMBER, size=9),
+    ], size=9)
     rows = [["Parameter", "Simulation", "Project data", "Gap"],
             ["Mass", "0.350 kg (assumed)", "137-178 g budget; 142-154 g CG model", cell("2.0-2.6x", RED)],
-            ["Inertia Ixx, Iyy", "5e-4 kg m^2", "1.4-1.9e-4 (CG model, estimate)", cell("2.7-3.6x", RED)],
-            ["Inertia Izz", "8e-4 kg m^2", "2.0-2.8e-4 (CG model, estimate)", cell("2.9-3.9x", RED)],
+            ["Inertia Ixx, Iyy", "0.00050 kg\u00b7m\u00b2", "0.00014\u20130.00019 kg\u00b7m\u00b2 (CG model, est.)", cell("2.7-3.6x", RED)],
+            ["Inertia Izz", "0.00080 kg\u00b7m\u00b2", "0.00020\u20130.00028 kg\u00b7m\u00b2 (CG model, est.)", cell("2.9-3.9x", RED)],
             ["Arm length", "0.064 m", "0.066 m (132 mm diagonal)", cell("3%", AMBER)],
             ["Propulsion", "1606 3900KV, 4S table", "1404 3000KV on 3S (no table)", cell("Different hardware", RED)],
             ["Motor lag", "40 ms (assumed)", "Not measured", cell("Open", AMBER)],
@@ -189,7 +199,7 @@ def build(deck):
     s.image(os.path.join(SIM, "sim_poles_stability.png"), CM, 1.28, 8.5, 4.78, fit="contain")
     panel(s, 9.2, 1.3, 3.63, 5.65, "What it shows")
     bullets(s, 9.32, 1.62, 3.4, 5.3, [
-        "Gain set v2: every closed-loop pole is in the left half plane; slowest pole -0.19 1/s.",
+        "Gain set v2: every closed-loop pole is in the left half plane; slowest pole \u22120.19 1/s.",
         "Least-damped pair: zeta 0.37 for roll and pitch, 0.66 to 0.67 for yaw and altitude.",
         "Lateral loop tolerates motor lag up to 4.4 times the assumed 40 ms; v2 survives lag x3 and inertia \u00b130%.",
         "The original gains (v1) were unstable at nominal. That defect was invisible in time-domain runs until the implemented code was linearised.",
@@ -374,7 +384,7 @@ def build(deck):
             ["AS-01", "Printed frame mass is 25 to 60% of the solid 75 g bound", "Assumed infill", "Mass, CG, thrust margin"],
             ["AS-02", "Motors, props, AIO and battery are placeholder envelopes from BOM.md", "Candidate data", "Fit, clearances, CAD"],
             ["AS-03", "Hover efficiency 0.22 to 0.45 and avionics 1.5 W", "Judgement", "Endurance estimate only"],
-            ["AS-04", "Thrust scales as V^2 D^4 from one published point", "Similarity scaling", "T/W estimate: large error possible"],
+            ["AS-04", "Thrust scales with voltage squared and prop diameter to the fourth power, from one published point", "Similarity scaling", "T/W estimate: large error possible"],
             ["AS-05", "Shipping: only BETAFPV is published; others estimated", "Policies not visible", "Budget"],
             ["AS-06", "Radio, tools and filament ownership not recorded; filament assumed supplied", "BOM.md", "Budget"],
             ["Q-01", "How is a 1.5 mm bore prop retained on the XING2 shaft?", "Unpublished", "Prop loss"],

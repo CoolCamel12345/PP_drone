@@ -28,10 +28,10 @@ The only published data point set is 4030 prop at 16 V (100% throttle: 13.8 A, 4
 | 11.1 V | 75.6 gf | 302.4 gf | 1.7-2.2 |
 | 12.6 V | 97.4 gf | 389.7 gf | 2.18-2.83 |
 
-Reading: hover is feasible on this arithmetic but thrust-to-weight could be near or below the usual ~2:1 control-authority rule of thumb. This is why an exact-pair static thrust/current/temperature test is a gate before flight. D ratio factor (76.49/101.6)^4 = 0.321.
+Reading: hover is feasible on this arithmetic but thrust-to-weight could be near or below the usual ~2:1 control-authority rule of thumb. This is why an exact-pair static thrust/current/temperature test is a gate before flight. Diameter factor $(76.49/101.6)^4=0.321$.
 
 ## 4. Hover electrical power and endurance (momentum theory, assumptions stated)
-- Disc area per rotor A = pi (0.03825 m)^2 = 45.95 cm^2; ideal hover power P = sum T^1.5 / sqrt(2 rho A) with rho = 1.225 kg/m^3.
+- Disc area per rotor $A=\pi(0.03825\ \mathrm{m})^2=45.95\ \mathrm{cm^2}$; ideal hover power $P=\sum_i T_i^{3/2}/\sqrt{2\rho A}$ with $\rho=1.225\ \mathrm{kg/m^3}$.
 - Ideal: 7.4-10.9 W. With figure-of-merit x motor/ESC efficiency 0.22-0.45 and 1.5 W avionics: 17.9-51.0 W, i.e. 1.61-4.6 A at 11.1 V (2.5-7.1 C on a 650 mAh pack).
 - Battery energy 7.21 Wh nominal, 70-80% usable: 5.05-5.77 Wh -> endurance **5.9-19.4 min** screening range. PERF-001 needs 30 s (about 0.425 Wh), so energy margin is large on this arithmetic. Real packs sag; real props are less efficient than momentum theory. Treat as an order-of-magnitude figure only.
 

@@ -2,7 +2,7 @@
 RISKS = [
     ("R-01", "Printed PLA joints (arm clamp, cassettes, plates) fail or creep under thrust, vibration or crash", 5, 3,
      "Coupon tests; hand calcs and FEA with defined load cases (MECH-005); proof/impact tests; printed crash spares", "Before flight"),
-    ("R-02", "Simulation does not represent the build: mass 350 g vs 137-178 g, inertia 5e-4 vs ~1.4-2.8e-4 kg m^2, 4S/1606 propulsion table", 4, 5,
+    ("R-02", "Simulation does not represent the build: mass 350 g vs 137-178 g, inertia 0.0005 vs ~0.00014\u20130.00028 kg\u00b7m\u00b2, 4S/1606 propulsion table", 4, 5,
      "Re-parameterise from BOM/CAD and measured propulsion; re-derive gains; keep sim claims separate", "Before any tuning claim"),
     ("R-03", "Propeller retention / motor-prop compatibility (1.5 mm bore, 5.5 mm hub vs 4 mm shaft protrusion)", 5, 3,
      "Inspect delivered parts; maker confirmation; retention hardware; props-on restrained bench run", "Before first spin-up"),

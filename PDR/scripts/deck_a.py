@@ -260,7 +260,7 @@ def build(deck):
     bullets(s, 8.15, 1.62, 4.55, 5.2, [
         "CG sits within 1 mm of the centre in plan and about 4 mm below the plate mid-plane (origin).",
         "The rotor plane is about 31 mm above the CG, because the pack hangs below the plates. This couples lateral acceleration into attitude and the simulation ignores it (risk R-16).",
-        "Inertia about the CG is 1.4 to 1.9e-4 kg m\u00b2 (roll, pitch). The simulation assumes 5e-4: about 2.7 to 3.6 times larger (risk R-02).",
+        "Inertia about the CG is 0.00014 to 0.00019 kg\u00b7m\u00b2 (roll, pitch). The simulation assumes 0.0005: about 2.7 to 3.6 times larger (risk R-02).",
         "Mass 142 to 154 g with the same placeholder hardware lies inside the BOM planning range of 137 to 176 g.",
         dict(text="Colours in the image are illustrative. CG must be measured with the battery installed (MECH-006).", color=AMBER),
     ], size=10, after=6)
