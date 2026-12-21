@@ -16,3 +16,4 @@ slprj/
 *.slxc
 PDR/build/
 __pycache__/
+*.FCBak
