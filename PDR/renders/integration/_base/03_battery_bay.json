@@ -1,0 +1,61 @@
+{
+ "view": "03_battery_bay",
+ "cam_loc": [
+  143.781982421875,
+  -83.01256561279297,
+  50.758975982666016
+ ],
+ "title": "",
+ "res": [
+  1920,
+  1080
+ ],
+ "anchors": [
+  {
+   "n": 1,
+   "obj": "Battery",
+   "xy": [
+    1249.7,
+    599.4
+   ],
+   "label": "RDQ 3S 650 mAh pack envelope 64 x 28 x 20 (seller data)",
+   "iface": "XT30 / balance lead exit: TBD"
+  },
+  {
+   "n": 2,
+   "obj": "BottomPlate",
+   "xy": [
+    1161.7,
+    500.4
+   ],
+   "label": "BottomPlate P1 rails 2 x 4 mm, 30 mm gap",
+   "iface": "1.0 mm per side vs pack; batt_clear param says 3"
+  },
+  {
+   "n": 3,
+   "obj": "BottomPlate",
+   "xy": [
+    1145.1,
+    706.7
+   ],
+   "label": "Strap slots 3 x 16 mm at x +/-22",
+   "iface": "strap 10 mm wide published; route TBD"
+  },
+  {
+   "n": 4,
+   "obj": "TopPlate",
+   "xy": [
+    1153.7,
+    314.8
+   ],
+   "label": "TopPlate P2 slot (same pattern)",
+   "iface": "1.0 mm bay clearance above pack"
+  }
+ ],
+ "lines": [],
+ "visible": [
+  "BottomPlate",
+  "TopPlate",
+  "Battery"
+ ]
+}

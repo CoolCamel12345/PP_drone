@@ -1,0 +1,235 @@
+{
+ "view": "05_exploded_purchased_to_printed",
+ "cam_loc": [
+  556.2794189453125,
+  -78.17996978759766,
+  305.9819641113281
+ ],
+ "title": "",
+ "res": [
+  1920,
+  1080
+ ],
+ "anchors": [
+  {
+   "n": 1,
+   "obj": "Motor_FL",
+   "xy": [
+    1362.7,
+    510.8
+   ],
+   "label": "Motor -> C1 MotorCassette",
+   "iface": "4x M2, 9 x 9 mm"
+  },
+  {
+   "n": 2,
+   "obj": "Prop_FL",
+   "xy": [
+    1372.5,
+    379.3
+   ],
+   "label": "Prop -> motor shaft",
+   "iface": "dia 1.5 bore; retention unpublished"
+  },
+  {
+   "n": 3,
+   "obj": "FC",
+   "xy": [
+    898.5,
+    307.2
+   ],
+   "label": "AIO FC -> P2 TopPlate",
+   "iface": "4x M2 posts, 26 x 26 mm"
+  },
+  {
+   "n": 4,
+   "obj": "Battery",
+   "xy": [
+    979.7,
+    574.7
+   ],
+   "label": "Battery -> P1 BottomPlate",
+   "iface": "rails + strap slots; XT30 exit TBD"
+  },
+  {
+   "n": 5,
+   "obj": "Cassette_FL",
+   "xy": [
+    1355.6,
+    606.2
+   ],
+   "label": "C1 -> A1 Arm",
+   "iface": "2x M3, 19 mm"
+  },
+  {
+   "n": 6,
+   "obj": "Arm_FL",
+   "xy": [
+    1227.3,
+    575.0
+   ],
+   "label": "A1 -> P1/P2",
+   "iface": "2x M3 clamp posts"
+  },
+  {
+   "n": 7,
+   "obj": "Hatch",
+   "xy": [
+    844.9,
+    220.1
+   ],
+   "label": "H1 Hatch -> P2",
+   "iface": "2x M3 lugs"
+  },
+  {
+   "n": 8,
+   "obj": "Skid_R",
+   "xy": [
+    851.0,
+    720.1
+   ],
+   "label": "S1 Skid -> P1",
+   "iface": "2x M3"
+  }
+ ],
+ "lines": [
+  {
+   "a": [
+    1359.9,
+    548.5
+   ],
+   "b": [
+    1356.2,
+    598.0
+   ]
+  },
+  {
+   "a": [
+    1370.7,
+    403.6
+   ],
+   "b": [
+    1366.9,
+    453.6
+   ]
+  },
+  {
+   "a": [
+    1354.7,
+    618.3
+   ],
+   "b": [
+    1350.5,
+    674.5
+   ]
+  },
+  {
+   "a": [
+    960.0,
+    528.9
+   ],
+   "b": [
+    960.0,
+    602.3
+   ]
+  },
+  {
+   "a": [
+    1065.1,
+    213.0
+   ],
+   "b": [
+    1062.3,
+    362.2
+   ]
+  },
+  {
+   "a": [
+    856.4,
+    722.4
+   ],
+   "b": [
+    854.9,
+    650.1
+   ]
+  },
+  {
+   "a": [
+    1025.5,
+    311.4
+   ],
+   "b": [
+    1024.7,
+    376.3
+   ]
+  },
+  {
+   "a": [
+    910.4,
+    317.7
+   ],
+   "b": [
+    911.0,
+    382.9
+   ]
+  },
+  {
+   "a": [
+    1007.5,
+    267.9
+   ],
+   "b": [
+    1007.0,
+    330.9
+   ]
+  },
+  {
+   "a": [
+    896.7,
+    273.8
+   ],
+   "b": [
+    897.4,
+    337.0
+   ]
+  }
+ ],
+ "visible": [
+  "BottomPlate",
+  "TopPlate",
+  "Hatch",
+  "Skid_L",
+  "Skid_R",
+  "Arm_FL",
+  "Cassette_FL",
+  "Arm_FR",
+  "Cassette_FR",
+  "Arm_RR",
+  "Cassette_RR",
+  "Arm_RL",
+  "Cassette_RL",
+  "Motor_FL",
+  "Shaft_FL",
+  "Prop_FL",
+  "Hub_FL",
+  "Motor_FR",
+  "Shaft_FR",
+  "Prop_FR",
+  "Hub_FR",
+  "Motor_RR",
+  "Shaft_RR",
+  "Prop_RR",
+  "Hub_RR",
+  "Motor_RL",
+  "Shaft_RL",
+  "Prop_RL",
+  "Hub_RL",
+  "Battery",
+  "FC",
+  "FCedge",
+  "FCmark_0",
+  "FCmark_1",
+  "FCmark_2",
+  "FCmark_3"
+ ]
+}

@@ -1,0 +1,2902 @@
+{
+ "tolerance_mm": 0.05,
+ "volume_rel_tol": 0.0015,
+ "passed": 282,
+ "failed": 0,
+ "rows": [
+  {
+   "part": "BottomPlate",
+   "check": "STL bbox X size vs FreeCAD BRep bbox",
+   "expected": 64.0,
+   "measured": 64.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "STL bbox X size vs drawing-sheet bbox label",
+   "expected": 64.0,
+   "measured": 64.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "STL bbox X min vs FreeCAD BRep bbox min",
+   "expected": -32.0,
+   "measured": -32.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "STL bbox Y size vs FreeCAD BRep bbox",
+   "expected": 64.0,
+   "measured": 64.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "STL bbox Y size vs drawing-sheet bbox label",
+   "expected": 64.0,
+   "measured": 64.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "STL bbox Y min vs FreeCAD BRep bbox min",
+   "expected": -32.0,
+   "measured": -32.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "STL bbox Z size vs FreeCAD BRep bbox",
+   "expected": 7.0,
+   "measured": 7.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "STL bbox Z size vs drawing-sheet bbox label",
+   "expected": 7.0,
+   "measured": 7.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "STL bbox Z min vs FreeCAD BRep bbox min",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "STL volume vs FreeCAD BRep volume (relative)",
+   "expected": 12515.15,
+   "measured": 12516.37,
+   "tol": 0.0015,
+   "unit": "fraction",
+   "result": "PASS",
+   "note": "rel. diff 0.010 % (tessellation)"
+  },
+  {
+   "part": "BottomPlate",
+   "check": "mass bound on drawing = BRep volume x 1.24 g/cm^3 (g)",
+   "expected": 15.519,
+   "measured": 15.519,
+   "tol": 0.005,
+   "unit": "g",
+   "result": "PASS",
+   "note": "drawing label vs recomputation"
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '64' (top: plate length X) vs coordinates used",
+   "expected": 64.0,
+   "measured": 64.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '64' (top: plate width Y (deviation from spec 46)) vs coordinates used",
+   "expected": 64.0,
+   "measured": 64.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '8' (top: arm clamp hole pitch (on 45\u00b0 diagonal)) vs coordinates used",
+   "expected": 8.0,
+   "measured": 8.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '28' (top: skid hole pitch X) vs coordinates used",
+   "expected": 28.0,
+   "measured": 28.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '54' (top: skid hole pitch Y) vs coordinates used",
+   "expected": 54.0,
+   "measured": 54.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '56' (top: battery rail length) vs coordinates used",
+   "expected": 56.0,
+   "measured": 56.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '2' (top: battery rail width) vs coordinates used",
+   "expected": 2.0,
+   "measured": 2.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '30' (top: clear gap between rails (battery_W + 2)) vs coordinates used",
+   "expected": 30.0,
+   "measured": 30.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '16' (top: strap slot length) vs coordinates used",
+   "expected": 16.0,
+   "measured": 16.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '22' (top: strap slot centre X) vs coordinates used",
+   "expected": 22.0,
+   "measured": 22.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '64' (front: plate length X) vs coordinates used",
+   "expected": 64.0,
+   "measured": 64.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '7' (front: overall height Z) vs coordinates used",
+   "expected": 7.0,
+   "measured": 7.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '3' (front: plate thickness) vs coordinates used",
+   "expected": 3.0,
+   "measured": 3.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '4' (front: rail height) vs coordinates used",
+   "expected": 4.0,
+   "measured": 4.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '56' (front: battery rail length) vs coordinates used",
+   "expected": 56.0,
+   "measured": 56.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '64' (right: plate width Y) vs coordinates used",
+   "expected": 64.0,
+   "measured": 64.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '30' (right: clear gap between rails) vs coordinates used",
+   "expected": 30.0,
+   "measured": 30.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '2' (right: battery rail width) vs coordinates used",
+   "expected": 2.0,
+   "measured": 2.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "label '7' (right: overall height Z) vs coordinates used",
+   "expected": 7.0,
+   "measured": 7.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle diameter @(21.213,21.213) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle centre error @(21.213,21.213) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle diameter @(26.870,26.870) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle centre error @(26.870,26.870) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle diameter @(21.213,-21.213) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle centre error @(21.213,-21.213) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle diameter @(26.870,-26.870) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle centre error @(26.870,-26.870) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle diameter @(-21.213,21.213) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle centre error @(-21.213,21.213) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle diameter @(-26.870,26.870) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle centre error @(-26.870,26.870) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle diameter @(-21.213,-21.213) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle centre error @(-21.213,-21.213) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle diameter @(-26.870,-26.870) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle centre error @(-26.870,-26.870) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle diameter @(14.000,27.000) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle centre error @(14.000,27.000) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle diameter @(-14.000,27.000) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle centre error @(-14.000,27.000) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle diameter @(14.000,-27.000) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle centre error @(14.000,-27.000) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle diameter @(-14.000,-27.000) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan circle centre error @(-14.000,-27.000) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan polygon width @z=1.5 centre(22.00,0.00)",
+   "expected": 3.0,
+   "measured": 3.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan polygon height @z=1.5 centre(22.00,0.00)",
+   "expected": 16.0,
+   "measured": 16.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan polygon width @z=1.5 centre(-22.00,0.00)",
+   "expected": 3.0,
+   "measured": 3.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_plan polygon height @z=1.5 centre(-22.00,0.00)",
+   "expected": 16.0,
+   "measured": 16.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_rails polygon width @z=5.0 centre(0.00,16.00)",
+   "expected": 56.0,
+   "measured": 56.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_rails polygon height @z=5.0 centre(0.00,16.00)",
+   "expected": 2.0,
+   "measured": 2.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_rails polygon width @z=5.0 centre(0.00,-16.00)",
+   "expected": 56.0,
+   "measured": 56.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BottomPlate",
+   "check": "Sk_rails polygon height @z=5.0 centre(0.00,-16.00)",
+   "expected": 2.0,
+   "measured": 2.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "STL bbox X size vs FreeCAD BRep bbox",
+   "expected": 64.0,
+   "measured": 64.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "STL bbox X size vs drawing-sheet bbox label",
+   "expected": 64.0,
+   "measured": 64.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "STL bbox X min vs FreeCAD BRep bbox min",
+   "expected": -32.0,
+   "measured": -32.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "STL bbox Y size vs FreeCAD BRep bbox",
+   "expected": 64.0,
+   "measured": 64.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "STL bbox Y size vs drawing-sheet bbox label",
+   "expected": 64.0,
+   "measured": 64.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "STL bbox Y min vs FreeCAD BRep bbox min",
+   "expected": -32.0,
+   "measured": -32.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "STL bbox Z size vs FreeCAD BRep bbox",
+   "expected": 6.0,
+   "measured": 6.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "STL bbox Z size vs drawing-sheet bbox label",
+   "expected": 6.0,
+   "measured": 6.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "STL bbox Z min vs FreeCAD BRep bbox min",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "STL volume vs FreeCAD BRep volume (relative)",
+   "expected": 11818.01,
+   "measured": 11818.49,
+   "tol": 0.0015,
+   "unit": "fraction",
+   "result": "PASS",
+   "note": "rel. diff 0.004 % (tessellation)"
+  },
+  {
+   "part": "TopPlate",
+   "check": "mass bound on drawing = BRep volume x 1.24 g/cm^3 (g)",
+   "expected": 14.654,
+   "measured": 14.654,
+   "tol": 0.005,
+   "unit": "g",
+   "result": "PASS",
+   "note": "drawing label vs recomputation"
+  },
+  {
+   "part": "TopPlate",
+   "check": "label '64' (top: plate length X) vs coordinates used",
+   "expected": 64.0,
+   "measured": 64.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "label '64' (top: plate width Y (deviation from spec 46)) vs coordinates used",
+   "expected": 64.0,
+   "measured": 64.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "label '8' (top: arm clamp hole pitch (on 45\u00b0 diagonal)) vs coordinates used",
+   "expected": 8.0,
+   "measured": 8.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "label '26' (top: FC post pattern (square)) vs coordinates used",
+   "expected": 26.0,
+   "measured": 26.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "label '48' (top: hatch lug hole pitch) vs coordinates used",
+   "expected": 48.0,
+   "measured": 48.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "label '16' (top: strap slot length) vs coordinates used",
+   "expected": 16.0,
+   "measured": 16.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "label '22' (top: strap slot centre X) vs coordinates used",
+   "expected": 22.0,
+   "measured": 22.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "label '64' (front: plate length X) vs coordinates used",
+   "expected": 64.0,
+   "measured": 64.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "label '6' (front: overall height Z) vs coordinates used",
+   "expected": 6.0,
+   "measured": 6.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "label '3' (front: plate thickness) vs coordinates used",
+   "expected": 3.0,
+   "measured": 3.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "label '3' (front: FC post height) vs coordinates used",
+   "expected": 3.0,
+   "measured": 3.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "label '\u00d85' (front: FC post diameter) vs coordinates used",
+   "expected": 5.0,
+   "measured": 5.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "label '64' (right: plate width Y) vs coordinates used",
+   "expected": 64.0,
+   "measured": 64.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "label '6' (right: overall height Z) vs coordinates used",
+   "expected": 6.0,
+   "measured": 6.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle diameter @(21.213,21.213) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle centre error @(21.213,21.213) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle diameter @(26.870,26.870) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle centre error @(26.870,26.870) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle diameter @(21.213,-21.213) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle centre error @(21.213,-21.213) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle diameter @(26.870,-26.870) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle centre error @(26.870,-26.870) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle diameter @(-21.213,21.213) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle centre error @(-21.213,21.213) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle diameter @(-26.870,26.870) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle centre error @(-26.870,26.870) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle diameter @(-21.213,-21.213) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle centre error @(-21.213,-21.213) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle diameter @(-26.870,-26.870) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle centre error @(-26.870,-26.870) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle diameter @(0.000,24.000) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle centre error @(0.000,24.000) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle diameter @(0.000,-24.000) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 circle centre error @(0.000,-24.000) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 polygon width @z=1.5 centre(22.00,0.00)",
+   "expected": 3.0,
+   "measured": 3.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 polygon height @z=1.5 centre(22.00,0.00)",
+   "expected": 16.0,
+   "measured": 16.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 polygon width @z=1.5 centre(-22.00,0.00)",
+   "expected": 3.0,
+   "measured": 3.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "Sk_plan001 polygon height @z=1.5 centre(-22.00,0.00)",
+   "expected": 16.0,
+   "measured": 16.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "FC posts circle diameter @(13.000,13.000) z=4.5",
+   "expected": 2.2,
+   "measured": 2.1977,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "FC posts circle centre error @(13.000,13.000) z=4.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "FC posts circle diameter @(-13.000,13.000) z=4.5",
+   "expected": 2.2,
+   "measured": 2.1977,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "FC posts circle centre error @(-13.000,13.000) z=4.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "FC posts circle diameter @(-13.000,-13.000) z=4.5",
+   "expected": 2.2,
+   "measured": 2.1977,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "FC posts circle centre error @(-13.000,-13.000) z=4.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "FC posts circle diameter @(13.000,-13.000) z=4.5",
+   "expected": 2.2,
+   "measured": 2.1977,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "FC posts circle centre error @(13.000,-13.000) z=4.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "FC posts circle diameter @(13.000,13.000) z=4.5",
+   "expected": 5.0,
+   "measured": 4.993,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "FC posts circle centre error @(13.000,13.000) z=4.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "FC posts circle diameter @(-13.000,13.000) z=4.5",
+   "expected": 5.0,
+   "measured": 4.993,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "FC posts circle centre error @(-13.000,13.000) z=4.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "FC posts circle diameter @(-13.000,-13.000) z=4.5",
+   "expected": 5.0,
+   "measured": 4.993,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "FC posts circle centre error @(-13.000,-13.000) z=4.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "FC posts circle diameter @(13.000,-13.000) z=4.5",
+   "expected": 5.0,
+   "measured": 4.993,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "TopPlate",
+   "check": "FC posts circle centre error @(13.000,-13.000) z=4.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "STL bbox X size vs FreeCAD BRep bbox",
+   "expected": 36.0,
+   "measured": 36.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "STL bbox X size vs drawing-sheet bbox label",
+   "expected": 36.0,
+   "measured": 36.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "STL bbox X min vs FreeCAD BRep bbox min",
+   "expected": -18.0,
+   "measured": -18.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "STL bbox Y size vs FreeCAD BRep bbox",
+   "expected": 58.0,
+   "measured": 58.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "STL bbox Y size vs drawing-sheet bbox label",
+   "expected": 58.0,
+   "measured": 58.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "STL bbox Y min vs FreeCAD BRep bbox min",
+   "expected": -29.0,
+   "measured": -29.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "STL bbox Z size vs FreeCAD BRep bbox",
+   "expected": 12.6,
+   "measured": 12.6,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "STL bbox Z size vs drawing-sheet bbox label",
+   "expected": 12.6,
+   "measured": 12.6,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "STL bbox Z min vs FreeCAD BRep bbox min",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "STL volume vs FreeCAD BRep volume (relative)",
+   "expected": 4840.61,
+   "measured": 4840.82,
+   "tol": 0.0015,
+   "unit": "fraction",
+   "result": "PASS",
+   "note": "rel. diff 0.004 % (tessellation)"
+  },
+  {
+   "part": "Hatch",
+   "check": "mass bound on drawing = BRep volume x 1.24 g/cm^3 (g)",
+   "expected": 6.002,
+   "measured": 6.002,
+   "tol": 0.005,
+   "unit": "g",
+   "result": "PASS",
+   "note": "drawing label vs recomputation"
+  },
+  {
+   "part": "Hatch",
+   "check": "label '36' (top: body width X (octagon)) vs coordinates used",
+   "expected": 36.0,
+   "measured": 36.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "label '58' (top: overall length Y incl. lugs) vs coordinates used",
+   "expected": 58.0,
+   "measured": 58.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "label '10' (top: lug width) vs coordinates used",
+   "expected": 10.0,
+   "measured": 10.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "label '48' (top: lug hole pitch) vs coordinates used",
+   "expected": 48.0,
+   "measured": 48.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "label '7' (top: vent pitch (3 vents at x = -7, 0, 7)) vs coordinates used",
+   "expected": 7.0,
+   "measured": 7.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "label '16' (top: vent length) vs coordinates used",
+   "expected": 16.0,
+   "measured": 16.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "label '36' (front: body width X) vs coordinates used",
+   "expected": 36.0,
+   "measured": 36.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "label '32.8' (front: inner cavity width X) vs coordinates used",
+   "expected": 32.8,
+   "measured": 32.8,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "label '12.6' (front: overall height (post + stack + wall)) vs coordinates used",
+   "expected": 12.6,
+   "measured": 12.6,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "label '11' (front: cavity depth (open at Z = 0)) vs coordinates used",
+   "expected": 11.0,
+   "measured": 11.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "label '1.6' (front: roof / wall thickness) vs coordinates used",
+   "expected": 1.6,
+   "measured": 1.6,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "label '58' (right: overall length Y) vs coordinates used",
+   "expected": 58.0,
+   "measured": 58.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "label '36' (right: body width Y) vs coordinates used",
+   "expected": 36.0,
+   "measured": 36.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "label '3' (right: lug thickness) vs coordinates used",
+   "expected": 3.0,
+   "measured": 3.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "label '12.6' (right: overall height) vs coordinates used",
+   "expected": 12.6,
+   "measured": 12.6,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "Sk_earholes circle diameter @(0.000,24.000) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "Sk_earholes circle centre error @(0.000,24.000) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "Sk_earholes circle diameter @(0.000,-24.000) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "Sk_earholes circle centre error @(0.000,-24.000) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "Sk_cavity (inner wall) polygon width @z=6.0 centre(0.00,0.00)",
+   "expected": 32.8,
+   "measured": 32.8,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "Sk_cavity (inner wall) polygon height @z=6.0 centre(0.00,0.00)",
+   "expected": 32.8,
+   "measured": 32.8,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "Sk_vents polygon width @z=12.0 centre(-7.00,0.00)",
+   "expected": 2.4,
+   "measured": 2.4,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "Sk_vents polygon height @z=12.0 centre(-7.00,0.00)",
+   "expected": 16.0,
+   "measured": 16.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "Sk_vents polygon width @z=12.0 centre(0.00,0.00)",
+   "expected": 2.4,
+   "measured": 2.4,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "Sk_vents polygon height @z=12.0 centre(0.00,0.00)",
+   "expected": 16.0,
+   "measured": 16.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "Sk_vents polygon width @z=12.0 centre(7.00,0.00)",
+   "expected": 2.4,
+   "measured": 2.4,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "Sk_vents polygon height @z=12.0 centre(7.00,0.00)",
+   "expected": 16.0,
+   "measured": 16.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "Sk_outer polygon width @z=6.0 centre(0.00,0.00)",
+   "expected": 36.0,
+   "measured": 36.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Hatch",
+   "check": "Sk_outer polygon height @z=6.0 centre(0.00,0.00)",
+   "expected": 36.0,
+   "measured": 36.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "STL bbox X size vs FreeCAD BRep bbox",
+   "expected": 53.5438,
+   "measured": 53.5438,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "STL bbox X size vs drawing-sheet bbox label",
+   "expected": 53.544,
+   "measured": 53.5438,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "STL bbox X min vs FreeCAD BRep bbox min",
+   "expected": -7.5,
+   "measured": -7.5,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "STL bbox Y size vs FreeCAD BRep bbox",
+   "expected": 12.0,
+   "measured": 12.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "STL bbox Y size vs drawing-sheet bbox label",
+   "expected": 12.0,
+   "measured": 12.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "STL bbox Y min vs FreeCAD BRep bbox min",
+   "expected": -6.0,
+   "measured": -6.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "STL bbox Z size vs FreeCAD BRep bbox",
+   "expected": 21.0,
+   "measured": 21.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "STL bbox Z size vs drawing-sheet bbox label",
+   "expected": 21.0,
+   "measured": 21.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "STL bbox Z min vs FreeCAD BRep bbox min",
+   "expected": -0.0,
+   "measured": -0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "STL volume vs FreeCAD BRep volume (relative)",
+   "expected": 4059.65,
+   "measured": 4057.28,
+   "tol": 0.0015,
+   "unit": "fraction",
+   "result": "PASS",
+   "note": "rel. diff 0.059 % (tessellation)"
+  },
+  {
+   "part": "Arm",
+   "check": "mass bound on drawing = BRep volume x 1.24 g/cm^3 (g)",
+   "expected": 5.034,
+   "measured": 5.034,
+   "tol": 0.005,
+   "unit": "g",
+   "result": "PASS",
+   "note": "drawing label vs recomputation"
+  },
+  {
+   "part": "Arm",
+   "check": "label '32.04' (top: origin (clamp centre) to motor axis) vs coordinates used",
+   "expected": 32.0438,
+   "measured": 32.04,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "label '46.04' (top: origin to arm tip) vs coordinates used",
+   "expected": 46.0438,
+   "measured": 46.04,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "label '8' (top: clamp post pitch) vs coordinates used",
+   "expected": 8.0,
+   "measured": 8.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "label '7.54' (top: lightening slot length) vs coordinates used",
+   "expected": 7.5438,
+   "measured": 7.54,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "label '19' (top: cassette bolt pitch) vs coordinates used",
+   "expected": 19.0,
+   "measured": 19.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "label '12' (top: arm width) vs coordinates used",
+   "expected": 12.0,
+   "measured": 12.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "label '7' (top: root width) vs coordinates used",
+   "expected": 7.0,
+   "measured": 7.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "label '4' (top: slot width) vs coordinates used",
+   "expected": 4.0,
+   "measured": 4.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "label '\u00d87' (front: clamp post diameter) vs coordinates used",
+   "expected": 7.0,
+   "measured": 7.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "label '21' (front: post height = bay_gap (plate spacing assumption)) vs coordinates used",
+   "expected": 21.0,
+   "measured": 21.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "label '6' (front: arm thickness) vs coordinates used",
+   "expected": 6.0,
+   "measured": 6.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "label '53.54' (front: overall length incl. post (bbox)) vs coordinates used",
+   "expected": 53.5438,
+   "measured": 53.54,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "label '12' (right: arm width) vs coordinates used",
+   "expected": 12.0,
+   "measured": 12.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "label '\u00d87' (right: clamp post diameter) vs coordinates used",
+   "expected": 7.0,
+   "measured": 7.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "label '21' (right: post height) vs coordinates used",
+   "expected": 21.0,
+   "measured": 21.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "label '6' (right: arm thickness) vs coordinates used",
+   "expected": 6.0,
+   "measured": 6.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "Sk_plan002 holes circle diameter @(22.544,0.000) z=3.0",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "Sk_plan002 holes circle centre error @(22.544,0.000) z=3.0",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "Sk_plan002 holes circle diameter @(41.544,0.000) z=3.0",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "Sk_plan002 holes circle centre error @(41.544,0.000) z=3.0",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "Sk_slot polygon width @z=3.0 centre(13.27,0.00)",
+   "expected": 7.5438,
+   "measured": 7.5438,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "Sk_slot polygon height @z=3.0 centre(13.27,0.00)",
+   "expected": 4.0,
+   "measured": 4.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "Sk_posts / Sk_postbolt circle diameter @(-4.000,0.000) z=15.0",
+   "expected": 3.4,
+   "measured": 3.3961,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "Sk_posts / Sk_postbolt circle centre error @(-4.000,0.000) z=15.0",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "Sk_posts / Sk_postbolt circle diameter @(4.000,0.000) z=15.0",
+   "expected": 3.4,
+   "measured": 3.3961,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "Sk_posts / Sk_postbolt circle centre error @(4.000,0.000) z=15.0",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "Sk_posts / Sk_postbolt circle diameter @(-4.000,0.000) z=15.0",
+   "expected": 7.0,
+   "measured": 6.995,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "Sk_posts / Sk_postbolt circle centre error @(-4.000,0.000) z=15.0",
+   "expected": 0.0,
+   "measured": 0.0004,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "Sk_posts / Sk_postbolt circle diameter @(4.000,0.000) z=15.0",
+   "expected": 7.0,
+   "measured": 6.9906,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Arm",
+   "check": "Sk_posts / Sk_postbolt circle centre error @(4.000,0.000) z=15.0",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "STL bbox X size vs FreeCAD BRep bbox",
+   "expected": 26.0,
+   "measured": 26.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "STL bbox X size vs drawing-sheet bbox label",
+   "expected": 26.0,
+   "measured": 26.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "STL bbox X min vs FreeCAD BRep bbox min",
+   "expected": -13.0,
+   "measured": -13.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "STL bbox Y size vs FreeCAD BRep bbox",
+   "expected": 16.0,
+   "measured": 16.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "STL bbox Y size vs drawing-sheet bbox label",
+   "expected": 16.0,
+   "measured": 16.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "STL bbox Y min vs FreeCAD BRep bbox min",
+   "expected": -8.0,
+   "measured": -8.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "STL bbox Z size vs FreeCAD BRep bbox",
+   "expected": 5.0,
+   "measured": 5.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "STL bbox Z size vs drawing-sheet bbox label",
+   "expected": 5.0,
+   "measured": 5.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "STL bbox Z min vs FreeCAD BRep bbox min",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "STL volume vs FreeCAD BRep volume (relative)",
+   "expected": 1214.74,
+   "measured": 1214.73,
+   "tol": 0.0015,
+   "unit": "fraction",
+   "result": "PASS",
+   "note": "rel. diff 0.001 % (tessellation)"
+  },
+  {
+   "part": "MotorCassette",
+   "check": "mass bound on drawing = BRep volume x 1.24 g/cm^3 (g)",
+   "expected": 1.506,
+   "measured": 1.506,
+   "tol": 0.005,
+   "unit": "g",
+   "result": "PASS",
+   "note": "drawing label vs recomputation"
+  },
+  {
+   "part": "MotorCassette",
+   "check": "label '26' (top: cassette length X) vs coordinates used",
+   "expected": 26.0,
+   "measured": 26.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "label '16' (top: cassette width Y) vs coordinates used",
+   "expected": 16.0,
+   "measured": 16.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "label '19' (top: M3 bolt pitch) vs coordinates used",
+   "expected": 19.0,
+   "measured": 19.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "label '9' (top: motor screw pattern (square)) vs coordinates used",
+   "expected": 9.0,
+   "measured": 9.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "label '9' (top: motor screw pattern (square)) vs coordinates used",
+   "expected": 9.0,
+   "measured": 9.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "label '26' (front: cassette length X) vs coordinates used",
+   "expected": 26.0,
+   "measured": 26.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "label '5' (front: overall height (base + boss)) vs coordinates used",
+   "expected": 5.0,
+   "measured": 5.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "label '3' (front: base thickness) vs coordinates used",
+   "expected": 3.0,
+   "measured": 3.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "label '2' (front: boss height) vs coordinates used",
+   "expected": 2.0,
+   "measured": 2.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "label '\u00d814' (front: boss diameter) vs coordinates used",
+   "expected": 14.0,
+   "measured": 14.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "label '16' (right: cassette width Y) vs coordinates used",
+   "expected": 16.0,
+   "measured": 16.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "label '5' (right: overall height) vs coordinates used",
+   "expected": 5.0,
+   "measured": 5.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "base: M3 + bore + M2 holes circle diameter @(-9.500,0.000) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "base: M3 + bore + M2 holes circle centre error @(-9.500,0.000) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "base: M3 + bore + M2 holes circle diameter @(9.500,0.000) z=1.5",
+   "expected": 3.4,
+   "measured": 3.3952,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "base: M3 + bore + M2 holes circle centre error @(9.500,0.000) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "base: M3 + bore + M2 holes circle diameter @(0.000,0.000) z=1.5",
+   "expected": 7.0,
+   "measured": 6.9918,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "base: M3 + bore + M2 holes circle centre error @(0.000,0.000) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "base: M3 + bore + M2 holes circle diameter @(4.500,4.500) z=1.5",
+   "expected": 2.2,
+   "measured": 2.1981,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "base: M3 + bore + M2 holes circle centre error @(4.500,4.500) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0001,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "base: M3 + bore + M2 holes circle diameter @(-4.500,4.500) z=1.5",
+   "expected": 2.2,
+   "measured": 2.198,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "base: M3 + bore + M2 holes circle centre error @(-4.500,4.500) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0002,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "base: M3 + bore + M2 holes circle diameter @(-4.500,-4.500) z=1.5",
+   "expected": 2.2,
+   "measured": 2.198,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "base: M3 + bore + M2 holes circle centre error @(-4.500,-4.500) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0002,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "base: M3 + bore + M2 holes circle diameter @(4.500,-4.500) z=1.5",
+   "expected": 2.2,
+   "measured": 2.1981,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "base: M3 + bore + M2 holes circle centre error @(4.500,-4.500) z=1.5",
+   "expected": 0.0,
+   "measured": 0.0001,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "boss outline (bounds) polygon width @z=4.0 centre(0.00,0.00)",
+   "expected": 14.0,
+   "measured": 13.9817,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "boss outline (bounds) polygon height @z=4.0 centre(0.00,0.00)",
+   "expected": 14.0,
+   "measured": 13.9634,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "bore circle diameter @(0.000,0.000) z=4.0",
+   "expected": 7.0,
+   "measured": 6.9937,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "MotorCassette",
+   "check": "bore circle centre error @(0.000,0.000) z=4.0",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "STL bbox X size vs FreeCAD BRep bbox",
+   "expected": 96.0,
+   "measured": 96.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "STL bbox X size vs drawing-sheet bbox label",
+   "expected": 96.0,
+   "measured": 96.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "STL bbox X min vs FreeCAD BRep bbox min",
+   "expected": -48.0,
+   "measured": -48.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "STL bbox Y size vs FreeCAD BRep bbox",
+   "expected": 8.0,
+   "measured": 8.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "STL bbox Y size vs drawing-sheet bbox label",
+   "expected": 8.0,
+   "measured": 8.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "STL bbox Y min vs FreeCAD BRep bbox min",
+   "expected": -4.0,
+   "measured": -4.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "STL bbox Z size vs FreeCAD BRep bbox",
+   "expected": 22.0,
+   "measured": 22.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "STL bbox Z size vs drawing-sheet bbox label",
+   "expected": 22.0,
+   "measured": 22.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "STL bbox Z min vs FreeCAD BRep bbox min",
+   "expected": -0.0,
+   "measured": -0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "STL volume vs FreeCAD BRep volume (relative)",
+   "expected": 6000.52,
+   "measured": 6002.0,
+   "tol": 0.0015,
+   "unit": "fraction",
+   "result": "PASS",
+   "note": "rel. diff 0.025 % (tessellation)"
+  },
+  {
+   "part": "Skid",
+   "check": "mass bound on drawing = BRep volume x 1.24 g/cm^3 (g)",
+   "expected": 7.441,
+   "measured": 7.441,
+   "tol": 0.005,
+   "unit": "g",
+   "result": "PASS",
+   "note": "drawing label vs recomputation"
+  },
+  {
+   "part": "Skid",
+   "check": "label '28' (top: bolt pitch (upright centres)) vs coordinates used",
+   "expected": 28.0,
+   "measured": 28.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "label '8' (top: skid width Y) vs coordinates used",
+   "expected": 8.0,
+   "measured": 8.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "label '96' (front: overall length X) vs coordinates used",
+   "expected": 96.0,
+   "measured": 96.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "label '88' (front: flat bottom length) vs coordinates used",
+   "expected": 88.0,
+   "measured": 88.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "label '22' (front: overall height Z) vs coordinates used",
+   "expected": 22.0,
+   "measured": 22.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "label '5' (front: foot thickness) vs coordinates used",
+   "expected": 5.0,
+   "measured": 5.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "label '10' (front: upright width) vs coordinates used",
+   "expected": 10.0,
+   "measured": 10.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "label '28' (front: upright centre pitch) vs coordinates used",
+   "expected": 28.0,
+   "measured": 28.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "label '8' (right: skid width Y) vs coordinates used",
+   "expected": 8.0,
+   "measured": 8.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "label '22' (right: overall height Z) vs coordinates used",
+   "expected": 22.0,
+   "measured": 22.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "Sk_bolts circle diameter @(14.000,0.000) z=10.0",
+   "expected": 3.4,
+   "measured": 3.3953,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "Sk_bolts circle centre error @(14.000,0.000) z=10.0",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "Sk_bolts circle diameter @(-14.000,0.000) z=10.0",
+   "expected": 3.4,
+   "measured": 3.3953,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "Sk_bolts circle centre error @(-14.000,0.000) z=10.0",
+   "expected": 0.0,
+   "measured": 0.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "profile sketch max X (=skid_L/2)",
+   "expected": 48.0,
+   "measured": 48.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "Skid",
+   "check": "profile sketch max Z (=skid_H)",
+   "expected": 22.0,
+   "measured": 22.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BatteryTray",
+   "check": "mesh bbox X size vs drawing label (no master CAD to compare)",
+   "expected": 72.0,
+   "measured": 72.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BatteryTray",
+   "check": "mesh bbox Y size vs drawing label (no master CAD to compare)",
+   "expected": 35.0,
+   "measured": 35.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "BatteryTray",
+   "check": "mesh bbox Z size vs drawing label (no master CAD to compare)",
+   "expected": 24.0,
+   "measured": 24.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "SkidStrut",
+   "check": "mesh bbox X size vs drawing label (no master CAD to compare)",
+   "expected": 8.0,
+   "measured": 8.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "SkidStrut",
+   "check": "mesh bbox Y size vs drawing label (no master CAD to compare)",
+   "expected": 13.8,
+   "measured": 13.8001,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "part": "SkidStrut",
+   "check": "mesh bbox Z size vs drawing label (no master CAD to compare)",
+   "expected": 31.0,
+   "measured": 31.0,
+   "tol": 0.05,
+   "unit": "mm",
+   "result": "PASS",
+   "note": ""
+  }
+ ],
+ "strut_congruence": {
+  "LF": [
+   [
+    "identity",
+    1.0
+   ],
+   [
+    "Rz180",
+    0.0
+   ],
+   [
+    "mirror_y",
+    0.0
+   ],
+   [
+    "mirror_x",
+    1.0
+   ]
+  ],
+  "LA": [
+   [
+    "identity",
+    1.0
+   ],
+   [
+    "Rz180",
+    0.0
+   ],
+   [
+    "mirror_y",
+    0.0
+   ],
+   [
+    "mirror_x",
+    1.0
+   ]
+  ],
+  "RF": [
+   [
+    "identity",
+    0.0
+   ],
+   [
+    "Rz180",
+    1.0
+   ],
+   [
+    "mirror_y",
+    1.0
+   ],
+   [
+    "mirror_x",
+    0.0
+   ]
+  ],
+  "RA": [
+   [
+    "identity",
+    0.0
+   ],
+   [
+    "Rz180",
+    1.0
+   ],
+   [
+    "mirror_y",
+    1.0
+   ],
+   [
+    "mirror_x",
+    0.0
+   ]
+  ]
+ }
+}

@@ -41,7 +41,7 @@ BOM = [
      "3200 mAh; 3.7 V; cannot be shipped without a radio per vendor",
      "Required to power the transmitter; must ship in the same order as the radio",
      "Transmitter cell bay (terminal style not stated)", "SELECTED", "S14", True),
-    ("Structure", "Printed frame set, Concept B (18 printed parts)", "In-house (Prusa, PLA)", "PP Drone Concept B, preliminary", 1, 0.00, "U",
+    ("Structure", "Printed frame set, Concept B (FreeCAD master: 6 unique parts, 13 instances; Blender layout: 18 solids)", "In-house (Prusa, PLA)", "PP Drone Concept B, preliminary", 1, 0.00, "U",
      "2 plates, 4 arms, 4 motor cassettes, service hatch, battery tray, 2 skids, 4 skid struts. 100%-infill upper bound 75 g (Blender) / 77 g (FreeCAD); real mass TBD from slicer",
      "Concept B: replaceable arms, bolt-on cassettes, hatch access (MECH-002, MECH-008). Filament assumed user-supplied",
      "M2 (motors, FC) and M3 (structure) hardware", "PROPOSED", "Mechanical/", True),

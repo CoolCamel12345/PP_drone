@@ -1,0 +1,235 @@
+{
+ "summary": {
+  "master_unique_printed_parts": 6,
+  "master_printed_instances": 13,
+  "commonality_instances_per_unique": 2.17,
+  "instances_from_repeated_designs": 10,
+  "repeated_designs": [
+   "Arm",
+   "MotorCassette",
+   "Skid"
+  ],
+  "printed_mass_bound_total_g": 77.22,
+  "fastener_sites_from_holes": {
+   "arm_clamp_bolts_per_arm": 2,
+   "cassette_to_arm_bolts_per_cassette": 2,
+   "motor_m2_screws_per_motor": 4,
+   "skid_bolts_per_skid": 2,
+   "hatch_bolts": 2,
+   "fc_m2_screws": 4
+  },
+  "m3_clearance_hole_sites": 22,
+  "m2_clearance_hole_sites": 20,
+  "replacement_fastener_counts": {
+   "arm_module_arm_plus_cassette_plus_motor": 2,
+   "arm_printed_part_only": 4,
+   "cassette_printed_part_only": 6,
+   "skid": 2,
+   "hatch": 2
+  },
+  "blender_printed_solids": 18,
+  "notes": [
+   "Fastener counts are the number of clearance holes in the model (3.4 mm = M3 assumed, 2.2 mm = M2 assumed). Thread, nut/insert, head type and length are NOT specified.",
+   "Counts exclude electrical disconnection (motor leads) and any re-balancing/re-tuning.",
+   "Cassette bolt line (+/-9.5 mm from the motor axis) lies inside the CANDIDATE motor body radius (9.95 mm): one end of each bolt sits under the motor. Verify with real hardware."
+  ]
+ },
+ "parts": [
+  {
+   "id": "B-01",
+   "part": "BottomPlate",
+   "qty": 1,
+   "bbox_mm": [
+    64.0,
+    64.0,
+    7.0
+   ],
+   "volume_mm3": 12515.15,
+   "mass_bound_g_each": 15.52,
+   "mass_bound_g_total": 15.52,
+   "interfaces": [
+    "8 x clearance holes (3.4 mm, M3 assumed) arm clamp, 4 pairs at 8 mm pitch, radius 30 / 38 mm on the 45 degree diagonals",
+    "4 x clearance holes (3.4 mm) skid bolts at (+/-14, +/-27) mm",
+    "2 x strap slots 3 x 16 mm at x = +/-22 mm",
+    "2 x battery cradle rails 56 x 2 x 4 mm high at y = +/-16 mm"
+   ],
+   "mates_with": "Arm x4 (posts/clamp bolts), TopPlate (via arm posts, 21 mm bay), Skid x2, battery (placeholder, between plates)",
+   "interchangeable_between_positions": "no",
+   "interchangeable_evidence": "unique part (qty 1); asymmetric (rails and slots along X, skid holes at y = +/-27)",
+   "handed_mirrored": "n/a (single)",
+   "print_orientation_PROPOSED": "Flat, underside on bed, rails up (as modelled, Z up). No overhangs in the model; support need not evaluated.",
+   "source": "FreeCAD master (dump + part-local STL)",
+   "confidence": "concept geometry, not released"
+  },
+  {
+   "id": "B-02",
+   "part": "TopPlate",
+   "qty": 1,
+   "bbox_mm": [
+    64.0,
+    64.0,
+    6.0
+   ],
+   "volume_mm3": 11818.01,
+   "mass_bound_g_each": 14.65,
+   "mass_bound_g_total": 14.65,
+   "interfaces": [
+    "8 x clearance holes (3.4 mm) arm clamp (same pattern as bottom plate)",
+    "2 x clearance holes (3.4 mm) hatch lugs at (0, +/-24) mm",
+    "4 x FC posts 5 mm dia x 3 mm high with 2.2 mm holes on 26 x 26 mm (PLACEHOLDER pattern)",
+    "2 x strap slots 3 x 16 mm at x = +/-22 mm"
+   ],
+   "mates_with": "Arm x4 (clamp bolts), Hatch, FC stack (placeholder), BottomPlate (via arm posts)",
+   "interchangeable_between_positions": "no",
+   "interchangeable_evidence": "unique part (qty 1); FC post and hatch-lug pattern fix its orientation",
+   "handed_mirrored": "n/a (single)",
+   "print_orientation_PROPOSED": "Flat, underside on bed, FC posts up (as modelled, Z up).",
+   "source": "FreeCAD master (dump + part-local STL)",
+   "confidence": "concept geometry, not released"
+  },
+  {
+   "id": "B-03",
+   "part": "Hatch",
+   "qty": 1,
+   "bbox_mm": [
+    36.0,
+    58.0,
+    12.6
+   ],
+   "volume_mm3": 4840.61,
+   "mass_bound_g_each": 6.0,
+   "mass_bound_g_total": 6.0,
+   "interfaces": [
+    "2 x lug holes 3.4 mm at (0, +/-24) mm to top plate",
+    "cavity 32.8 x 32.8 x 11 mm (FC stack, PLACEHOLDER 8 mm stack height)",
+    "3 x roof vent slots 2.4 x 16 mm"
+   ],
+   "mates_with": "TopPlate (2 lug bolts), over FC stack (placeholder)",
+   "interchangeable_between_positions": "no",
+   "interchangeable_evidence": "unique part (qty 1); lug holes (0, +/-24) are symmetric in Y, but the part is not mirrored or duplicated",
+   "handed_mirrored": "n/a (single)",
+   "print_orientation_PROPOSED": "Inverted: roof (vented face) on bed, open cavity and lugs facing up. Avoids bridging the 32.8 mm cavity roof.",
+   "source": "FreeCAD master (dump + part-local STL)",
+   "confidence": "concept geometry, not released"
+  },
+  {
+   "id": "B-04",
+   "part": "Arm",
+   "qty": 4,
+   "bbox_mm": [
+    53.544,
+    12.0,
+    21.0
+   ],
+   "volume_mm3": 4059.65,
+   "mass_bound_g_each": 5.03,
+   "mass_bound_g_total": 20.14,
+   "interfaces": [
+    "2 x clamp posts 7 mm dia x 21 mm high at 8 mm pitch, each with a 3.4 mm through hole (to both plates)",
+    "2 x 3.4 mm cassette bolt holes at 19 mm pitch (motor axis 32.04 mm from origin)",
+    "1 x lightening slot 4 x 7.54 mm"
+   ],
+   "mates_with": "BottomPlate + TopPlate (clamp bolts), MotorCassette (2 bolts)",
+   "interchangeable_between_positions": "yes",
+   "interchangeable_evidence": "4 App::Link placements of ONE body 'Arm': pure Z rotations (yaw [-135.0, -45.0, 45.0, 135.0] deg, pitch/roll 0) about a common radius 34.0 mm; no mirror transform. Arm is symmetric about its own X axis (sketch check: True), so no left/right hand.",
+   "handed_mirrored": "not handed; one part for all four positions",
+   "print_orientation_PROPOSED": "Flat, plate underside on bed, 21 mm posts vertical (as modelled, Z up). The posts then stand across the layer lines; strength in this orientation is NOT assessed.",
+   "source": "FreeCAD master (dump + part-local STL)",
+   "confidence": "concept geometry, not released"
+  },
+  {
+   "id": "B-05",
+   "part": "MotorCassette",
+   "qty": 4,
+   "bbox_mm": [
+    26.0,
+    16.0,
+    5.0
+   ],
+   "volume_mm3": 1214.74,
+   "mass_bound_g_each": 1.51,
+   "mass_bound_g_total": 6.03,
+   "interfaces": [
+    "2 x 3.4 mm holes at 19 mm pitch to arm",
+    "4 x 2.2 mm holes (M2 assumed) on 9 x 9 mm square to motor (PLACEHOLDER pattern)",
+    "7 mm bore (PLACEHOLDER) and 14 mm x 2 mm seat boss"
+   ],
+   "mates_with": "Arm (2 bolts), motor (4 x M2, placeholder)",
+   "interchangeable_between_positions": "yes",
+   "interchangeable_evidence": "4 App::Link placements of ONE body 'Cassette': pure Z rotations (yaw [-135.0, -45.0, 45.0, 135.0] deg). Symmetric about X and Y (sketch check: True). Note: CW/CCW prop rotation is a motor/prop matter, not a printed-part difference.",
+   "handed_mirrored": "not handed; one part for all four positions",
+   "print_orientation_PROPOSED": "Flat, base on bed, boss up (as modelled, Z up).",
+   "source": "FreeCAD master (dump + part-local STL)",
+   "confidence": "concept geometry, not released"
+  },
+  {
+   "id": "B-06",
+   "part": "Skid",
+   "qty": 2,
+   "bbox_mm": [
+    96.0,
+    8.0,
+    22.0
+   ],
+   "volume_mm3": 6000.52,
+   "mass_bound_g_each": 7.44,
+   "mass_bound_g_total": 14.88,
+   "interfaces": [
+    "2 x 3.4 mm vertical holes at x = +/-14 mm (to bottom plate holes at (+/-14, +/-27))"
+   ],
+   "mates_with": "BottomPlate (2 bolts each)",
+   "interchangeable_between_positions": "yes",
+   "interchangeable_evidence": "2 App::Link placements of ONE body 'Skid': pure translations to y = +/-27 mm, no rotation, no mirror. Profile symmetric about its midpoint (sketch check: True).",
+   "handed_mirrored": "not handed; left and right skid are the same part",
+   "print_orientation_PROPOSED": "Foot down as modelled (Z up); the 4 x 5 mm end bevels lean 38.7 degrees from vertical (printability not assessed).",
+   "source": "FreeCAD master (dump + part-local STL)",
+   "confidence": "concept geometry, not released"
+  },
+  {
+   "id": "B-07",
+   "part": "BatteryTray",
+   "qty": 1,
+   "bbox_mm": [
+    72.0,
+    35.0,
+    24.0
+   ],
+   "volume_mm3": 11408.43,
+   "mass_bound_g_each": 14.15,
+   "mass_bound_g_total": 14.15,
+   "interfaces": [
+    "none measurable from mesh (no holes modelled)"
+   ],
+   "mates_with": "Blender concept only (not in FreeCAD master)",
+   "interchangeable_between_positions": "n/a (single)",
+   "interchangeable_evidence": "single part",
+   "handed_mirrored": "n/a",
+   "print_orientation_PROPOSED": "not proposed (mesh only, not in master)",
+   "source": "Blender concept mesh",
+   "confidence": "lower: measured from mesh, not in master CAD"
+  },
+  {
+   "id": "B-08",
+   "part": "SkidStrut",
+   "qty": 4,
+   "bbox_mm": [
+    8.0,
+    13.8,
+    31.0
+   ],
+   "volume_mm3": 1479.52,
+   "mass_bound_g_each": 1.83,
+   "mass_bound_g_total": 7.34,
+   "interfaces": [
+    "none measurable from mesh (no holes modelled)"
+   ],
+   "mates_with": "Blender concept only (not in FreeCAD master)",
+   "interchangeable_between_positions": "yes (4 struts congruent under rotation about Z: see drawing_verification.md)",
+   "interchangeable_evidence": "mesh vertex-set comparison",
+   "handed_mirrored": "not handed (RF/RA = LF rotated 180 deg about Z)",
+   "print_orientation_PROPOSED": "not proposed (mesh only, not in master)",
+   "source": "Blender concept mesh",
+   "confidence": "lower: measured from mesh, not in master CAD"
+  }
+ ]
+}

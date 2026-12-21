@@ -1,0 +1,98 @@
+[
+ {
+  "id": "motor",
+  "card": "PDR/figures/components/motor_photo.png",
+  "source_file": "motor_og.png",
+  "source_sha256": "f5c4c436c7ef026a6ad30cb7936e9f2f7807e8f1f63b5b92e55bc7047d297785",
+  "source_bytes": 232725,
+  "image_url": "https://cdn.iflight.com/oss/20260717/085900/admin15/43313.png",
+  "page_url": "https://shop.iflight.com/xing2-1404-toothpick-ultralight-build-unibell-pro3383",
+  "publisher": "iFlight",
+  "accessed": "2026-12-20",
+  "http_status": 200
+ },
+ {
+  "id": "prop",
+  "card": "PDR/figures/components/prop_photo.png",
+  "source_file": "prop1.jpg",
+  "source_sha256": "4126c6dff9174201566fee32c5884f4be33a1c251e0d026f57f3676d8afa2619",
+  "source_bytes": 18020,
+  "image_url": "https://cdn.shopify.com/s/files/1/1285/4651/products/gemfan-gemfan-hurricane-3016-durable-tri-blade-3-prop-4-pack-1-5mm-choose-your-color-prop-13720602050673.jpg?v=1762440535",
+  "page_url": "https://www.racedayquads.com/products/gemfan-hurricane-3016-durable-tri-blade-3-prop-4-pack-1-5mm-choose-your-color",
+  "publisher": "RaceDayQuads (retailer)",
+  "accessed": "2026-12-20",
+  "http_status": 200
+ },
+ {
+  "id": "aio_fc",
+  "card": "PDR/figures/components/aio_fc_photo.png",
+  "source_file": "aio1.jpg",
+  "source_sha256": "a4d18bbc0fc9fe4d3a29f5236cb5736980cd54fa132c65c369b6fd07a9245c2f",
+  "source_bytes": 189712,
+  "image_url": "https://cdn.shopify.com/s/files/1/1778/6615/files/567042f830a15bcefdc659371169a57e_c3a729eb-80b1-4c32-a3f6-01c8ecf745cb.jpg?v=1691996777",
+  "page_url": "https://betafpv.com/products/f4-2-3s-20a-aio-fc-v1",
+  "publisher": "BETAFPV",
+  "accessed": "2026-12-20",
+  "http_status": 200
+ },
+ {
+  "id": "battery",
+  "card": "PDR/figures/components/battery_photo.png",
+  "source_file": "bat1.jpg",
+  "source_sha256": "c1a5537f97c0304dd186fd237ba2d06310927ab338362ee25cf0f8414e8cb589",
+  "source_bytes": 20067,
+  "image_url": "https://cdn.shopify.com/s/files/1/1285/4651/files/gnb-rdq-series-11-1v-3s-650mah-80c-lipo-micro-battery-square-type-xt30-battery-30742537797745.jpg?v=1762442860",
+  "page_url": "https://www.racedayquads.com/products/rdq-series-11-1v-3s-650mah-80c-lipo-micro-battery-square-type-xt30",
+  "publisher": "RaceDayQuads (retailer)",
+  "accessed": "2026-12-20",
+  "http_status": 200
+ },
+ {
+  "id": "radio",
+  "card": "PDR/figures/components/radio_photo.png",
+  "source_file": "radio1.jpg",
+  "source_sha256": "ea55ae5085c7b4c806ab469df5f4506d563f37074221b338d8d70da14bbf9657",
+  "source_bytes": 86232,
+  "image_url": "https://cdn.shopify.com/s/files/1/0701/8066/7584/files/POCKET-1000x1000-Charcoal-1.jpg?v=1750061505",
+  "page_url": "https://radiomasterrc.com/products/pocket-radio-controller-m2",
+  "publisher": "RadioMaster",
+  "accessed": "2026-12-20",
+  "http_status": 200
+ },
+ {
+  "id": "charger",
+  "card": "PDR/figures/components/charger_photo.png",
+  "source_file": "chg1.png",
+  "source_sha256": "7987026a864662bcfaf8709797784ab4257d05ac3304f5b4b3a298bcba8ae04e",
+  "source_bytes": 315474,
+  "image_url": "https://www.skyrc.com/image/cache/catalog/product/thumbimg/V2/charger/100219-900x900.png",
+  "page_url": "https://www.skyrc.com/e3S",
+  "publisher": "SkyRC",
+  "accessed": "2026-12-20",
+  "http_status": 200
+ },
+ {
+  "id": "xt30",
+  "card": "PDR/figures/components/xt30_photo.png",
+  "source_file": "xt30_1.jpg",
+  "source_sha256": "d006405d1d6bc70ce3f2904e3b24433cd2a8ddf93509f6c1a5b54b4977a024b4",
+  "source_bytes": 14262,
+  "image_url": "https://cdn.shopify.com/s/files/1/1285/4651/products/fpvelite-16awg-xt30-pigtail-w-capacitor-hardware-12099001155697.jpg?v=1762440384",
+  "page_url": "https://www.racedayquads.com/products/xt30-pigtail-w-capacitor",
+  "publisher": "RaceDayQuads (retailer)",
+  "accessed": "2026-12-20",
+  "http_status": 200
+ },
+ {
+  "id": "strap",
+  "card": "PDR/figures/components/strap_photo.png",
+  "source_file": "strap1.jpg",
+  "source_sha256": "e283f3f0a74b10b636212e0fb054dcf3c2238d722b73af6de5a7a2345c67ce55",
+  "source_bytes": 13904,
+  "image_url": "https://cdn.shopify.com/s/files/1/1285/4651/products/victope-rdq-180mm-kevlar-micro-battery-strap-w-woven-rubber-grip-metal-buckle-3pk-strap-13121230700657.jpg?v=1762440455",
+  "page_url": "https://www.racedayquads.com/products/rdq-180mm-kevlar-micro-battery-strap-w-woven-rubber-grip-metal-buckle-3pk",
+  "publisher": "RaceDayQuads (retailer)",
+  "accessed": "2026-12-20",
+  "http_status": 200
+ }
+]

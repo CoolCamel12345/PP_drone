@@ -1,0 +1,23 @@
+{
+ "view": "env_aio",
+ "cam_loc": [
+  47.3914794921875,
+  -27.36148452758789,
+  82.7542724609375
+ ],
+ "title": "",
+ "res": [
+  1000,
+  1000
+ ],
+ "anchors": [],
+ "lines": [],
+ "visible": [
+  "AIOboard",
+  "AIOboardEdge",
+  "AIOmark_0",
+  "AIOmark_1",
+  "AIOmark_2",
+  "AIOmark_3"
+ ]
+}

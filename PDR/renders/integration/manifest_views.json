@@ -1,0 +1,344 @@
+[
+ {
+  "image": "PDR/renders/integration/01_motor_prop_cassette.png",
+  "base": "PDR/renders/integration/_base/01_motor_prop_cassette.png",
+  "title": "Motor + propeller seated on cassette C1 on arm A1 (front-left corner)",
+  "caveat": "Printed: A1 arm, C1 cassette (grey; plates ghosted). Purchased: motor and prop envelopes (amber). Arm root toward the left.",
+  "callouts": [
+   {
+    "n": 1,
+    "label": "XING2 1404 motor (envelope dia 19.9 x 18.4)",
+    "interface": "seated on cassette boss"
+   },
+   {
+    "n": 2,
+    "label": "Gemfan 3016 prop (swept disc dia 76.49; hub dia is illustrative)",
+    "interface": "bore 1.5 on shaft; retention not published"
+   },
+   {
+    "n": 3,
+    "label": "MotorCassette C1 (printed)",
+    "interface": "dia 14 boss; M2 9 x 9 mm pattern under motor"
+   },
+   {
+    "n": 4,
+    "label": "Arm A1 (printed)",
+    "interface": "C1 bolted by 2x M3 at 19 mm pitch"
+   }
+  ],
+  "visible_objects": [
+   "BottomPlate",
+   "TopPlate",
+   "Arm_FL",
+   "Cassette_FL",
+   "Motor_FL",
+   "Shaft_FL",
+   "Prop_FL",
+   "Hub_FL"
+  ]
+ },
+ {
+  "image": "PDR/renders/integration/01b_motor_lift_m2_pattern.png",
+  "base": "PDR/renders/integration/_base/01b_motor_lift_m2_pattern.png",
+  "title": "Motor lifted 20 mm: the M2 9 x 9 mm pattern on the cassette boss",
+  "caveat": "Lines join each motor mounting position to the matching C1 hole. Cassette-boss notch at each hole is a finding (0.464 mm).",
+  "callouts": [
+   {
+    "n": 1,
+    "label": "XING2 1404 motor lifted 20 mm",
+    "interface": "M2 on 9 x 9 mm (published); motor hole dia 2 mm"
+   },
+   {
+    "n": 2,
+    "label": "C1 M2 holes at +/-4.5 mm (hole dia 2.2, assumed)",
+    "interface": "pattern matches published 9 x 9"
+   },
+   {
+    "n": 3,
+    "label": "C1 dia 14 boss, dia 7 relief bore",
+    "interface": "M2 holes notch boss edge by 0.464 mm"
+   }
+  ],
+  "visible_objects": [
+   "BottomPlate",
+   "Arm_FL",
+   "Cassette_FL",
+   "Motor_FL",
+   "Shaft_FL"
+  ]
+ },
+ {
+  "image": "PDR/renders/integration/02_fc_stack_hatch.png",
+  "base": "PDR/renders/integration/_base/02_fc_stack_hatch.png",
+  "title": "AIO flight-controller placeholder on the top-plate posts, hatch H1 ghosted over it",
+  "caveat": "FC outline and height are NOT published: the cyan block is a 32 x 32 x 8 mm placeholder (amber edges). Cyan discs mark the published 26 x 26 pattern.",
+  "callouts": [
+   {
+    "n": 1,
+    "label": "AIO FC: PLACEHOLDER 32 x 32 x 8 envelope (outline, height unpublished)",
+    "interface": "cyan marks = published 26 x 26 pattern"
+   },
+   {
+    "n": 2,
+    "label": "TopPlate P2 FC posts: dia 5 x 3 mm at +/-13 mm",
+    "interface": "M2 holes dia 2.2 (assumed); AIO hole dia unpublished"
+   },
+   {
+    "n": 3,
+    "label": "Hatch H1 (ghost): cavity ceiling z 24.5",
+    "interface": "FC top = ceiling: 0.0 mm; corner overlap 1.1 mm3"
+   },
+   {
+    "n": 4,
+    "label": "Hatch lug (x2): M3 clearance holes at y +/-24",
+    "interface": "thread / insert not designed"
+   }
+  ],
+  "visible_objects": [
+   "BottomPlate",
+   "TopPlate",
+   "Hatch",
+   "FC",
+   "FCedge",
+   "FCmark_0",
+   "FCmark_1",
+   "FCmark_2",
+   "FCmark_3"
+  ]
+ },
+ {
+  "image": "PDR/renders/integration/03_battery_bay.png",
+  "base": "PDR/renders/integration/_base/03_battery_bay.png",
+  "title": "Battery pack in the bay between the plates; strap slots visible (plates ghosted)",
+  "caveat": "Arms hidden for clarity (their clamp posts pass through the bay outside the pack footprint). No strap route or lead exit is designed.",
+  "callouts": [
+   {
+    "n": 1,
+    "label": "RDQ 3S 650 mAh pack envelope 64 x 28 x 20 (seller data)",
+    "interface": "XT30 / balance lead exit: TBD"
+   },
+   {
+    "n": 2,
+    "label": "BottomPlate P1 rails 2 x 4 mm, 30 mm gap",
+    "interface": "1.0 mm per side vs pack; batt_clear param says 3"
+   },
+   {
+    "n": 3,
+    "label": "Strap slots 3 x 16 mm at x +/-22",
+    "interface": "strap 10 mm wide published; route TBD"
+   },
+   {
+    "n": 4,
+    "label": "TopPlate P2 slot (same pattern)",
+    "interface": "1.0 mm bay clearance above pack"
+   }
+  ],
+  "visible_objects": [
+   "BottomPlate",
+   "TopPlate",
+   "Battery"
+  ]
+ },
+ {
+  "image": "PDR/renders/integration/04_full_assembly.png",
+  "base": "PDR/renders/integration/_base/04_full_assembly.png",
+  "title": "Full assembly: purchased components visible, printed parts ghosted",
+  "caveat": "Props shown as swept-disc envelopes (blade shape unpublished); hub diameter illustrative. Battery and FC lie inside the plate stack.",
+  "callouts": [
+   {
+    "n": 1,
+    "label": "4x XING2 1404 motor",
+    "interface": "C1 M2 9 x 9 pattern (x4)"
+   },
+   {
+    "n": 2,
+    "label": "4x Gemfan 3016 prop (disc envelope)",
+    "interface": "hatch plan clearance 3.757 mm"
+   },
+   {
+    "n": 3,
+    "label": "AIO FC (placeholder 32 mm)",
+    "interface": "P2 posts, 26 x 26 mm"
+   },
+   {
+    "n": 4,
+    "label": "Battery 64 x 28 x 20",
+    "interface": "P1 rails / strap slots"
+   },
+   {
+    "n": 5,
+    "label": "Hatch H1",
+    "interface": "M3 lugs on P2"
+   }
+  ],
+  "visible_objects": [
+   "BottomPlate",
+   "TopPlate",
+   "Hatch",
+   "Skid_L",
+   "Skid_R",
+   "Arm_FL",
+   "Cassette_FL",
+   "Arm_FR",
+   "Cassette_FR",
+   "Arm_RR",
+   "Cassette_RR",
+   "Arm_RL",
+   "Cassette_RL",
+   "Motor_FL",
+   "Shaft_FL",
+   "Prop_FL",
+   "Hub_FL",
+   "Motor_FR",
+   "Shaft_FR",
+   "Prop_FR",
+   "Hub_FR",
+   "Motor_RR",
+   "Shaft_RR",
+   "Prop_RR",
+   "Hub_RR",
+   "Motor_RL",
+   "Shaft_RL",
+   "Prop_RL",
+   "Hub_RL",
+   "Battery",
+   "FC",
+   "FCedge",
+   "FCmark_0",
+   "FCmark_1",
+   "FCmark_2",
+   "FCmark_3"
+  ]
+ },
+ {
+  "image": "PDR/renders/integration/05_exploded_purchased_to_printed.png",
+  "base": "PDR/renders/integration/_base/05_exploded_purchased_to_printed.png",
+  "title": "Exploded view: each purchased component above the printed part it mates with",
+  "caveat": "Dashed lines join mating features. Explosion offsets are illustrative only (not assembly instructions).",
+  "callouts": [
+   {
+    "n": 1,
+    "label": "Motor -> C1 MotorCassette",
+    "interface": "4x M2, 9 x 9 mm"
+   },
+   {
+    "n": 2,
+    "label": "Prop -> motor shaft",
+    "interface": "dia 1.5 bore; retention unpublished"
+   },
+   {
+    "n": 3,
+    "label": "AIO FC -> P2 TopPlate",
+    "interface": "4x M2 posts, 26 x 26 mm"
+   },
+   {
+    "n": 4,
+    "label": "Battery -> P1 BottomPlate",
+    "interface": "rails + strap slots; XT30 exit TBD"
+   },
+   {
+    "n": 5,
+    "label": "C1 -> A1 Arm",
+    "interface": "2x M3, 19 mm"
+   },
+   {
+    "n": 6,
+    "label": "A1 -> P1/P2",
+    "interface": "2x M3 clamp posts"
+   },
+   {
+    "n": 7,
+    "label": "H1 Hatch -> P2",
+    "interface": "2x M3 lugs"
+   },
+   {
+    "n": 8,
+    "label": "S1 Skid -> P1",
+    "interface": "2x M3"
+   }
+  ],
+  "visible_objects": [
+   "BottomPlate",
+   "TopPlate",
+   "Hatch",
+   "Skid_L",
+   "Skid_R",
+   "Arm_FL",
+   "Cassette_FL",
+   "Arm_FR",
+   "Cassette_FR",
+   "Arm_RR",
+   "Cassette_RR",
+   "Arm_RL",
+   "Cassette_RL",
+   "Motor_FL",
+   "Shaft_FL",
+   "Prop_FL",
+   "Hub_FL",
+   "Motor_FR",
+   "Shaft_FR",
+   "Prop_FR",
+   "Hub_FR",
+   "Motor_RR",
+   "Shaft_RR",
+   "Prop_RR",
+   "Hub_RR",
+   "Motor_RL",
+   "Shaft_RL",
+   "Prop_RL",
+   "Hub_RL",
+   "Battery",
+   "FC",
+   "FCedge",
+   "FCmark_0",
+   "FCmark_1",
+   "FCmark_2",
+   "FCmark_3"
+  ]
+ },
+ {
+  "image": "PDR/renders/integration/06_skid_interface.png",
+  "base": "PDR/renders/integration/_base/06_skid_interface.png",
+  "title": "Skid S1 bolted beneath bottom plate P1",
+  "caveat": "Skid bolt pattern (x = +/-14 mm) matches P1 holes at (+/-14, +/-27 mm); printed-to-printed interface (no purchased component). S1 lowered 22 mm and viewed from below; dashed lines join each bolt axis to P1.",
+  "callouts": [
+   {
+    "n": 1,
+    "label": "Skid S1 upright top: M3 hole at x = +14 (2 per skid)",
+    "interface": "S1 lowered 22 mm for clarity"
+   },
+   {
+    "n": 2,
+    "label": "P1 underside hole dia 3.4 at (14, -27)",
+    "interface": "matches skid bolt x = +/-14 (printed-to-printed)"
+   }
+  ],
+  "visible_objects": [
+   "BottomPlate",
+   "Skid_L",
+   "Skid_R"
+  ]
+ },
+ {
+  "image": "PDR/renders/integration/07_hatch_lug_interface.png",
+  "base": "PDR/renders/integration/_base/07_hatch_lug_interface.png",
+  "title": "Hatch H1 lug and top-plate P2 hole (hatch lifted 16 mm)",
+  "caveat": "M3 clearance holes dia 3.4 mm at y = +/-24 mm in both parts; retention fastener (thread or insert) not designed. Printed-to-printed.",
+  "callouts": [
+   {
+    "n": 1,
+    "label": "Hatch lug (lifted 16 mm): M3 clearance dia 3.4 at y = -24",
+    "interface": "to TopPlate P2 hole at (0, -24); dashed line = mating axis"
+   },
+   {
+    "n": 2,
+    "label": "P2 hole dia 3.4 at y = -24 (matches lug hole)",
+    "interface": "no insert/thread designed: retention fastener TBD"
+   }
+  ],
+  "visible_objects": [
+   "TopPlate",
+   "Hatch"
+  ]
+ }
+]

@@ -1,0 +1,51 @@
+{
+ "view": "07_hatch_lug_interface",
+ "cam_loc": [
+  9.165706252789105e-15,
+  -169.6873321533203,
+  124.96538543701172
+ ],
+ "title": "",
+ "res": [
+  1920,
+  1080
+ ],
+ "anchors": [
+  {
+   "n": 1,
+   "obj": "Hatch",
+   "xy": [
+    960.0,
+    369.6
+   ],
+   "label": "Hatch lug (lifted 16 mm): M3 clearance dia 3.4 at y = -24",
+   "iface": "to TopPlate P2 hole at (0, -24); dashed line = mating axis"
+  },
+  {
+   "n": 2,
+   "obj": "TopPlate",
+   "xy": [
+    960.0,
+    603.3
+   ],
+   "label": "P2 hole dia 3.4 at y = -24 (matches lug hole)",
+   "iface": "no insert/thread designed: retention fastener TBD"
+  }
+ ],
+ "lines": [
+  {
+   "a": [
+    960.0,
+    408.4
+   ],
+   "b": [
+    960.0,
+    603.3
+   ]
+  }
+ ],
+ "visible": [
+  "TopPlate",
+  "Hatch"
+ ]
+}

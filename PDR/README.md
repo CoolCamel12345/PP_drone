@@ -4,12 +4,15 @@ Status: **proposed for supervisor review**. Nothing here is an approval, a pass,
 
 | Deliverable | File |
 |---|---|
-| Presentation (45 slides: 40 main + 5 appendix) | `PP_Drone_PDR.pptx` |
+| Presentation (80 slides: main body plus appendix (drawing sheets B1-B8, component cards C)) | `PP_Drone_PDR.pptx` |
 | PDF export | `PP_Drone_PDR.pdf` |
 | Engineering BOM workbook (BOM, budget with formulas, shipping, procurement, mass, printed parts, open specs, sources) | `PP_Drone_PDR_BOM.xlsx` |
 | New diagrams (11 PNG) | `figures/diagrams/` |
 | Simulation figures (7 PNG) | `figures/sim/` |
 | New Blender renders, annotated and dimension views | `renders/`, `blender/PDR_Concept_B_scene.blend` |
+| Printed-part drawings (8 sheets, mm, third-angle; A3 printable PDF) | `PP_Drone_B_Part_Drawings.pdf`, `mechanical/drawings/` |
+| Modularity, layout comparison, integration findings | `supporting/mechanical/` |
+| Component photos/cards, integration renders and plan overlays | `figures/components/`, `renders/integration/`, `figures/diagrams/14*` |
 | Calculations and assumptions | `supporting/calculations/`, `supporting/assumptions/` |
 | Component research and source register (31 sources, accessed 2026-12-20) | `supporting/research/`, `supporting/sources/` |
 | Build scripts (deck, diagrams, BOM, renders) | `scripts/` |

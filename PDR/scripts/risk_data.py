@@ -32,4 +32,8 @@ RISKS = [
      "Tether / cage, observer, eye protection, defined test area (TEST_PLAN)", "Before any powered test"),
     ("R-16", "CG about 31 mm below the rotor plane (estimate) couples lateral acceleration into attitude; simulation assumes thrust at the CG plane", 2, 3,
      "Measure CG; include offset in the model; consider raising the battery", "Detailed design"),
+    ("R-17", "Motor and cassette fastener access: M2 motor screws cannot be reached from below (solid arm), M3 cassette bolts sit under the motor with 2.0 mm head gap vs about 3 mm, M2 screw reach unverified", 4, 3,
+     "Redesign cassette/arm access (holes in arm or screws from above); confirm motor thread depth and screw length with the delivered motor; fit-check print", "Before cassette release"),
+    ("R-18", "Battery bay: rail gap gives 1.0 mm per side (parameter states 3 mm), strap thickness and XT30/balance lead exit not designed", 3, 3,
+     "Measure delivered pack; fix rail gap or parameter; design strap and lead route; fit-check print", "Before tray release"),
 ]

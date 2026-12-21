@@ -1,0 +1,479 @@
+{
+ "generated": "2026-12-20",
+ "generator": "PDR/scripts/integration/ (build_integration.py, annotate_integration.py, overlays.py, component_cards.py, envelope_cards.py)",
+ "status": "PRELIMINARY concept geometry; component geometry = envelopes from published dimensions; no fit verification",
+ "part_ids_note": "P1/P2/H1/A1/C1/S1 are local labels for the FreeCAD bodies BottomPlate/TopPlate/Hatch/Arm/MotorCassette/Skid; align with the mechanical drawing sheet IDs when released.",
+ "colour_code": {
+  "printed": "neutral grey (translucent = ghosted)",
+  "electronics": "cyan",
+  "motor_propulsion": "amber",
+  "battery": "green",
+  "placeholder": "amber dashed / amber edges"
+ },
+ "scene_file": "PDR/blender/PDR_Integration_scene.blend",
+ "numbers": "PDR/supporting/mechanical/integration_numbers.json",
+ "findings": "PDR/supporting/mechanical/integration_findings.md",
+ "renders": [
+  {
+   "image": "PDR/renders/integration/01_motor_prop_cassette.png",
+   "unannotated": "PDR/renders/integration/_base/01_motor_prop_cassette.png",
+   "shows": "Motor + propeller seated on cassette C1 on arm A1 (front-left corner)",
+   "printed_parts": [
+    "A1 Arm",
+    "C1 MotorCassette",
+    "P1 BottomPlate (ghost)",
+    "P2 TopPlate (ghost)"
+   ],
+   "components": [
+    "MOT-01 motor envelope",
+    "PRP-01 prop swept-disc envelope"
+   ],
+   "caveats": "Prop hub diameter and disc thickness illustrative; retention unpublished.",
+   "callouts": [
+    {
+     "n": 1,
+     "label": "XING2 1404 motor (envelope dia 19.9 x 18.4)",
+     "interface": "seated on cassette boss"
+    },
+    {
+     "n": 2,
+     "label": "Gemfan 3016 prop (swept disc dia 76.49; hub dia is illustrative)",
+     "interface": "bore 1.5 on shaft; retention not published"
+    },
+    {
+     "n": 3,
+     "label": "MotorCassette C1 (printed)",
+     "interface": "dia 14 boss; M2 9 x 9 mm pattern under motor"
+    },
+    {
+     "n": 4,
+     "label": "Arm A1 (printed)",
+     "interface": "C1 bolted by 2x M3 at 19 mm pitch"
+    }
+   ]
+  },
+  {
+   "image": "PDR/renders/integration/01b_motor_lift_m2_pattern.png",
+   "unannotated": "PDR/renders/integration/_base/01b_motor_lift_m2_pattern.png",
+   "shows": "Motor lifted 20 mm: the M2 9 x 9 mm pattern on the cassette boss",
+   "printed_parts": [
+    "A1 Arm",
+    "C1 MotorCassette",
+    "P1 BottomPlate (ghost)"
+   ],
+   "components": [
+    "MOT-01 motor envelope (lifted 20 mm)"
+   ],
+   "caveats": "M2 holes notch the dia 14 boss by 0.464 mm; M2 hole dia 2.2 mm is an assumption; thread depth unpublished.",
+   "callouts": [
+    {
+     "n": 1,
+     "label": "XING2 1404 motor lifted 20 mm",
+     "interface": "M2 on 9 x 9 mm (published); motor hole dia 2 mm"
+    },
+    {
+     "n": 2,
+     "label": "C1 M2 holes at +/-4.5 mm (hole dia 2.2, assumed)",
+     "interface": "pattern matches published 9 x 9"
+    },
+    {
+     "n": 3,
+     "label": "C1 dia 14 boss, dia 7 relief bore",
+     "interface": "M2 holes notch boss edge by 0.464 mm"
+    }
+   ]
+  },
+  {
+   "image": "PDR/renders/integration/02_fc_stack_hatch.png",
+   "unannotated": "PDR/renders/integration/_base/02_fc_stack_hatch.png",
+   "shows": "AIO flight-controller placeholder on the top-plate posts, hatch H1 ghosted over it",
+   "printed_parts": [
+    "P2 TopPlate",
+    "H1 Hatch (ghost)",
+    "P1 BottomPlate (ghost)"
+   ],
+   "components": [
+    "AIO-01 PLACEHOLDER 32 x 32 x 8 mm envelope"
+   ],
+   "caveats": "AIO outline, hole dia and height unpublished: block is a placeholder; FC top equals cavity ceiling (0.0 mm); corner overlap 1.1 mm3.",
+   "callouts": [
+    {
+     "n": 1,
+     "label": "AIO FC: PLACEHOLDER 32 x 32 x 8 envelope (outline, height unpublished)",
+     "interface": "cyan marks = published 26 x 26 pattern"
+    },
+    {
+     "n": 2,
+     "label": "TopPlate P2 FC posts: dia 5 x 3 mm at +/-13 mm",
+     "interface": "M2 holes dia 2.2 (assumed); AIO hole dia unpublished"
+    },
+    {
+     "n": 3,
+     "label": "Hatch H1 (ghost): cavity ceiling z 24.5",
+     "interface": "FC top = ceiling: 0.0 mm; corner overlap 1.1 mm3"
+    },
+    {
+     "n": 4,
+     "label": "Hatch lug (x2): M3 clearance holes at y +/-24",
+     "interface": "thread / insert not designed"
+    }
+   ]
+  },
+  {
+   "image": "PDR/renders/integration/03_battery_bay.png",
+   "unannotated": "PDR/renders/integration/_base/03_battery_bay.png",
+   "shows": "Battery pack in the bay between the plates; strap slots visible (plates ghosted)",
+   "printed_parts": [
+    "P1 BottomPlate (ghost)",
+    "P2 TopPlate (ghost)"
+   ],
+   "components": [
+    "BAT-01 pack envelope 64 x 28 x 20 mm (ghost)"
+   ],
+   "caveats": "Arms hidden for clarity. Strap and XT30/balance lead routing not designed; pack seen through ghost.",
+   "callouts": [
+    {
+     "n": 1,
+     "label": "RDQ 3S 650 mAh pack envelope 64 x 28 x 20 (seller data)",
+     "interface": "XT30 / balance lead exit: TBD"
+    },
+    {
+     "n": 2,
+     "label": "BottomPlate P1 rails 2 x 4 mm, 30 mm gap",
+     "interface": "1.0 mm per side vs pack; batt_clear param says 3"
+    },
+    {
+     "n": 3,
+     "label": "Strap slots 3 x 16 mm at x +/-22",
+     "interface": "strap 10 mm wide published; route TBD"
+    },
+    {
+     "n": 4,
+     "label": "TopPlate P2 slot (same pattern)",
+     "interface": "1.0 mm bay clearance above pack"
+    }
+   ]
+  },
+  {
+   "image": "PDR/renders/integration/04_full_assembly.png",
+   "unannotated": "PDR/renders/integration/_base/04_full_assembly.png",
+   "shows": "Full assembly: purchased components visible, printed parts ghosted",
+   "printed_parts": [
+    "P1",
+    "P2",
+    "H1",
+    "A1 x4",
+    "C1 x4",
+    "S1 x2 (all ghost)"
+   ],
+   "components": [
+    "MOT-01 x4",
+    "PRP-01 x4 disc envelopes",
+    "AIO-01 placeholder",
+    "BAT-01 envelope"
+   ],
+   "caveats": "Props as swept discs (translucent); battery visible only partly; hatch plan clearance 3.757 mm.",
+   "callouts": [
+    {
+     "n": 1,
+     "label": "4x XING2 1404 motor",
+     "interface": "C1 M2 9 x 9 pattern (x4)"
+    },
+    {
+     "n": 2,
+     "label": "4x Gemfan 3016 prop (disc envelope)",
+     "interface": "hatch plan clearance 3.757 mm"
+    },
+    {
+     "n": 3,
+     "label": "AIO FC (placeholder 32 mm)",
+     "interface": "P2 posts, 26 x 26 mm"
+    },
+    {
+     "n": 4,
+     "label": "Battery 64 x 28 x 20",
+     "interface": "P1 rails / strap slots"
+    },
+    {
+     "n": 5,
+     "label": "Hatch H1",
+     "interface": "M3 lugs on P2"
+    }
+   ]
+  },
+  {
+   "image": "PDR/renders/integration/05_exploded_purchased_to_printed.png",
+   "unannotated": "PDR/renders/integration/_base/05_exploded_purchased_to_printed.png",
+   "shows": "Exploded view: each purchased component above the printed part it mates with",
+   "printed_parts": [
+    "P1",
+    "P2",
+    "H1",
+    "A1",
+    "C1",
+    "S1"
+   ],
+   "components": [
+    "MOT-01",
+    "PRP-01",
+    "AIO-01 placeholder",
+    "BAT-01"
+   ],
+   "caveats": "Explosion offsets illustrative; dashed lines show mating features, not assembly steps.",
+   "callouts": [
+    {
+     "n": 1,
+     "label": "Motor -> C1 MotorCassette",
+     "interface": "4x M2, 9 x 9 mm"
+    },
+    {
+     "n": 2,
+     "label": "Prop -> motor shaft",
+     "interface": "dia 1.5 bore; retention unpublished"
+    },
+    {
+     "n": 3,
+     "label": "AIO FC -> P2 TopPlate",
+     "interface": "4x M2 posts, 26 x 26 mm"
+    },
+    {
+     "n": 4,
+     "label": "Battery -> P1 BottomPlate",
+     "interface": "rails + strap slots; XT30 exit TBD"
+    },
+    {
+     "n": 5,
+     "label": "C1 -> A1 Arm",
+     "interface": "2x M3, 19 mm"
+    },
+    {
+     "n": 6,
+     "label": "A1 -> P1/P2",
+     "interface": "2x M3 clamp posts"
+    },
+    {
+     "n": 7,
+     "label": "H1 Hatch -> P2",
+     "interface": "2x M3 lugs"
+    },
+    {
+     "n": 8,
+     "label": "S1 Skid -> P1",
+     "interface": "2x M3"
+    }
+   ]
+  },
+  {
+   "image": "PDR/renders/integration/06_skid_interface.png",
+   "unannotated": "PDR/renders/integration/_base/06_skid_interface.png",
+   "shows": "Skid S1 bolted beneath bottom plate P1",
+   "printed_parts": [
+    "S1 Skid x2",
+    "P1 BottomPlate (underside)"
+   ],
+   "components": [],
+   "caveats": "Printed-to-printed interface; S1 lowered 22 mm; fastener length TBD.",
+   "callouts": [
+    {
+     "n": 1,
+     "label": "Skid S1 upright top: M3 hole at x = +14 (2 per skid)",
+     "interface": "S1 lowered 22 mm for clarity"
+    },
+    {
+     "n": 2,
+     "label": "P1 underside hole dia 3.4 at (14, -27)",
+     "interface": "matches skid bolt x = +/-14 (printed-to-printed)"
+    }
+   ]
+  },
+  {
+   "image": "PDR/renders/integration/07_hatch_lug_interface.png",
+   "unannotated": "PDR/renders/integration/_base/07_hatch_lug_interface.png",
+   "shows": "Hatch H1 lug and top-plate P2 hole (hatch lifted 16 mm)",
+   "printed_parts": [
+    "H1 Hatch",
+    "P2 TopPlate"
+   ],
+   "components": [],
+   "caveats": "Printed-to-printed; hatch lifted 16 mm; retention fastener not designed.",
+   "callouts": [
+    {
+     "n": 1,
+     "label": "Hatch lug (lifted 16 mm): M3 clearance dia 3.4 at y = -24",
+     "interface": "to TopPlate P2 hole at (0, -24); dashed line = mating axis"
+    },
+    {
+     "n": 2,
+     "label": "P2 hole dia 3.4 at y = -24 (matches lug hole)",
+     "interface": "no insert/thread designed: retention fastener TBD"
+    }
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "image": "PDR/figures/diagrams/14_integration_overlays.png",
+   "shows": "Plan overview: all four motors/props, hatch, FC placeholder, battery, skids to scale",
+   "printed_parts": [
+    "P1",
+    "P2",
+    "H1",
+    "A1",
+    "C1",
+    "S1"
+   ],
+   "components": [
+    "MOT-01",
+    "PRP-01",
+    "AIO-01 placeholder",
+    "BAT-01"
+   ],
+   "caveats": "3.757 mm hatch-to-prop plan gap; FC square is placeholder"
+  },
+  {
+   "image": "PDR/figures/diagrams/14a_overlay_cassette_motor.png",
+   "shows": "Cassette C1 with motor dia 19.9 and 9 x 9 M2 pattern; boss notch detail",
+   "printed_parts": [
+    "C1",
+    "A1"
+   ],
+   "components": [
+    "MOT-01"
+   ],
+   "caveats": "hole dia 2.2 assumed; thread depth unpublished; M2 access and M3 head findings"
+  },
+  {
+   "image": "PDR/figures/diagrams/14b_overlay_topplate_fc.png",
+   "shows": "Top plate P2 + hatch H1 with 26 x 26 pattern and FC placeholder; corner overlap detail",
+   "printed_parts": [
+    "P2",
+    "H1"
+   ],
+   "components": [
+    "AIO-01 placeholder"
+   ],
+   "caveats": "AIO outline/hole/height unpublished"
+  },
+  {
+   "image": "PDR/figures/diagrams/14c_overlay_bottomplate_battery.png",
+   "shows": "Bottom plate P1 with battery footprint, rails, strap slots, skid bolts; lead exit TBD",
+   "printed_parts": [
+    "P1",
+    "S1",
+    "A1"
+   ],
+   "components": [
+    "BAT-01"
+   ],
+   "caveats": "rail gap 1.0 mm/side vs batt_clear 3; lead exit and strap route TBD"
+  },
+  {
+   "image": "PDR/figures/diagrams/14d_overlay_side_stack.png",
+   "shows": "XZ stack-up with vertical clearances",
+   "printed_parts": [
+    "P1",
+    "P2",
+    "H1",
+    "C1",
+    "A1",
+    "S1"
+   ],
+   "components": [
+    "MOT-01",
+    "PRP-01",
+    "AIO-01 placeholder",
+    "BAT-01"
+   ],
+   "caveats": "projection only; prop plane assumed 1.5 mm above motor top"
+  },
+  {
+   "image": "PDR/figures/diagrams/14e_interface_table.png",
+   "shows": "Interface verification table (printed vs published)",
+   "printed_parts": [],
+   "components": [],
+   "caveats": "pattern match is not a fit verification"
+  }
+ ],
+ "component_cards": [
+  {
+   "image": "PDR/figures/components/motor_photo.png",
+   "kind": "manufacturer/retailer photo (identification only)",
+   "publisher": "iFlight",
+   "page": "https://shop.iflight.com/xing2-1404-toothpick-ultralight-build-unibell-pro3383",
+   "accessed": "2026-12-20",
+   "sha256": "f5c4c436c7ef026a6ad30cb7936e9f2f7807e8f1f63b5b92e55bc7047d297785"
+  },
+  {
+   "image": "PDR/figures/components/prop_photo.png",
+   "kind": "manufacturer/retailer photo (identification only)",
+   "publisher": "RaceDayQuads (retailer)",
+   "page": "https://www.racedayquads.com/products/gemfan-hurricane-3016-durable-tri-blade-3-prop-4-pack-1-5mm-choose-your-color",
+   "accessed": "2026-12-20",
+   "sha256": "4126c6dff9174201566fee32c5884f4be33a1c251e0d026f57f3676d8afa2619"
+  },
+  {
+   "image": "PDR/figures/components/aio_fc_photo.png",
+   "kind": "manufacturer/retailer photo (identification only)",
+   "publisher": "BETAFPV",
+   "page": "https://betafpv.com/products/f4-2-3s-20a-aio-fc-v1",
+   "accessed": "2026-12-20",
+   "sha256": "a4d18bbc0fc9fe4d3a29f5236cb5736980cd54fa132c65c369b6fd07a9245c2f"
+  },
+  {
+   "image": "PDR/figures/components/battery_photo.png",
+   "kind": "manufacturer/retailer photo (identification only)",
+   "publisher": "RaceDayQuads (retailer)",
+   "page": "https://www.racedayquads.com/products/rdq-series-11-1v-3s-650mah-80c-lipo-micro-battery-square-type-xt30",
+   "accessed": "2026-12-20",
+   "sha256": "c1a5537f97c0304dd186fd237ba2d06310927ab338362ee25cf0f8414e8cb589"
+  },
+  {
+   "image": "PDR/figures/components/radio_photo.png",
+   "kind": "manufacturer/retailer photo (identification only)",
+   "publisher": "RadioMaster",
+   "page": "https://radiomasterrc.com/products/pocket-radio-controller-m2",
+   "accessed": "2026-12-20",
+   "sha256": "ea55ae5085c7b4c806ab469df5f4506d563f37074221b338d8d70da14bbf9657"
+  },
+  {
+   "image": "PDR/figures/components/charger_photo.png",
+   "kind": "manufacturer/retailer photo (identification only)",
+   "publisher": "SkyRC",
+   "page": "https://www.skyrc.com/e3S",
+   "accessed": "2026-12-20",
+   "sha256": "7987026a864662bcfaf8709797784ab4257d05ac3304f5b4b3a298bcba8ae04e"
+  },
+  {
+   "image": "PDR/figures/components/xt30_photo.png",
+   "kind": "manufacturer/retailer photo (identification only)",
+   "publisher": "RaceDayQuads (retailer)",
+   "page": "https://www.racedayquads.com/products/xt30-pigtail-w-capacitor",
+   "accessed": "2026-12-20",
+   "sha256": "d006405d1d6bc70ce3f2904e3b24433cd2a8ddf93509f6c1a5b54b4977a024b4"
+  },
+  {
+   "image": "PDR/figures/components/strap_photo.png",
+   "kind": "manufacturer/retailer photo (identification only)",
+   "publisher": "RaceDayQuads (retailer)",
+   "page": "https://www.racedayquads.com/products/rdq-180mm-kevlar-micro-battery-strap-w-woven-rubber-grip-metal-buckle-3pk",
+   "accessed": "2026-12-20",
+   "sha256": "e283f3f0a74b10b636212e0fb054dcf3c2238d722b73af6de5a7a2345c67ce55"
+  },
+  {
+   "image": "PDR/figures/components/motor_envelope.png",
+   "kind": "ILLUSTRATIVE RENDER (envelope from published dimensions)"
+  },
+  {
+   "image": "PDR/figures/components/prop_envelope.png",
+   "kind": "ILLUSTRATIVE RENDER (envelope from published dimensions)"
+  },
+  {
+   "image": "PDR/figures/components/aio_fc_placeholder_envelope.png",
+   "kind": "ILLUSTRATIVE RENDER (envelope from published dimensions)"
+  },
+  {
+   "image": "PDR/figures/components/battery_envelope.png",
+   "kind": "ILLUSTRATIVE RENDER (envelope from published dimensions)"
+  }
+ ]
+}

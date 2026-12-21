@@ -1,0 +1,3707 @@
+{
+ "generated": "2026-12-20",
+ "source": "PDR/supporting/mechanical/freecad_B_dump.json (FreeCAD master PPDrone_Concept_B_Master.FCStd) and STL meshes",
+ "units": "mm",
+ "material": "PLA (assumed)",
+ "density_g_cm3": 1.24,
+ "mass_note": "mass = BRep/mesh volume x 1.24 g/cm3; 100 % infill upper bound, not slicer output",
+ "disclaimer": "CONCEPT GEOMETRY - NOT RELEASED - NO TOLERANCES - hardware-dependent dimensions are PLACEHOLDER/CANDIDATE",
+ "colour_rule": "cyan = SPEC/derived/design; amber = depends on a PLACEHOLDER/CANDIDATE/ASSUMPTION Params flag, or measured from concept mesh",
+ "sheets": [
+  {
+   "sheet": 1,
+   "part_id": "B-01",
+   "part": "BottomPlate",
+   "title": "BOTTOM PLATE",
+   "qty": 1,
+   "png": "PDR/mechanical/drawings/BottomPlate_sheet.png",
+   "source": "FreeCAD master body BottomPlate",
+   "confidence": "master CAD (concept geometry, not released)",
+   "bbox_size_mm": [
+    64.0,
+    64.0,
+    7.0
+   ],
+   "bbox_mm": [
+    -32.0,
+    -32.0,
+    0.0,
+    32.0,
+    32.0,
+    7.0
+   ],
+   "volume_mm3": 12515.15,
+   "mass_bound_g": 15.519,
+   "mass_bound_total_g": 15.519,
+   "feature_schedule": [
+    {
+     "letter": "A",
+     "text": "8x \u00d83.4 THRU arm clamp (r = 30.0 / 38.0 on 45\u00b0 diagonals, 8 pitch)",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "clamp_r",
+      "post_sp"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "4x \u00d83.4 THRU skid bolts (+/-14, +/-27)",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "skid_up_x",
+      "skid_y"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "2x slot 3 x 16 THRU, centres x = +/-22",
+     "color": "cyan",
+     "depends_on": [
+      "strap_w",
+      "strap_L",
+      "strap_x"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "2x battery rail 56 x 2 x 4 high at y = +/-16 (edges +/-15 / +/-17; clear gap 30)",
+     "color": "amber",
+     "depends_on": [
+      "rail_L",
+      "rail_w",
+      "rail_h",
+      "battery_W"
+     ]
+    },
+    {
+     "letter": "E",
+     "text": "4x corner chamfer 3 x 45\u00b0",
+     "color": "cyan",
+     "depends_on": [
+      "plate_chamf"
+     ]
+    }
+   ],
+   "dimensions": [
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "top",
+     "kind": "linear",
+     "label": "plate length X",
+     "value_mm": 64.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_L"
+     ],
+     "basis": "plate_L: SPEC: plate length (= battery_L, battery slides through open ends)",
+     "text": "64",
+     "axis": "x",
+     "span_mm": 64,
+     "coords": [
+      -32,
+      32
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "top",
+     "kind": "linear",
+     "label": "plate width Y (deviation from spec 46)",
+     "value_mm": 64.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_W"
+     ],
+     "basis": "plate_W: DEVIATION from spec 46: widened so arm clamp posts clear battery bay",
+     "text": "64",
+     "axis": "y",
+     "span_mm": 64,
+     "coords": [
+      -32,
+      32
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "top",
+     "kind": "callout",
+     "label": "corner chamfer",
+     "value_mm": 3.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_chamf"
+     ],
+     "basis": "plate_chamf: style chamfer on plate corners",
+     "text": "C3 x 45\u00b0 (4x)"
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "top",
+     "kind": "aligned",
+     "label": "arm clamp hole pitch (on 45\u00b0 diagonal)",
+     "value_mm": 8.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "post_sp"
+     ],
+     "basis": "post_sp: arm clamp post spacing along arm",
+     "text": "8",
+     "span_mm": 8.0,
+     "coords": [
+      [
+       21.2133,
+       -21.2133
+      ],
+      [
+       26.87018,
+       -26.87018
+      ]
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "top",
+     "kind": "callout",
+     "label": "arm clamp holes",
+     "value_mm": 3.4,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "count": 8,
+     "centres_mm": "(+/-21.213, +/-21.213), (+/-26.870, +/-26.870); radius 30.0 and 38.0",
+     "text": "8x \u00d83.4 THRU"
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "top",
+     "kind": "linear",
+     "label": "skid hole pitch X",
+     "value_mm": 28.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "skid_up_x"
+     ],
+     "basis": "skid_up_x: skid upright x position",
+     "text": "28",
+     "axis": "x",
+     "span_mm": 28,
+     "coords": [
+      -14,
+      14
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "top",
+     "kind": "linear",
+     "label": "skid hole pitch Y",
+     "value_mm": 54.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "skid_y"
+     ],
+     "basis": "skid_y: skid y offset from centreline",
+     "text": "54",
+     "axis": "y",
+     "span_mm": 54,
+     "coords": [
+      -27,
+      27
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "top",
+     "kind": "callout",
+     "label": "skid bolt holes",
+     "value_mm": 3.4,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "count": 4,
+     "centres_mm": "(+/-14, +/-27)",
+     "text": "4x \u00d83.4 THRU (skid bolts)"
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "top",
+     "kind": "linear",
+     "label": "battery rail length",
+     "value_mm": 56.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "rail_L"
+     ],
+     "basis": "rail_L: (no status flag)",
+     "text": "56",
+     "axis": "x",
+     "span_mm": 56,
+     "coords": [
+      -28,
+      28
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "top",
+     "kind": "linear",
+     "label": "battery rail width",
+     "value_mm": 2.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "rail_w"
+     ],
+     "basis": "rail_w: battery cradle rail width",
+     "text": "2",
+     "axis": "y",
+     "span_mm": 2,
+     "coords": [
+      15,
+      17
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "top",
+     "kind": "linear",
+     "label": "clear gap between rails (battery_W + 2)",
+     "value_mm": 30.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "battery_W",
+      "rail_w"
+     ],
+     "basis": "battery_W: CANDIDATE seller data",
+     "text": "30",
+     "axis": "y",
+     "span_mm": 30,
+     "coords": [
+      -15,
+      15
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "top",
+     "kind": "linear",
+     "label": "strap slot length",
+     "value_mm": 16.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "strap_L"
+     ],
+     "basis": "strap_L: (no status flag)",
+     "text": "16",
+     "axis": "y",
+     "span_mm": 16,
+     "coords": [
+      -8,
+      8
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "top",
+     "kind": "linear",
+     "label": "strap slot centre X",
+     "value_mm": 22.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "strap_x"
+     ],
+     "basis": "strap_x: battery strap slot x position",
+     "text": "22",
+     "axis": "x",
+     "span_mm": 22,
+     "coords": [
+      0,
+      22
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "top",
+     "kind": "callout",
+     "label": "strap slots",
+     "value_mm": null,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "strap_w",
+      "strap_L"
+     ],
+     "basis": "strap_w: (no status flag); strap_L: (no status flag)",
+     "count": 2,
+     "size_mm": "3 x 16",
+     "centres_mm": "(+/-22, 0)",
+     "text": "2x SLOT 3 x 16"
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "front",
+     "kind": "linear",
+     "label": "plate length X",
+     "value_mm": 64.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_L"
+     ],
+     "basis": "plate_L: SPEC: plate length (= battery_L, battery slides through open ends)",
+     "text": "64",
+     "axis": "x",
+     "span_mm": 64,
+     "coords": [
+      -32,
+      32
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "front",
+     "kind": "linear",
+     "label": "overall height Z",
+     "value_mm": 7.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_t",
+      "rail_h"
+     ],
+     "basis": "plate_t: SPEC: plate thickness; rail_h: battery cradle rail height",
+     "text": "7",
+     "axis": "y",
+     "span_mm": 7,
+     "coords": [
+      0,
+      7
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "front",
+     "kind": "linear",
+     "label": "plate thickness",
+     "value_mm": 3.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_t"
+     ],
+     "basis": "plate_t: SPEC: plate thickness",
+     "text": "3",
+     "axis": "y",
+     "span_mm": 3,
+     "coords": [
+      0,
+      3
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "front",
+     "kind": "linear",
+     "label": "rail height",
+     "value_mm": 4.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "rail_h"
+     ],
+     "basis": "rail_h: battery cradle rail height",
+     "text": "4",
+     "axis": "y",
+     "span_mm": 4,
+     "coords": [
+      3,
+      7
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "front",
+     "kind": "linear",
+     "label": "battery rail length",
+     "value_mm": 56.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "rail_L"
+     ],
+     "basis": "rail_L: (no status flag)",
+     "text": "56",
+     "axis": "x",
+     "span_mm": 56,
+     "coords": [
+      -28,
+      28
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "right",
+     "kind": "linear",
+     "label": "plate width Y",
+     "value_mm": 64.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_W"
+     ],
+     "basis": "plate_W: DEVIATION from spec 46: widened so arm clamp posts clear battery bay",
+     "text": "64",
+     "axis": "x",
+     "span_mm": 64,
+     "coords": [
+      -32,
+      32
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "right",
+     "kind": "linear",
+     "label": "clear gap between rails",
+     "value_mm": 30.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "battery_W",
+      "rail_w"
+     ],
+     "basis": "battery_W: CANDIDATE seller data",
+     "text": "30",
+     "axis": "x",
+     "span_mm": 30,
+     "coords": [
+      -15,
+      15
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "right",
+     "kind": "linear",
+     "label": "battery rail width",
+     "value_mm": 2.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "rail_w"
+     ],
+     "basis": "rail_w: battery cradle rail width",
+     "text": "2",
+     "axis": "x",
+     "span_mm": 2,
+     "coords": [
+      15,
+      17
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "right",
+     "kind": "linear",
+     "label": "overall height Z",
+     "value_mm": 7.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_t",
+      "rail_h"
+     ],
+     "basis": "plate_t: SPEC: plate thickness; rail_h: battery cradle rail height",
+     "text": "7",
+     "axis": "y",
+     "span_mm": 7,
+     "coords": [
+      0,
+      7
+     ]
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "arm clamp holes",
+     "value_mm": 3.4,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "clamp_r",
+      "post_sp"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "count": 8,
+     "text": "8x \u00d83.4 THRU arm clamp (r = 30.0 / 38.0\non 45\u00b0 diagonals, 8 pitch)"
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "skid bolt holes",
+     "value_mm": 3.4,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "skid_up_x",
+      "skid_y"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "count": 4,
+     "text": "4x \u00d83.4 THRU skid bolts (+/-14, +/-27)"
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "strap slots",
+     "value_mm": null,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "strap_w",
+      "strap_L",
+      "strap_x"
+     ],
+     "basis": "strap_w: (no status flag); strap_L: (no status flag); strap_x: battery strap slot x position",
+     "count": 2,
+     "text": "2x slot 3 x 16 THRU, centres x = +/-22"
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "battery rails",
+     "value_mm": null,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "rail_L",
+      "rail_w",
+      "rail_h",
+      "battery_W"
+     ],
+     "basis": "battery_W: CANDIDATE seller data",
+     "count": 2,
+     "text": "2x battery rail 56 x 2 x 4 high at y = +/-16\n(edges +/-15 / +/-17; clear gap 30)"
+    },
+    {
+     "part_id": "B-01",
+     "part": "BottomPlate",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "chamfer",
+     "value_mm": 3.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_chamf"
+     ],
+     "basis": "plate_chamf: style chamfer on plate corners",
+     "count": 4,
+     "text": "4x corner chamfer 3 x 45\u00b0"
+    }
+   ]
+  },
+  {
+   "sheet": 2,
+   "part_id": "B-02",
+   "part": "TopPlate",
+   "title": "TOP PLATE",
+   "qty": 1,
+   "png": "PDR/mechanical/drawings/TopPlate_sheet.png",
+   "source": "FreeCAD master body TopPlate",
+   "confidence": "master CAD (concept geometry, not released)",
+   "bbox_size_mm": [
+    64.0,
+    64.0,
+    6.0
+   ],
+   "bbox_mm": [
+    -32.0,
+    -32.0,
+    0.0,
+    32.0,
+    32.0,
+    6.0
+   ],
+   "volume_mm3": 11818.01,
+   "mass_bound_g": 14.654,
+   "mass_bound_total_g": 14.654,
+   "feature_schedule": [
+    {
+     "letter": "A",
+     "text": "8x \u00d83.4 THRU arm clamp (r = 30.0 / 38.0 on 45\u00b0 diagonals, 8 pitch)",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "clamp_r",
+      "post_sp"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "2x \u00d83.4 THRU hatch lugs (0, +/-24)",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "hatch_lug_y"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "4x FC post \u00d85 x 3 high at (+/-13, +/-13) with \u00d82.2 THRU (26 x 26 pattern)",
+     "color": "amber",
+     "depends_on": [
+      "fc_post_d",
+      "fc_post_h",
+      "fc_pattern",
+      "m2_clear_d"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "2x slot 3 x 16 THRU, centres x = +/-22",
+     "color": "cyan",
+     "depends_on": [
+      "strap_w",
+      "strap_L",
+      "strap_x"
+     ]
+    },
+    {
+     "letter": "E",
+     "text": "4x corner chamfer 3 x 45\u00b0",
+     "color": "cyan",
+     "depends_on": [
+      "plate_chamf"
+     ]
+    }
+   ],
+   "dimensions": [
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "top",
+     "kind": "linear",
+     "label": "plate length X",
+     "value_mm": 64.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_L"
+     ],
+     "basis": "plate_L: SPEC: plate length (= battery_L, battery slides through open ends)",
+     "text": "64",
+     "axis": "x",
+     "span_mm": 64,
+     "coords": [
+      -32,
+      32
+     ]
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "top",
+     "kind": "linear",
+     "label": "plate width Y (deviation from spec 46)",
+     "value_mm": 64.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_W"
+     ],
+     "basis": "plate_W: DEVIATION from spec 46: widened so arm clamp posts clear battery bay",
+     "text": "64",
+     "axis": "y",
+     "span_mm": 64,
+     "coords": [
+      -32,
+      32
+     ]
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "top",
+     "kind": "callout",
+     "label": "corner chamfer",
+     "value_mm": 3.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_chamf"
+     ],
+     "basis": "plate_chamf: style chamfer on plate corners",
+     "text": "C3 x 45\u00b0 (4x)"
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "top",
+     "kind": "aligned",
+     "label": "arm clamp hole pitch (on 45\u00b0 diagonal)",
+     "value_mm": 8.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "post_sp"
+     ],
+     "basis": "post_sp: arm clamp post spacing along arm",
+     "text": "8",
+     "span_mm": 8.0,
+     "coords": [
+      [
+       21.2133,
+       -21.2133
+      ],
+      [
+       26.87018,
+       -26.87018
+      ]
+     ]
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "top",
+     "kind": "callout",
+     "label": "arm clamp holes",
+     "value_mm": 3.4,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "count": 8,
+     "centres_mm": "(+/-21.213, +/-21.213), (+/-26.870, +/-26.870); radius 30.0 and 38.0",
+     "text": "8x \u00d83.4 THRU"
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "top",
+     "kind": "linear",
+     "label": "FC post pattern (square)",
+     "value_mm": 26.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "fc_pattern"
+     ],
+     "basis": "fc_pattern: PLACEHOLDER: 26x26 hole pattern; verify",
+     "text": "26",
+     "axis": "x",
+     "span_mm": 26,
+     "coords": [
+      -13,
+      13
+     ]
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "top",
+     "kind": "linear",
+     "label": "hatch lug hole pitch",
+     "value_mm": 48.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "hatch_lug_y"
+     ],
+     "basis": "hatch_lug_y: hatch M3 lug y position",
+     "text": "48",
+     "axis": "y",
+     "span_mm": 48,
+     "coords": [
+      -24,
+      24
+     ]
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "top",
+     "kind": "callout",
+     "label": "hatch lug holes",
+     "value_mm": 3.4,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "count": 2,
+     "centres_mm": "(0, +/-24)",
+     "text": "2x \u00d83.4 THRU (hatch lugs)"
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "top",
+     "kind": "callout",
+     "label": "FC mount holes",
+     "value_mm": 2.2,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m2_clear_d"
+     ],
+     "basis": "m2_clear_d: ASSUMPTION: M2 clearance hole",
+     "count": 4,
+     "centres_mm": "(+/-13, +/-13)",
+     "text": "4x \u00d82.2 THRU"
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "top",
+     "kind": "callout",
+     "label": "FC standoff posts",
+     "value_mm": 5.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "fc_post_d",
+      "fc_post_h"
+     ],
+     "basis": "fc_post_d: (no status flag); fc_post_h: FC standoff height",
+     "count": 4,
+     "height_mm": 3,
+     "text": "4x \u00d85 posts, 3 high"
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "top",
+     "kind": "linear",
+     "label": "strap slot length",
+     "value_mm": 16.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "strap_L"
+     ],
+     "basis": "strap_L: (no status flag)",
+     "text": "16",
+     "axis": "y",
+     "span_mm": 16,
+     "coords": [
+      -8,
+      8
+     ]
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "top",
+     "kind": "linear",
+     "label": "strap slot centre X",
+     "value_mm": 22.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "strap_x"
+     ],
+     "basis": "strap_x: battery strap slot x position",
+     "text": "22",
+     "axis": "x",
+     "span_mm": 22,
+     "coords": [
+      0,
+      22
+     ]
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "top",
+     "kind": "callout",
+     "label": "strap slots",
+     "value_mm": null,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "strap_w",
+      "strap_L"
+     ],
+     "basis": "strap_w: (no status flag); strap_L: (no status flag)",
+     "count": 2,
+     "size_mm": "3 x 16",
+     "centres_mm": "(+/-22, 0)",
+     "text": "2x SLOT 3 x 16"
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "front",
+     "kind": "linear",
+     "label": "plate length X",
+     "value_mm": 64.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_L"
+     ],
+     "basis": "plate_L: SPEC: plate length (= battery_L, battery slides through open ends)",
+     "text": "64",
+     "axis": "x",
+     "span_mm": 64,
+     "coords": [
+      -32,
+      32
+     ]
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "front",
+     "kind": "linear",
+     "label": "overall height Z",
+     "value_mm": 6.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_t",
+      "fc_post_h"
+     ],
+     "basis": "plate_t: SPEC: plate thickness; fc_post_h: FC standoff height",
+     "text": "6",
+     "axis": "y",
+     "span_mm": 6,
+     "coords": [
+      0,
+      6
+     ]
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "front",
+     "kind": "linear",
+     "label": "plate thickness",
+     "value_mm": 3.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_t"
+     ],
+     "basis": "plate_t: SPEC: plate thickness",
+     "text": "3",
+     "axis": "y",
+     "span_mm": 3,
+     "coords": [
+      0,
+      3
+     ]
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "front",
+     "kind": "linear",
+     "label": "FC post height",
+     "value_mm": 3.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "fc_post_h"
+     ],
+     "basis": "fc_post_h: FC standoff height",
+     "text": "3",
+     "axis": "y",
+     "span_mm": 3,
+     "coords": [
+      3,
+      6
+     ]
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "front",
+     "kind": "linear",
+     "label": "FC post diameter",
+     "value_mm": 5.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "fc_post_d"
+     ],
+     "basis": "fc_post_d: (no status flag)",
+     "text": "\u00d85",
+     "axis": "x",
+     "span_mm": 5.0,
+     "coords": [
+      -15.5,
+      -10.5
+     ]
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "right",
+     "kind": "linear",
+     "label": "plate width Y",
+     "value_mm": 64.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_W"
+     ],
+     "basis": "plate_W: DEVIATION from spec 46: widened so arm clamp posts clear battery bay",
+     "text": "64",
+     "axis": "x",
+     "span_mm": 64,
+     "coords": [
+      -32,
+      32
+     ]
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "right",
+     "kind": "linear",
+     "label": "overall height Z",
+     "value_mm": 6.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_t",
+      "fc_post_h"
+     ],
+     "basis": "plate_t: SPEC: plate thickness; fc_post_h: FC standoff height",
+     "text": "6",
+     "axis": "y",
+     "span_mm": 6,
+     "coords": [
+      0,
+      6
+     ]
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "arm clamp holes",
+     "value_mm": 3.4,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "clamp_r",
+      "post_sp"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "count": 8,
+     "text": "8x \u00d83.4 THRU arm clamp (r = 30.0 / 38.0\non 45\u00b0 diagonals, 8 pitch)"
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "hatch lug holes",
+     "value_mm": 3.4,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "hatch_lug_y"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "count": 2,
+     "text": "2x \u00d83.4 THRU hatch lugs (0, +/-24)"
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "FC posts + holes",
+     "value_mm": null,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "fc_post_d",
+      "fc_post_h",
+      "fc_pattern",
+      "m2_clear_d"
+     ],
+     "basis": "fc_pattern: PLACEHOLDER: 26x26 hole pattern; verify",
+     "count": 4,
+     "text": "4x FC post \u00d85 x 3 high at (+/-13, +/-13)\nwith \u00d82.2 THRU (26 x 26 pattern)"
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "strap slots",
+     "value_mm": null,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "strap_w",
+      "strap_L",
+      "strap_x"
+     ],
+     "basis": "strap_w: (no status flag); strap_L: (no status flag); strap_x: battery strap slot x position",
+     "count": 2,
+     "text": "2x slot 3 x 16 THRU, centres x = +/-22"
+    },
+    {
+     "part_id": "B-02",
+     "part": "TopPlate",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "chamfer",
+     "value_mm": 3.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "plate_chamf"
+     ],
+     "basis": "plate_chamf: style chamfer on plate corners",
+     "count": 4,
+     "text": "4x corner chamfer 3 x 45\u00b0"
+    }
+   ]
+  },
+  {
+   "sheet": 3,
+   "part_id": "B-03",
+   "part": "Hatch",
+   "title": "SERVICE HATCH",
+   "qty": 1,
+   "png": "PDR/mechanical/drawings/Hatch_sheet.png",
+   "source": "FreeCAD master body Hatch",
+   "confidence": "master CAD (concept geometry, not released)",
+   "bbox_size_mm": [
+    36.0,
+    58.0,
+    12.6
+   ],
+   "bbox_mm": [
+    -18.0,
+    -29.0,
+    0.0,
+    18.0,
+    29.0,
+    12.6
+   ],
+   "volume_mm3": 4840.61,
+   "mass_bound_g": 6.002,
+   "mass_bound_total_g": 6.002,
+   "feature_schedule": [
+    {
+     "letter": "A",
+     "text": "Octagonal shell 36 x 36 x 12.6 high, chamfer 2 x 45\u00b0 (4x); wall 1.6",
+     "color": "amber",
+     "depends_on": [
+      "hatch_half",
+      "hatch_wall",
+      "fc_post_h",
+      "fc_stack_h"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "Cavity 32.8 x 32.8 x 11 deep, open at Z = 0 (sized for FC stack 8 high, 32 outline)",
+     "color": "amber",
+     "depends_on": [
+      "hatch_half",
+      "hatch_wall",
+      "fc_stack_h",
+      "fc_outline"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "2x lug 10 x 12 x 3 thick, \u00d83.4 THRU at y = +/-24",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "hatch_lug_y",
+      "hatch_ear_t"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "3x vent slot 2.4 x 16 THRU roof, pitch 7",
+     "color": "cyan",
+     "depends_on": [
+      "hatch_wall"
+     ]
+    }
+   ],
+   "dimensions": [
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "top",
+     "kind": "linear",
+     "label": "body width X (octagon)",
+     "value_mm": 36.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "hatch_half"
+     ],
+     "basis": "hatch_half: hatch octagon half-width",
+     "text": "36",
+     "axis": "x",
+     "span_mm": 36,
+     "coords": [
+      -18,
+      18
+     ]
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "top",
+     "kind": "linear",
+     "label": "overall length Y incl. lugs",
+     "value_mm": 58.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "hatch_half",
+      "hatch_lug_y"
+     ],
+     "basis": "hatch_half: hatch octagon half-width; hatch_lug_y: hatch M3 lug y position",
+     "text": "58",
+     "axis": "y",
+     "span_mm": 58,
+     "coords": [
+      -29,
+      29
+     ]
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "top",
+     "kind": "linear",
+     "label": "lug width",
+     "value_mm": 10.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "hatch_lug_y"
+     ],
+     "basis": "hatch_lug_y: hatch M3 lug y position",
+     "text": "10",
+     "axis": "x",
+     "span_mm": 10,
+     "coords": [
+      -5,
+      5
+     ]
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "top",
+     "kind": "linear",
+     "label": "lug hole pitch",
+     "value_mm": 48.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "hatch_lug_y"
+     ],
+     "basis": "hatch_lug_y: hatch M3 lug y position",
+     "text": "48",
+     "axis": "y",
+     "span_mm": 48,
+     "coords": [
+      -24,
+      24
+     ]
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "top",
+     "kind": "callout",
+     "label": "lug holes",
+     "value_mm": 3.4,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "count": 2,
+     "centres_mm": "(0, +/-24)",
+     "text": "2x \u00d83.4 THRU"
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "top",
+     "kind": "callout",
+     "label": "octagon corner chamfer",
+     "value_mm": 2.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "hatch_half"
+     ],
+     "basis": "hatch_half: hatch octagon half-width",
+     "text": "C2 x 45\u00b0 (4x)"
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "top",
+     "kind": "linear",
+     "label": "vent pitch (3 vents at x = -7, 0, 7)",
+     "value_mm": 7.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "hatch_half"
+     ],
+     "basis": "hatch_half: hatch octagon half-width",
+     "text": "7",
+     "axis": "x",
+     "span_mm": 7,
+     "coords": [
+      0,
+      7
+     ]
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "top",
+     "kind": "linear",
+     "label": "vent length",
+     "value_mm": 16.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "hatch_half"
+     ],
+     "basis": "hatch_half: hatch octagon half-width",
+     "text": "16",
+     "axis": "y",
+     "span_mm": 16,
+     "coords": [
+      -8,
+      8
+     ]
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "top",
+     "kind": "callout",
+     "label": "roof vents",
+     "value_mm": null,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "hatch_wall"
+     ],
+     "basis": "hatch_wall: (no status flag)",
+     "count": 3,
+     "size_mm": "2.4 x 16",
+     "centres_mm": "x = -7, 0, 7; y = 0",
+     "text": "3x SLOT 2.4 x 16\nTHRU roof"
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "front",
+     "kind": "linear",
+     "label": "body width X",
+     "value_mm": 36.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "hatch_half"
+     ],
+     "basis": "hatch_half: hatch octagon half-width",
+     "text": "36",
+     "axis": "x",
+     "span_mm": 36,
+     "coords": [
+      -18,
+      18
+     ]
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "front",
+     "kind": "linear",
+     "label": "inner cavity width X",
+     "value_mm": 32.8,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "hatch_half",
+      "hatch_wall"
+     ],
+     "basis": "hatch_half: hatch octagon half-width; hatch_wall: (no status flag)",
+     "text": "32.8",
+     "axis": "x",
+     "span_mm": 32.8,
+     "coords": [
+      -16.4,
+      16.4
+     ]
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "front",
+     "kind": "linear",
+     "label": "overall height (post + stack + wall)",
+     "value_mm": 12.6,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "fc_post_h",
+      "fc_stack_h",
+      "hatch_wall"
+     ],
+     "basis": "fc_stack_h: PLACEHOLDER: stack height not published",
+     "text": "12.6",
+     "axis": "y",
+     "span_mm": 12.6,
+     "coords": [
+      0,
+      12.6
+     ]
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "front",
+     "kind": "linear",
+     "label": "cavity depth (open at Z = 0)",
+     "value_mm": 11.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "fc_post_h",
+      "fc_stack_h"
+     ],
+     "basis": "fc_stack_h: PLACEHOLDER: stack height not published",
+     "text": "11",
+     "axis": "y",
+     "span_mm": 11,
+     "coords": [
+      0,
+      11
+     ]
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "front",
+     "kind": "linear",
+     "label": "roof / wall thickness",
+     "value_mm": 1.6,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "hatch_wall"
+     ],
+     "basis": "hatch_wall: (no status flag)",
+     "text": "1.6",
+     "axis": "y",
+     "span_mm": 1.6,
+     "coords": [
+      11,
+      12.6
+     ]
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "right",
+     "kind": "linear",
+     "label": "overall length Y",
+     "value_mm": 58.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "hatch_lug_y"
+     ],
+     "basis": "hatch_lug_y: hatch M3 lug y position",
+     "text": "58",
+     "axis": "x",
+     "span_mm": 58,
+     "coords": [
+      -29,
+      29
+     ]
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "right",
+     "kind": "linear",
+     "label": "body width Y",
+     "value_mm": 36.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "hatch_half"
+     ],
+     "basis": "hatch_half: hatch octagon half-width",
+     "text": "36",
+     "axis": "x",
+     "span_mm": 36,
+     "coords": [
+      -18,
+      18
+     ]
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "right",
+     "kind": "linear",
+     "label": "lug thickness",
+     "value_mm": 3.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "hatch_ear_t"
+     ],
+     "basis": "hatch_ear_t: (no status flag)",
+     "text": "3",
+     "axis": "y",
+     "span_mm": 3,
+     "coords": [
+      0,
+      3
+     ]
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "right",
+     "kind": "linear",
+     "label": "overall height",
+     "value_mm": 12.6,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "fc_post_h",
+      "fc_stack_h",
+      "hatch_wall"
+     ],
+     "basis": "fc_stack_h: PLACEHOLDER: stack height not published",
+     "text": "12.6",
+     "axis": "y",
+     "span_mm": 12.6,
+     "coords": [
+      0,
+      12.6
+     ]
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "shell",
+     "value_mm": null,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "hatch_half",
+      "hatch_wall",
+      "fc_post_h",
+      "fc_stack_h"
+     ],
+     "basis": "fc_stack_h: PLACEHOLDER: stack height not published",
+     "count": 1,
+     "text": "Octagonal shell 36 x 36 x 12.6 high,\nchamfer 2 x 45\u00b0 (4x); wall 1.6"
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "cavity",
+     "value_mm": null,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "hatch_half",
+      "hatch_wall",
+      "fc_stack_h",
+      "fc_outline"
+     ],
+     "basis": "fc_stack_h: PLACEHOLDER: stack height not published",
+     "count": 1,
+     "text": "Cavity 32.8 x 32.8 x 11 deep, open at Z = 0\n(sized for FC stack 8 high, 32 outline)"
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "lugs + holes",
+     "value_mm": null,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "hatch_lug_y",
+      "hatch_ear_t"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "count": 2,
+     "text": "2x lug 10 x 12 x 3 thick, \u00d83.4 THRU at y = +/-24"
+    },
+    {
+     "part_id": "B-03",
+     "part": "Hatch",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "roof vents",
+     "value_mm": null,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "hatch_wall"
+     ],
+     "basis": "hatch_wall: (no status flag)",
+     "count": 3,
+     "text": "3x vent slot 2.4 x 16 THRU roof, pitch 7"
+    }
+   ]
+  },
+  {
+   "sheet": 4,
+   "part_id": "B-04",
+   "part": "Arm",
+   "title": "ARM (CLAMP-POST TYPE)",
+   "qty": 4,
+   "png": "PDR/mechanical/drawings/Arm_sheet.png",
+   "source": "FreeCAD master body Arm",
+   "confidence": "master CAD (concept geometry, not released)",
+   "bbox_size_mm": [
+    53.544,
+    12.0,
+    21.0
+   ],
+   "bbox_mm": [
+    -7.5,
+    -6.0,
+    -0.0,
+    46.0438,
+    6.0,
+    21.0
+   ],
+   "volume_mm3": 4059.65,
+   "mass_bound_g": 5.034,
+   "mass_bound_total_g": 20.136,
+   "feature_schedule": [
+    {
+     "letter": "A",
+     "text": "Arm plate 46.04 x 12 x 6 from origin to tip; root 7 wide at x = -4, full width from x = -1",
+     "color": "cyan",
+     "depends_on": [
+      "motor_xy",
+      "clamp_r",
+      "cass_L",
+      "arm_w",
+      "arm_t"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "2x clamp post \u00d87 x 21 high at x = +/-4 (pitch 8), each with \u00d83.4 THRU",
+     "color": "amber",
+     "depends_on": [
+      "post_d",
+      "bay_gap",
+      "post_sp",
+      "m3_clear_d"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "2x \u00d83.4 THRU cassette bolts, x = 22.54 / 41.54 (motor axis x = 32.04, pitch 19)",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "cass_bolt_sp",
+      "motor_xy",
+      "clamp_r"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "Lightening slot 4 x 7.54 THRU, x = 9.5 to 17.04",
+     "color": "cyan",
+     "depends_on": [
+      "slot_w",
+      "post_sp",
+      "post_d",
+      "cass_L"
+     ]
+    },
+    {
+     "letter": "E",
+     "text": "Tip chamfer 4 x 45\u00b0; R1.5 on chamfer corners",
+     "color": "cyan",
+     "depends_on": [
+      "arm_tip_chamf"
+     ]
+    }
+   ],
+   "dimensions": [
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "top",
+     "kind": "linear",
+     "label": "origin (clamp centre) to motor axis",
+     "value_mm": 32.0438,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "motor_xy",
+      "clamp_r"
+     ],
+     "basis": "motor_xy: SPEC: motor |x|=|y| (132 mm diagonal); clamp_r: arm clamp-centre radius from body centre (arm local origin)",
+     "text": "32.04",
+     "axis": "x",
+     "span_mm": 32.0438,
+     "coords": [
+      0,
+      32.04377336282354
+     ]
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "top",
+     "kind": "linear",
+     "label": "origin to arm tip",
+     "value_mm": 46.0438,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "motor_xy",
+      "clamp_r",
+      "cass_L"
+     ],
+     "basis": "motor_xy: SPEC: motor |x|=|y| (132 mm diagonal); clamp_r: arm clamp-centre radius from body centre (arm local origin); cass_L: motor cassette length along arm",
+     "text": "46.04",
+     "axis": "x",
+     "span_mm": 46.0438,
+     "coords": [
+      0,
+      46.04377336282354
+     ]
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "top",
+     "kind": "linear",
+     "label": "clamp post pitch",
+     "value_mm": 8.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "post_sp"
+     ],
+     "basis": "post_sp: arm clamp post spacing along arm",
+     "text": "8",
+     "axis": "x",
+     "span_mm": 8,
+     "coords": [
+      -4,
+      4
+     ]
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "top",
+     "kind": "linear",
+     "label": "lightening slot length",
+     "value_mm": 7.5438,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "post_sp",
+      "post_d",
+      "cass_L",
+      "motor_xy",
+      "clamp_r"
+     ],
+     "basis": "post_sp: arm clamp post spacing along arm; post_d: arm clamp post / plate standoff diameter (M3 bolt); cass_L: motor cassette length along arm; motor_xy: SPEC: motor |x|=|y| (132 mm diagonal); clamp_r: arm clamp-centre radius from body centre (arm local origin)",
+     "text": "7.54",
+     "axis": "x",
+     "span_mm": 7.5438,
+     "coords": [
+      9.5,
+      17.0438
+     ]
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "top",
+     "kind": "linear",
+     "label": "cassette bolt pitch",
+     "value_mm": 19.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "cass_bolt_sp"
+     ],
+     "basis": "cass_bolt_sp: cassette-to-arm M3 bolt spacing",
+     "text": "19",
+     "axis": "x",
+     "span_mm": 19.0,
+     "coords": [
+      22.543773362823543,
+      41.54377336282354
+     ]
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "top",
+     "kind": "linear",
+     "label": "arm width",
+     "value_mm": 12.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "arm_w"
+     ],
+     "basis": "arm_w: SPEC: arm width",
+     "text": "12",
+     "axis": "y",
+     "span_mm": 12,
+     "coords": [
+      -6,
+      6
+     ]
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "top",
+     "kind": "linear",
+     "label": "root width",
+     "value_mm": 7.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "post_d"
+     ],
+     "basis": "post_d: arm clamp post / plate standoff diameter (M3 bolt)",
+     "text": "7",
+     "axis": "y",
+     "span_mm": 7.0,
+     "coords": [
+      -3.5,
+      3.5
+     ]
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "top",
+     "kind": "linear",
+     "label": "slot width",
+     "value_mm": 4.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "slot_w"
+     ],
+     "basis": "slot_w: arm lightening slot width",
+     "text": "4",
+     "axis": "y",
+     "span_mm": 4,
+     "coords": [
+      -2,
+      2
+     ]
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "top",
+     "kind": "callout",
+     "label": "tip chamfer",
+     "value_mm": 4.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "arm_tip_chamf"
+     ],
+     "basis": "arm_tip_chamf: (no status flag)",
+     "text": "C4 x 45\u00b0 tip\nR1.5 fillets"
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "top",
+     "kind": "callout",
+     "label": "cassette bolt holes",
+     "value_mm": 3.4,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "count": 2,
+     "centres_mm": "x = 22.544, 41.544 (motor axis 32.044 +/- 9.5); y = 0",
+     "text": "2x \u00d83.4 THRU\n(cassette bolts)"
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "top",
+     "kind": "callout",
+     "label": "clamp bolt holes",
+     "value_mm": 3.4,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "count": 2,
+     "centres_mm": "x = -4, +4; y = 0",
+     "text": "2x \u00d83.4 THRU\n(clamp bolts)"
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "front",
+     "kind": "linear",
+     "label": "clamp post diameter",
+     "value_mm": 7.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "post_d"
+     ],
+     "basis": "post_d: arm clamp post / plate standoff diameter (M3 bolt)",
+     "text": "\u00d87",
+     "axis": "x",
+     "span_mm": 7.0,
+     "coords": [
+      0.5,
+      7.5
+     ]
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "front",
+     "kind": "linear",
+     "label": "post height = bay_gap (plate spacing assumption)",
+     "value_mm": 21.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "bay_gap"
+     ],
+     "basis": "bay_gap: ASSUMPTION: plate spacing = battery_H + 1 mm (spec 20 mm)",
+     "text": "21",
+     "axis": "y",
+     "span_mm": 21,
+     "coords": [
+      0,
+      21
+     ]
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "front",
+     "kind": "linear",
+     "label": "arm thickness",
+     "value_mm": 6.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "arm_t"
+     ],
+     "basis": "arm_t: SPEC: arm thickness",
+     "text": "6",
+     "axis": "y",
+     "span_mm": 6,
+     "coords": [
+      0,
+      6
+     ]
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "front",
+     "kind": "linear",
+     "label": "overall length incl. post (bbox)",
+     "value_mm": 53.5438,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "motor_xy",
+      "clamp_r",
+      "cass_L",
+      "post_d",
+      "post_sp"
+     ],
+     "basis": "motor_xy: SPEC: motor |x|=|y| (132 mm diagonal); clamp_r: arm clamp-centre radius from body centre (arm local origin); cass_L: motor cassette length along arm; post_d: arm clamp post / plate standoff diameter (M3 bolt); post_sp: arm clamp post spacing along arm",
+     "text": "53.54",
+     "axis": "x",
+     "span_mm": 53.5438,
+     "coords": [
+      -7.5,
+      46.04377336282354
+     ]
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "right",
+     "kind": "linear",
+     "label": "arm width",
+     "value_mm": 12.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "arm_w"
+     ],
+     "basis": "arm_w: SPEC: arm width",
+     "text": "12",
+     "axis": "x",
+     "span_mm": 12,
+     "coords": [
+      -6,
+      6
+     ]
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "right",
+     "kind": "linear",
+     "label": "clamp post diameter",
+     "value_mm": 7.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "post_d"
+     ],
+     "basis": "post_d: arm clamp post / plate standoff diameter (M3 bolt)",
+     "text": "\u00d87",
+     "axis": "x",
+     "span_mm": 7.0,
+     "coords": [
+      -3.5,
+      3.5
+     ]
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "right",
+     "kind": "linear",
+     "label": "post height",
+     "value_mm": 21.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "bay_gap"
+     ],
+     "basis": "bay_gap: ASSUMPTION: plate spacing = battery_H + 1 mm (spec 20 mm)",
+     "text": "21",
+     "axis": "y",
+     "span_mm": 21,
+     "coords": [
+      0,
+      21
+     ]
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "right",
+     "kind": "linear",
+     "label": "arm thickness",
+     "value_mm": 6.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "arm_t"
+     ],
+     "basis": "arm_t: SPEC: arm thickness",
+     "text": "6",
+     "axis": "y",
+     "span_mm": 6,
+     "coords": [
+      0,
+      6
+     ]
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "arm plate",
+     "value_mm": null,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "motor_xy",
+      "clamp_r",
+      "cass_L",
+      "arm_w",
+      "arm_t"
+     ],
+     "basis": "motor_xy: SPEC: motor |x|=|y| (132 mm diagonal); clamp_r: arm clamp-centre radius from body centre (arm local origin); cass_L: motor cassette length along arm; arm_w: SPEC: arm width; arm_t: SPEC: arm thickness",
+     "count": 1,
+     "text": "Arm plate 46.04 x 12 x 6 from origin to tip;\nroot 7 wide at x = -4, full width from x = -1"
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "clamp posts + holes",
+     "value_mm": null,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "post_d",
+      "bay_gap",
+      "post_sp",
+      "m3_clear_d"
+     ],
+     "basis": "bay_gap: ASSUMPTION: plate spacing = battery_H + 1 mm (spec 20 mm)",
+     "count": 2,
+     "text": "2x clamp post \u00d87 x 21 high at x = +/-4\n(pitch 8), each with \u00d83.4 THRU"
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "cassette bolt holes",
+     "value_mm": 3.4,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "cass_bolt_sp",
+      "motor_xy",
+      "clamp_r"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "count": 2,
+     "text": "2x \u00d83.4 THRU cassette bolts, x = 22.54 / 41.54\n(motor axis x = 32.04, pitch 19)"
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "slot",
+     "value_mm": null,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "slot_w",
+      "post_sp",
+      "post_d",
+      "cass_L"
+     ],
+     "basis": "slot_w: arm lightening slot width; post_sp: arm clamp post spacing along arm; post_d: arm clamp post / plate standoff diameter (M3 bolt); cass_L: motor cassette length along arm",
+     "count": 1,
+     "text": "Lightening slot 4 x 7.54 THRU, x = 9.5 to 17.04"
+    },
+    {
+     "part_id": "B-04",
+     "part": "Arm",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "tip",
+     "value_mm": 4.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "arm_tip_chamf"
+     ],
+     "basis": "arm_tip_chamf: (no status flag)",
+     "count": 2,
+     "text": "Tip chamfer 4 x 45\u00b0; R1.5 on chamfer corners"
+    }
+   ]
+  },
+  {
+   "sheet": 5,
+   "part_id": "B-05",
+   "part": "MotorCassette",
+   "title": "MOTOR CASSETTE",
+   "qty": 4,
+   "png": "PDR/mechanical/drawings/MotorCassette_sheet.png",
+   "source": "FreeCAD master body Cassette",
+   "confidence": "master CAD (concept geometry, not released)",
+   "bbox_size_mm": [
+    26.0,
+    16.0,
+    5.0
+   ],
+   "bbox_mm": [
+    -13.0,
+    -8.0,
+    0.0,
+    13.0,
+    8.0,
+    5.0
+   ],
+   "volume_mm3": 1214.74,
+   "mass_bound_g": 1.506,
+   "mass_bound_total_g": 6.025,
+   "feature_schedule": [
+    {
+     "letter": "A",
+     "text": "Base plate 26 x 16 x 3, R3 corner fillets (4x)",
+     "color": "cyan",
+     "depends_on": [
+      "cass_L",
+      "cass_W",
+      "cass_t"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "2x \u00d83.4 THRU arm bolts at x = +/-9.5 (pitch 19)",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "cass_bolt_sp"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "Motor seat boss \u00d814 x 2 high (top Z = 5)",
+     "color": "cyan",
+     "depends_on": [
+      "boss_d",
+      "boss_h"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "\u00d87 relief bore THRU (shaft / bell)",
+     "color": "amber",
+     "depends_on": [
+      "bore_d"
+     ]
+    },
+    {
+     "letter": "E",
+     "text": "4x \u00d82.2 THRU (M2) on 9 x 9 square",
+     "color": "amber",
+     "depends_on": [
+      "m2_clear_d",
+      "motor_pattern"
+     ]
+    }
+   ],
+   "dimensions": [
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "top",
+     "kind": "linear",
+     "label": "cassette length X",
+     "value_mm": 26.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "cass_L"
+     ],
+     "basis": "cass_L: motor cassette length along arm",
+     "text": "26",
+     "axis": "x",
+     "span_mm": 26,
+     "coords": [
+      -13,
+      13
+     ]
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "top",
+     "kind": "linear",
+     "label": "cassette width Y",
+     "value_mm": 16.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "cass_W"
+     ],
+     "basis": "cass_W: motor cassette width",
+     "text": "16",
+     "axis": "y",
+     "span_mm": 16,
+     "coords": [
+      -8,
+      8
+     ]
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "top",
+     "kind": "linear",
+     "label": "M3 bolt pitch",
+     "value_mm": 19.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "cass_bolt_sp"
+     ],
+     "basis": "cass_bolt_sp: cassette-to-arm M3 bolt spacing",
+     "text": "19",
+     "axis": "x",
+     "span_mm": 19.0,
+     "coords": [
+      -9.5,
+      9.5
+     ]
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "top",
+     "kind": "linear",
+     "label": "motor screw pattern (square)",
+     "value_mm": 9.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "motor_pattern"
+     ],
+     "basis": "motor_pattern: PLACEHOLDER: 9x9 4-hole pattern; verify",
+     "text": "9",
+     "axis": "x",
+     "span_mm": 9.0,
+     "coords": [
+      -4.5,
+      4.5
+     ]
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "top",
+     "kind": "linear",
+     "label": "motor screw pattern (square)",
+     "value_mm": 9.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "motor_pattern"
+     ],
+     "basis": "motor_pattern: PLACEHOLDER: 9x9 4-hole pattern; verify",
+     "text": "9",
+     "axis": "y",
+     "span_mm": 9.0,
+     "coords": [
+      -4.5,
+      4.5
+     ]
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "top",
+     "kind": "callout",
+     "label": "motor screw holes",
+     "value_mm": 2.2,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m2_clear_d",
+      "motor_pattern"
+     ],
+     "basis": "m2_clear_d: ASSUMPTION: M2 clearance hole",
+     "count": 4,
+     "centres_mm": "(+/-4.5, +/-4.5)",
+     "text": "4x \u00d82.2 THRU (M2)"
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "top",
+     "kind": "callout",
+     "label": "arm bolt holes",
+     "value_mm": 3.4,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "cass_bolt_sp"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "count": 2,
+     "centres_mm": "(+/-9.5, 0)",
+     "text": "2x \u00d83.4 THRU\n(arm bolts)"
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "top",
+     "kind": "callout",
+     "label": "motor shaft / bell relief bore",
+     "value_mm": 7.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "bore_d"
+     ],
+     "basis": "bore_d: motor shaft/bell relief bore (PLACEHOLDER)",
+     "text": "\u00d87 bore THRU (placeholder)"
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "top",
+     "kind": "callout",
+     "label": "motor seat boss",
+     "value_mm": 14.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "boss_d",
+      "boss_h"
+     ],
+     "basis": "boss_d: motor seat boss diameter; boss_h: motor seat boss height",
+     "text": "\u00d814 boss, 2 high"
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "top",
+     "kind": "callout",
+     "label": "corner fillet",
+     "value_mm": 3.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "cass_t"
+     ],
+     "basis": "cass_t: cassette base thickness",
+     "text": "R3 corners (4x)"
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "front",
+     "kind": "linear",
+     "label": "cassette length X",
+     "value_mm": 26.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "cass_L"
+     ],
+     "basis": "cass_L: motor cassette length along arm",
+     "text": "26",
+     "axis": "x",
+     "span_mm": 26,
+     "coords": [
+      -13,
+      13
+     ]
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "front",
+     "kind": "linear",
+     "label": "overall height (base + boss)",
+     "value_mm": 5.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "cass_t",
+      "boss_h"
+     ],
+     "basis": "cass_t: cassette base thickness; boss_h: motor seat boss height",
+     "text": "5",
+     "axis": "y",
+     "span_mm": 5,
+     "coords": [
+      0,
+      5
+     ]
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "front",
+     "kind": "linear",
+     "label": "base thickness",
+     "value_mm": 3.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "cass_t"
+     ],
+     "basis": "cass_t: cassette base thickness",
+     "text": "3",
+     "axis": "y",
+     "span_mm": 3,
+     "coords": [
+      0,
+      3
+     ]
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "front",
+     "kind": "linear",
+     "label": "boss height",
+     "value_mm": 2.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "boss_h"
+     ],
+     "basis": "boss_h: motor seat boss height",
+     "text": "2",
+     "axis": "y",
+     "span_mm": 2,
+     "coords": [
+      3,
+      5
+     ]
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "front",
+     "kind": "linear",
+     "label": "boss diameter",
+     "value_mm": 14.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "boss_d"
+     ],
+     "basis": "boss_d: motor seat boss diameter",
+     "text": "\u00d814",
+     "axis": "x",
+     "span_mm": 14,
+     "coords": [
+      -7,
+      7
+     ]
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "right",
+     "kind": "linear",
+     "label": "cassette width Y",
+     "value_mm": 16.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "cass_W"
+     ],
+     "basis": "cass_W: motor cassette width",
+     "text": "16",
+     "axis": "x",
+     "span_mm": 16,
+     "coords": [
+      -8,
+      8
+     ]
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "right",
+     "kind": "linear",
+     "label": "overall height",
+     "value_mm": 5.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "cass_t",
+      "boss_h"
+     ],
+     "basis": "cass_t: cassette base thickness; boss_h: motor seat boss height",
+     "text": "5",
+     "axis": "y",
+     "span_mm": 5,
+     "coords": [
+      0,
+      5
+     ]
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "base",
+     "value_mm": null,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "cass_L",
+      "cass_W",
+      "cass_t"
+     ],
+     "basis": "cass_L: motor cassette length along arm; cass_W: motor cassette width; cass_t: cassette base thickness",
+     "count": 1,
+     "text": "Base plate 26 x 16 x 3, R3 corner fillets (4x)"
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "arm bolt holes",
+     "value_mm": 3.4,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "cass_bolt_sp"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "count": 2,
+     "text": "2x \u00d83.4 THRU arm bolts at x = +/-9.5 (pitch 19)"
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "boss",
+     "value_mm": null,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "boss_d",
+      "boss_h"
+     ],
+     "basis": "boss_d: motor seat boss diameter; boss_h: motor seat boss height",
+     "count": 1,
+     "text": "Motor seat boss \u00d814 x 2 high (top Z = 5)"
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "bore",
+     "value_mm": 7.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "bore_d"
+     ],
+     "basis": "bore_d: motor shaft/bell relief bore (PLACEHOLDER)",
+     "count": 1,
+     "text": "\u00d87 relief bore THRU (shaft / bell)"
+    },
+    {
+     "part_id": "B-05",
+     "part": "MotorCassette",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "motor screw holes",
+     "value_mm": 2.2,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m2_clear_d",
+      "motor_pattern"
+     ],
+     "basis": "m2_clear_d: ASSUMPTION: M2 clearance hole",
+     "count": 4,
+     "text": "4x \u00d82.2 THRU (M2) on 9 x 9 square"
+    }
+   ]
+  },
+  {
+   "sheet": 6,
+   "part_id": "B-06",
+   "part": "Skid",
+   "title": "BOLT-ON SKID",
+   "qty": 2,
+   "png": "PDR/mechanical/drawings/Skid_sheet.png",
+   "source": "FreeCAD master body Skid",
+   "confidence": "master CAD (concept geometry, not released)",
+   "bbox_size_mm": [
+    96.0,
+    8.0,
+    22.0
+   ],
+   "bbox_mm": [
+    -48.0,
+    -4.0,
+    -0.0,
+    48.0,
+    4.0,
+    22.0
+   ],
+   "volume_mm3": 6000.52,
+   "mass_bound_g": 7.441,
+   "mass_bound_total_g": 14.881,
+   "feature_schedule": [
+    {
+     "letter": "A",
+     "text": "Profile 96 x 8 x 22 high (extruded 8 in Y); foot 5 thick, flat bottom 88, 4 x 5 end bevels",
+     "color": "cyan",
+     "depends_on": [
+      "skid_L",
+      "skid_t",
+      "skid_H",
+      "skid_w"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "2x upright 10 wide, 17 above foot, centres x = +/-14 (pitch 28)",
+     "color": "cyan",
+     "depends_on": [
+      "skid_up_w",
+      "skid_up_x",
+      "skid_H",
+      "skid_t"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "2x \u00d83.4 THRU vertical (through upright + foot)",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "skid_up_x"
+     ]
+    }
+   ],
+   "dimensions": [
+    {
+     "part_id": "B-06",
+     "part": "Skid",
+     "view": "top",
+     "kind": "linear",
+     "label": "bolt pitch (upright centres)",
+     "value_mm": 28.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "skid_up_x"
+     ],
+     "basis": "skid_up_x: skid upright x position",
+     "text": "28",
+     "axis": "x",
+     "span_mm": 28,
+     "coords": [
+      -14,
+      14
+     ]
+    },
+    {
+     "part_id": "B-06",
+     "part": "Skid",
+     "view": "top",
+     "kind": "linear",
+     "label": "skid width Y",
+     "value_mm": 8.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "skid_w"
+     ],
+     "basis": "skid_w: skid width (Y)",
+     "text": "8",
+     "axis": "y",
+     "span_mm": 8,
+     "coords": [
+      -4,
+      4
+     ]
+    },
+    {
+     "part_id": "B-06",
+     "part": "Skid",
+     "view": "top",
+     "kind": "callout",
+     "label": "skid bolt holes",
+     "value_mm": 3.4,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "skid_up_x"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "count": 2,
+     "centres_mm": "x = +/-14, y = 0",
+     "text": "2x \u00d83.4 THRU (vertical)"
+    },
+    {
+     "part_id": "B-06",
+     "part": "Skid",
+     "view": "front",
+     "kind": "linear",
+     "label": "overall length X",
+     "value_mm": 96.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "skid_L"
+     ],
+     "basis": "skid_L: bolt-on skid length",
+     "text": "96",
+     "axis": "x",
+     "span_mm": 96,
+     "coords": [
+      -48,
+      48
+     ]
+    },
+    {
+     "part_id": "B-06",
+     "part": "Skid",
+     "view": "front",
+     "kind": "linear",
+     "label": "flat bottom length",
+     "value_mm": 88.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "skid_L"
+     ],
+     "basis": "skid_L: bolt-on skid length",
+     "text": "88",
+     "axis": "x",
+     "span_mm": 88,
+     "coords": [
+      -44,
+      44
+     ]
+    },
+    {
+     "part_id": "B-06",
+     "part": "Skid",
+     "view": "front",
+     "kind": "linear",
+     "label": "overall height Z",
+     "value_mm": 22.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "skid_H"
+     ],
+     "basis": "skid_H: skid overall height",
+     "text": "22",
+     "axis": "y",
+     "span_mm": 22,
+     "coords": [
+      0,
+      22
+     ]
+    },
+    {
+     "part_id": "B-06",
+     "part": "Skid",
+     "view": "front",
+     "kind": "linear",
+     "label": "foot thickness",
+     "value_mm": 5.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "skid_t"
+     ],
+     "basis": "skid_t: (no status flag)",
+     "text": "5",
+     "axis": "y",
+     "span_mm": 5,
+     "coords": [
+      0,
+      5
+     ]
+    },
+    {
+     "part_id": "B-06",
+     "part": "Skid",
+     "view": "front",
+     "kind": "linear",
+     "label": "upright width",
+     "value_mm": 10.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "skid_up_w"
+     ],
+     "basis": "skid_up_w: (no status flag)",
+     "text": "10",
+     "axis": "x",
+     "span_mm": 10,
+     "coords": [
+      9,
+      19
+     ]
+    },
+    {
+     "part_id": "B-06",
+     "part": "Skid",
+     "view": "front",
+     "kind": "linear",
+     "label": "upright centre pitch",
+     "value_mm": 28.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "skid_up_x"
+     ],
+     "basis": "skid_up_x: skid upright x position",
+     "text": "28",
+     "axis": "x",
+     "span_mm": 28,
+     "coords": [
+      -14,
+      14
+     ]
+    },
+    {
+     "part_id": "B-06",
+     "part": "Skid",
+     "view": "front",
+     "kind": "callout",
+     "label": "bolt holes (hidden)",
+     "value_mm": 3.4,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "text": "\u00d83.4 THRU"
+    },
+    {
+     "part_id": "B-06",
+     "part": "Skid",
+     "view": "right",
+     "kind": "linear",
+     "label": "skid width Y",
+     "value_mm": 8.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "skid_w"
+     ],
+     "basis": "skid_w: skid width (Y)",
+     "text": "8",
+     "axis": "x",
+     "span_mm": 8,
+     "coords": [
+      -4,
+      4
+     ]
+    },
+    {
+     "part_id": "B-06",
+     "part": "Skid",
+     "view": "right",
+     "kind": "linear",
+     "label": "overall height Z",
+     "value_mm": 22.0,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "skid_H"
+     ],
+     "basis": "skid_H: skid overall height",
+     "text": "22",
+     "axis": "y",
+     "span_mm": 22,
+     "coords": [
+      0,
+      22
+     ]
+    },
+    {
+     "part_id": "B-06",
+     "part": "Skid",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "profile",
+     "value_mm": null,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "skid_L",
+      "skid_t",
+      "skid_H",
+      "skid_w"
+     ],
+     "basis": "skid_L: bolt-on skid length; skid_t: (no status flag); skid_H: skid overall height; skid_w: skid width (Y)",
+     "count": 1,
+     "text": "Profile 96 x 8 x 22 high (extruded 8 in Y);\nfoot 5 thick, flat bottom 88, 4 x 5 end bevels"
+    },
+    {
+     "part_id": "B-06",
+     "part": "Skid",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "uprights",
+     "value_mm": null,
+     "status": "SPEC/derived",
+     "color": "cyan",
+     "depends_on": [
+      "skid_up_w",
+      "skid_up_x",
+      "skid_H",
+      "skid_t"
+     ],
+     "basis": "skid_up_w: (no status flag); skid_up_x: skid upright x position; skid_H: skid overall height; skid_t: (no status flag)",
+     "count": 2,
+     "text": "2x upright 10 wide, 17 above foot, centres\nx = +/-14 (pitch 28)"
+    },
+    {
+     "part_id": "B-06",
+     "part": "Skid",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "bolt holes",
+     "value_mm": 3.4,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "m3_clear_d",
+      "skid_up_x"
+     ],
+     "basis": "m3_clear_d: ASSUMPTION: M3 clearance hole",
+     "count": 2,
+     "text": "2x \u00d83.4 THRU vertical (through upright + foot)"
+    }
+   ]
+  },
+  {
+   "sheet": 7,
+   "part_id": "B-07",
+   "part": "BatteryTray",
+   "title": "BATTERY TRAY (CONCEPT MESH)",
+   "qty": 1,
+   "png": "PDR/mechanical/drawings/BatteryTray_sheet.png",
+   "source": "concept mesh B_battery_tray.stl (not in master CAD)",
+   "confidence": "lower (mesh-measured)",
+   "bbox_size_mm": [
+    72.0,
+    35.0,
+    24.0
+   ],
+   "bbox_mm": [
+    -36.0,
+    -17.5,
+    0,
+    36.0,
+    17.5,
+    24.0
+   ],
+   "volume_mm3": 11408.43,
+   "mass_bound_g": 14.146,
+   "mass_bound_total_g": 14.146,
+   "feature_schedule": [
+    {
+     "letter": "A",
+     "text": "Bounding box 72 x 35 x 24 mm (measured)",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "4 see-through windows, 10 x 14 each (front view)",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "Other detail (ribs, strap loops, bevels) NOT dimensioned: mesh only, no master CAD",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ]
+    }
+   ],
+   "dimensions": [
+    {
+     "part_id": "B-07",
+     "part": "BatteryTray",
+     "view": "top",
+     "kind": "linear",
+     "label": "bbox X (mesh)",
+     "value_mm": 72.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "text": "72",
+     "axis": "x",
+     "span_mm": 72.0,
+     "coords": [
+      -36.0,
+      36.0
+     ]
+    },
+    {
+     "part_id": "B-07",
+     "part": "BatteryTray",
+     "view": "top",
+     "kind": "linear",
+     "label": "bbox Y (mesh)",
+     "value_mm": 35.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "text": "35",
+     "axis": "y",
+     "span_mm": 35.0,
+     "coords": [
+      -17.5,
+      17.5
+     ]
+    },
+    {
+     "part_id": "B-07",
+     "part": "BatteryTray",
+     "view": "front",
+     "kind": "linear",
+     "label": "bbox X (mesh)",
+     "value_mm": 72.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "text": "72",
+     "axis": "x",
+     "span_mm": 72.0,
+     "coords": [
+      -36.0,
+      36.0
+     ]
+    },
+    {
+     "part_id": "B-07",
+     "part": "BatteryTray",
+     "view": "front",
+     "kind": "linear",
+     "label": "bbox Z (mesh)",
+     "value_mm": 24.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "text": "24",
+     "axis": "y",
+     "span_mm": 24.0,
+     "coords": [
+      0,
+      24.0
+     ]
+    },
+    {
+     "part_id": "B-07",
+     "part": "BatteryTray",
+     "view": "right",
+     "kind": "linear",
+     "label": "bbox Y (mesh)",
+     "value_mm": 35.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "text": "35",
+     "axis": "x",
+     "span_mm": 35.0,
+     "coords": [
+      -17.5,
+      17.5
+     ]
+    },
+    {
+     "part_id": "B-07",
+     "part": "BatteryTray",
+     "view": "right",
+     "kind": "linear",
+     "label": "bbox Z (mesh)",
+     "value_mm": 24.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "text": "24",
+     "axis": "y",
+     "span_mm": 24.0,
+     "coords": [
+      0,
+      24.0
+     ]
+    },
+    {
+     "part_id": "B-07",
+     "part": "BatteryTray",
+     "view": "front",
+     "kind": "linear",
+     "label": "see-through window width (mesh, front view)",
+     "value_mm": 9.98,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "text": "10",
+     "axis": "x",
+     "span_mm": 9.98,
+     "coords": [
+      -28.99,
+      -19.01
+     ]
+    },
+    {
+     "part_id": "B-07",
+     "part": "BatteryTray",
+     "view": "front",
+     "kind": "linear",
+     "label": "see-through window height (mesh, front view)",
+     "value_mm": 13.98,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "text": "14",
+     "axis": "y",
+     "span_mm": 13.98,
+     "coords": [
+      4.51,
+      18.49
+     ]
+    },
+    {
+     "part_id": "B-07",
+     "part": "BatteryTray",
+     "view": "front",
+     "kind": "linear",
+     "label": "window pitch (mesh, left edge to left edge)",
+     "value_mm": 16.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "text": "16",
+     "axis": "x",
+     "span_mm": 16.0,
+     "coords": [
+      -28.99,
+      -12.99
+     ]
+    },
+    {
+     "part_id": "B-07",
+     "part": "BatteryTray",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "bbox",
+     "value_mm": null,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "count": 1,
+     "text": "Bounding box 72 x 35 x 24 mm (measured)"
+    },
+    {
+     "part_id": "B-07",
+     "part": "BatteryTray",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "windows",
+     "value_mm": null,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "count": 4,
+     "text": "4 see-through windows, 10 x 14 each (front view)"
+    },
+    {
+     "part_id": "B-07",
+     "part": "BatteryTray",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "undimensioned details",
+     "value_mm": null,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "count": 1,
+     "text": "Other detail (ribs, strap loops, bevels) NOT\ndimensioned: mesh only, no master CAD"
+    }
+   ]
+  },
+  {
+   "sheet": 8,
+   "part_id": "B-08",
+   "part": "SkidStrut",
+   "title": "SKID STRUT (CONCEPT MESH)",
+   "qty": 4,
+   "png": "PDR/mechanical/drawings/SkidStrut_sheet.png",
+   "source": "concept mesh B_skid_strut_LF.stl (not in master CAD)",
+   "confidence": "lower (mesh-measured)",
+   "bbox_size_mm": [
+    8.0,
+    13.8,
+    31.0
+   ],
+   "bbox_mm": [
+    -4.0,
+    -6.9,
+    0,
+    4.0,
+    6.9,
+    31.0
+   ],
+   "volume_mm3": 1479.52,
+   "mass_bound_g": 1.835,
+   "mass_bound_total_g": 7.338,
+   "feature_schedule": [
+    {
+     "letter": "A",
+     "text": "Bounding box 8 x 13.8 x 31 mm (measured)",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "Leaning bar: Y offset top-to-bottom face centres 8 mm (measured); flat faces 5.2 wide",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "No holes / fasteners are modelled in the mesh; the 4 strut screws exist only in the Blender scene",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ]
+    }
+   ],
+   "dimensions": [
+    {
+     "part_id": "B-08",
+     "part": "SkidStrut",
+     "view": "top",
+     "kind": "linear",
+     "label": "bbox X (mesh)",
+     "value_mm": 8.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "text": "8",
+     "axis": "x",
+     "span_mm": 8.0,
+     "coords": [
+      -4.0,
+      4.0
+     ]
+    },
+    {
+     "part_id": "B-08",
+     "part": "SkidStrut",
+     "view": "top",
+     "kind": "linear",
+     "label": "bbox Y (mesh)",
+     "value_mm": 13.8001,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "text": "13.8",
+     "axis": "y",
+     "span_mm": 13.8001,
+     "coords": [
+      -6.90004825592041,
+      6.90004825592041
+     ]
+    },
+    {
+     "part_id": "B-08",
+     "part": "SkidStrut",
+     "view": "front",
+     "kind": "linear",
+     "label": "bbox X (mesh)",
+     "value_mm": 8.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "text": "8",
+     "axis": "x",
+     "span_mm": 8.0,
+     "coords": [
+      -4.0,
+      4.0
+     ]
+    },
+    {
+     "part_id": "B-08",
+     "part": "SkidStrut",
+     "view": "front",
+     "kind": "linear",
+     "label": "bbox Z (mesh)",
+     "value_mm": 31.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "text": "31",
+     "axis": "y",
+     "span_mm": 31.0,
+     "coords": [
+      0,
+      31.0
+     ]
+    },
+    {
+     "part_id": "B-08",
+     "part": "SkidStrut",
+     "view": "right",
+     "kind": "linear",
+     "label": "bbox Y (mesh)",
+     "value_mm": 13.8001,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "text": "13.8",
+     "axis": "x",
+     "span_mm": 13.8001,
+     "coords": [
+      -6.90004825592041,
+      6.90004825592041
+     ]
+    },
+    {
+     "part_id": "B-08",
+     "part": "SkidStrut",
+     "view": "right",
+     "kind": "linear",
+     "label": "bbox Z (mesh)",
+     "value_mm": 31.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "text": "31",
+     "axis": "y",
+     "span_mm": 31.0,
+     "coords": [
+      0,
+      31.0
+     ]
+    },
+    {
+     "part_id": "B-08",
+     "part": "SkidStrut",
+     "view": "right",
+     "kind": "linear",
+     "label": "lean: Y offset between top- and bottom-face centres (mesh)",
+     "value_mm": 8.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "text": "8",
+     "axis": "x",
+     "span_mm": 8.0,
+     "coords": [
+      -3.9999990463256836,
+      4.0
+     ]
+    },
+    {
+     "part_id": "B-08",
+     "part": "SkidStrut",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "bbox",
+     "value_mm": null,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "count": 1,
+     "text": "Bounding box 8 x 13.8 x 31 mm (measured)"
+    },
+    {
+     "part_id": "B-08",
+     "part": "SkidStrut",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "lean offset",
+     "value_mm": 8.0,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "count": 1,
+     "text": "Leaning bar: Y offset top-to-bottom face centres\n8 mm (measured); flat faces 5.2 wide"
+    },
+    {
+     "part_id": "B-08",
+     "part": "SkidStrut",
+     "view": "schedule",
+     "kind": "feature",
+     "label": "no hole data",
+     "value_mm": null,
+     "status": "PLACEHOLDER/CANDIDATE/ASSUMPTION",
+     "color": "amber",
+     "depends_on": [
+      "MESH"
+     ],
+     "basis": "concept mesh (not in master CAD)",
+     "count": 0,
+     "text": "No holes / fasteners are modelled in the mesh;\nthe 4 strut screws exist only in the Blender scene"
+    }
+   ]
+  }
+ ]
+}

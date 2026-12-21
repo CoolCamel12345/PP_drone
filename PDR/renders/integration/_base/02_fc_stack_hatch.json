@@ -1,0 +1,67 @@
+{
+ "view": "02_fc_stack_hatch",
+ "cam_loc": [
+  113.41849517822266,
+  -88.61223602294922,
+  113.08209991455078
+ ],
+ "title": "",
+ "res": [
+  1920,
+  1080
+ ],
+ "anchors": [
+  {
+   "n": 1,
+   "obj": "FC",
+   "xy": [
+    1123.5,
+    499.1
+   ],
+   "label": "AIO FC: PLACEHOLDER 32 x 32 x 8 envelope (outline, height unpublished)",
+   "iface": "cyan marks = published 26 x 26 pattern"
+  },
+  {
+   "n": 2,
+   "obj": "TopPlate",
+   "xy": [
+    1243.8,
+    457.0
+   ],
+   "label": "TopPlate P2 FC posts: dia 5 x 3 mm at +/-13 mm",
+   "iface": "M2 holes dia 2.2 (assumed); AIO hole dia unpublished"
+  },
+  {
+   "n": 3,
+   "obj": "Hatch",
+   "xy": [
+    1314.3,
+    334.9
+   ],
+   "label": "Hatch H1 (ghost): cavity ceiling z 24.5",
+   "iface": "FC top = ceiling: 0.0 mm; corner overlap 1.1 mm3"
+  },
+  {
+   "n": 4,
+   "obj": "Hatch",
+   "xy": [
+    604.4,
+    592.4
+   ],
+   "label": "Hatch lug (x2): M3 clearance holes at y +/-24",
+   "iface": "thread / insert not designed"
+  }
+ ],
+ "lines": [],
+ "visible": [
+  "BottomPlate",
+  "TopPlate",
+  "Hatch",
+  "FC",
+  "FCedge",
+  "FCmark_0",
+  "FCmark_1",
+  "FCmark_2",
+  "FCmark_3"
+ ]
+}

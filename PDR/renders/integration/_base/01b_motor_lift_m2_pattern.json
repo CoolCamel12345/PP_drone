@@ -1,0 +1,94 @@
+{
+ "view": "01b_motor_lift_m2_pattern",
+ "cam_loc": [
+  139.04415893554688,
+  1.8796424865722656,
+  108.93480682373047
+ ],
+ "title": "",
+ "res": [
+  1920,
+  1080
+ ],
+ "anchors": [
+  {
+   "n": 1,
+   "obj": "Motor_FL",
+   "xy": [
+    992.9,
+    245.3
+   ],
+   "label": "XING2 1404 motor lifted 20 mm",
+   "iface": "M2 on 9 x 9 mm (published); motor hole dia 2 mm"
+  },
+  {
+   "n": 2,
+   "obj": "Cassette_FL",
+   "xy": [
+    1090.2,
+    622.7
+   ],
+   "label": "C1 M2 holes at +/-4.5 mm (hole dia 2.2, assumed)",
+   "iface": "pattern matches published 9 x 9"
+  },
+  {
+   "n": 3,
+   "obj": "Cassette_FL",
+   "xy": [
+    988.6,
+    657.3
+   ],
+   "label": "C1 dia 14 boss, dia 7 relief bore",
+   "iface": "M2 holes notch boss edge by 0.464 mm"
+  }
+ ],
+ "lines": [
+  {
+   "a": [
+    1102.8,
+    351.7
+   ],
+   "b": [
+    1090.2,
+    622.7
+   ]
+  },
+  {
+   "a": [
+    1047.1,
+    462.4
+   ],
+   "b": [
+    1039.0,
+    734.9
+   ]
+  },
+  {
+   "a": [
+    939.1,
+    313.9
+   ],
+   "b": [
+    940.9,
+    584.2
+   ]
+  },
+  {
+   "a": [
+    876.6,
+    420.9
+   ],
+   "b": [
+    884.2,
+    692.9
+   ]
+  }
+ ],
+ "visible": [
+  "BottomPlate",
+  "Arm_FL",
+  "Cassette_FL",
+  "Motor_FL",
+  "Shaft_FL"
+ ]
+}

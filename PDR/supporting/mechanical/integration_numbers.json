@@ -1,0 +1,159 @@
+{
+ "placement_check": {
+  "arm_FL_local_motor_u_world": [
+   46.7,
+   46.7
+  ],
+  "motor_FL_link": [
+   46.7,
+   46.7
+  ],
+  "residual_mm": 0.0002
+ },
+ "cassette_bolts_on_arm_holes_mm": [
+  22.544,
+  41.544,
+  [
+   22.543773362823543,
+   41.54377336282354
+  ]
+ ],
+ "fc_posts_xy_mm": [
+  [
+   -13.0,
+   -13.0
+  ],
+  [
+   -13.0,
+   13.0
+  ],
+  [
+   13.0,
+   -13.0
+  ],
+  [
+   13.0,
+   13.0
+  ]
+ ],
+ "fc_post_pitch_x_mm": 26.0,
+ "fc_post_pitch_y_mm": 26.0,
+ "fc_pitch_published_mm": 26.0,
+ "fc_pitch_delta_mm": 0.0,
+ "fc_post_d_mm": 5.0,
+ "fc_hole_d_mm_printed_assumed": 2.2,
+ "cass_m2_pitch_x_mm": 9.0,
+ "cass_m2_pitch_published_mm": 9.0,
+ "cass_m2_delta_mm": 0.0,
+ "cass_m2_hole_d_mm_printed_assumed": 2.2,
+ "motor_hole_d_published_mm": 2.0,
+ "cass_m2_hole_centre_radius_mm": 6.364,
+ "boss_r_mm": 7.0,
+ "m2_hole_outer_reach_mm": 7.464,
+ "m2_hole_boss_breakout_mm": 0.464,
+ "m2_hole_to_bore_wall_mm": 1.764,
+ "cass_stack_at_holes_mm": 5,
+ "motor_body_d_mm": 19.9,
+ "boss_d_mm": 14.0,
+ "prop_plane_above_motor_top_mm": 1.5,
+ "shaft_tip_above_motor_top_mm": 4.0,
+ "hub_t_mm": 5.5,
+ "hub_top_minus_shaft_tip_mm_if_hub_at_prop_gap": 3.0,
+ "shaft_engagement_in_hub_mm_if_hub_at_prop_gap": 2.5,
+ "shaft_engagement_in_hub_mm_if_hub_on_bell": 4.0,
+ "m2_holes_arm_frame_uv_mm": [
+  [
+   36.544,
+   4.5
+  ],
+  [
+   27.544,
+   4.5
+  ],
+  [
+   27.544,
+   -4.5
+  ],
+  [
+   36.544,
+   -4.5
+  ]
+ ],
+ "m2_holes_all_over_solid_arm": true,
+ "arm_hole_min_dist_to_m2_hole_centre_mm": 6.727,
+ "m3_head_gap_under_motor_mm": 2.0,
+ "cass_m3_hole_centre_from_motor_axis_mm": 9.5,
+ "bore_d_mm": 7,
+ "bore_floor": "arm A1 top face (cassette bore is through; arm directly beneath)",
+ "rail_inner_gap_mm": 30.0,
+ "battery_W_mm": 28.0,
+ "rail_side_clearance_mm": 1.0,
+ "batt_clear_param_mm_per_side": 3,
+ "batt_clear_implied_rail_gap_mm": 34.0,
+ "battery_L_mm": 64.0,
+ "plate_L_mm": 64,
+ "battery_overhang_each_end_mm": 0.0,
+ "rail_L_mm": 56,
+ "bay_clear_above_battery_mm": 1.0,
+ "bay_gap_mm": 21,
+ "strap_slot_mm": [
+  3.0,
+  16.0
+ ],
+ "strap_slot_x_mm": [
+  22.0
+ ],
+ "strap_width_published_mm": 10.0,
+ "strap_slot_margin_to_width_each_side_mm": 3.0,
+ "arm_to_rail_min_plan_gap_mm_FL": 1.738,
+ "arm_post_to_rail_gap_mm": 0.713,
+ "arm_post_to_battery_gap_mm": 3.713,
+ "skid_bolt_x_mm": [
+  -14.0,
+  14.0
+ ],
+ "plate_skid_holes_xy_mm": [
+  [
+   -14.0,
+   -27.0
+  ],
+  [
+   -14.0,
+   27.0
+  ],
+  [
+   14.0,
+   -27.0
+  ],
+  [
+   14.0,
+   27.0
+  ]
+ ],
+ "skid_y_offset_mm": 27,
+ "hatch_lug_holes_top_plate_y_mm": [
+  -24.0,
+  24.0
+ ],
+ "hatch_lug_holes_hatch_y_mm": [
+  -24.0,
+  24.0
+ ],
+ "fc_placeholder_outside_hatch_cavity_plan_area_mm2": 0.1381,
+ "fc_placeholder_overlap_volume_mm3": 1.104,
+ "hatch_cavity_corner_x_plus_y_mm": 31.737,
+ "hatch_cavity_ceiling_z_mm": 24.5,
+ "fc_placeholder_top_z_mm": 24.5,
+ "fc_to_cavity_ceiling_clearance_mm": 0.0,
+ "fc_post_top_z_mm": 16.5,
+ "fc_underside_z_mm": 16.5,
+ "hatch_to_prop_plan_clearance_mm": 3.757,
+ "hatch_z_range_mm": [
+  13.5,
+  26.1
+ ],
+ "prop_plane_z_mm": 20.4,
+ "prop_plane_inside_hatch_z_range": true,
+ "prop_to_prop_adjacent_gap_mm": 16.91,
+ "prop_r_mm": 38.245
+}

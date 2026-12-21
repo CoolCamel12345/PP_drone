@@ -8,7 +8,8 @@ from eqkit import eq
 CALC = json.load(open(os.path.join(PDR, "supporting", "calculations", "propulsion_screening.json")))
 
 
-def build(deck):
+def build(deck, hooks=None):
+    hooks = hooks or {}
     bd = B.budget()
     # ------------------------------------------------------------ 20 BOM overview
     s = std(deck, "04  Components and bill of materials", "Bill of materials: 15 counted lines, nothing purchased", "mfr",
@@ -90,6 +91,9 @@ def build(deck):
             ["Protection", "-", "-", "-", "-", "-", "Capacitor supplied; no fuse specified; voltage alarm in firmware"]]
     s.table(CM, 1.3, [1.35, 1.35, 2.2, 2.1, 1.3, 1.75, 2.28], rows, size=8.8, pad=0.055, maxh=5.4)
     s.text(CM, 6.4, W - 2 * CM, 0.55, "Requirements touched: ELEC-002 (voltage limits checked on actual revisions), ELEC-004 (interface documentation), ELEC-007 (battery retention), SYS-004 and SYS-005 (arming, failsafe) to be demonstrated in props-off tests.", size=9.5, color=MUTED)
+
+    if 'after_electrical' in hooks:
+        hooks['after_electrical'](deck)
 
     # ------------------------------------------------------------ 26 control structure
     s = std(deck, "06  Flight software and control architecture", "Cascaded PID controller: implemented in MATLAB, not yet in Simulink", "sim",
@@ -230,7 +234,7 @@ def build(deck):
     s = std(deck, "08  Manufacturing and 3D printing strategy", "From concept geometry to printed parts: proposed strategy", "prop",
             "Print values are proposed starting points to be validated by coupon tests. They are not qualified settings and PLA is not claimed to be flight-qualified.")
     rows = [["Topic", "Proposed approach", "Note"],
-            ["Printed parts", "18 parts: 2 plates, 4 arms, 4 cassettes, hatch, battery tray, 2 skids, 4 struts. Prusa FDM, PLA (MECH-001)", "75 g solid upper bound; real mass from slicer"],
+            ["Printed parts", "FreeCAD master: 6 unique parts, 13 instances (2 plates, hatch, 4 arms, 4 cassettes, 2 skids). Blender layout: 18 solids, adds tray and struts. Prusa FDM, PLA (MECH-001)", "77 g solid upper bound (master); real mass from slicer. Layouts differ, slide {#layout}"],
             ["Purchased", "Motors, props, AIO, battery, strap, M2 and M3 hardware, heat-set inserts", "See BOM workbook"],
             ["Orientation", "Plates, hatch and tray flat on the bed. Arms flat with layer lines along the arm", "Thrust bending loads the weak layer interface: test edge-on arms or stiffer filament"],
             ["Walls and infill (start)", "0.2 mm layers, 3 to 4 perimeters, 30 to 40% infill", "Perimeters carry most stiffness on small parts"],
@@ -242,7 +246,7 @@ def build(deck):
 
     # ------------------------------------------------------------ 34 readiness of parts
     s = std(deck, "08  Manufacturing and 3D printing strategy", "Part readiness: nothing is release-ready; some prints can start now", "prop",
-            "Readiness is judged against open items on slide 18. 'Fit-check print' means a non-flight print to measure tolerances.")
+            "Readiness is judged against open items on slide {#geometry}. 'Fit-check print' means a non-flight print to measure tolerances.")
     rows = [["Part group", "Count", "Status", "Blocked by"],
             ["Tolerance and clamp-joint coupons", "2", cell("Can print now", GREEN), "Nothing: they exist to measure fits"],
             ["Skids and struts", "6", cell("Fit-check print", GREEN), "Strut-to-plate bolt pattern only"],
@@ -260,7 +264,7 @@ def build(deck):
         "4  Mount the AIO, solder power and motors, props off.",
         "5  Fit the battery tray and strap; weigh and find CG.",
         "6  Close the hatch; run props-off checks.",
-        dict(text="Exploded view: slide 14.", color=MUTED),
+        dict(text="Exploded view: slide {#exploded}.", color=MUTED),
     ], size=9.8, after=5)
     s.text(CM, 4.85, 8.3, 1.9, [dict(text="Not manufacturing-ready", bold=True, color=RED, size=11, after=3),
                                  dict(text="Preliminary CAD is not a release: no tolerances, fastener design or structural verification. A release needs a reconciled FreeCAD master, measured hardware, passing coupon tests and project-lead approval of the revision (MECH-007).", size=10, color=TXT)])
@@ -268,6 +272,7 @@ def build(deck):
     # ------------------------------------------------------------ 35 budget
     s = std(deck, "09  Budget and procurement", "Budget: the delivered cost is likely to exceed $300", "mfr",
             "Prices: displayed retailer prices 2026-12-20 (volatile). Shipping: BETAFPV published ($5); others estimated from policies not fully visible. Tax not estimated. See the Budget and Shipping sheets in PP_Drone_PDR_BOM.xlsx.")
+    mark(deck, s, "budget")
     s.image(os.path.join(DIA, "10_budget.png"), CM, 1.28, 8.3, 3.73, fit="contain")
     rows = [["Line", "USD"], ["Core flight and ground hardware", f"{bd['core']:.2f}"], ["Hardware, safety, consumables", f"{bd['must']:.2f}"],
             ["Shipping (estimate)", f"{bd['shipping']:.2f}"], [cell("Expected total", WHITE, True), cell(f"{bd['expected']:.2f}", WHITE, True)],
@@ -306,7 +311,7 @@ def build(deck):
     bullets(s, 7.15, 1.62, 5.55, 5.3, [
         dict(text=[dict(text="R-02 model fidelity (score 20). ", bold=True, color=RED), "The simulation mass, inertia and propulsion are not the build's. Cheap to fix; must be fixed before any tuning claim."]),
         dict(text=[dict(text="R-01, R-03, R-09 (score 15). ", bold=True, color=RED), "Printed joints, prop retention and control stability on hardware are the severity-5 risks."]),
-        dict(text=[dict(text="R-04, R-10, R-07, R-11, R-13, R-14 (score 12). ", bold=True, color=AMBER), "Thrust margin, wiring errors, vibration, print fits, budget and CAD consistency."]),
+        dict(text=[dict(text="R-04, R-07, R-10, R-11, R-13, R-14, R-17 (score 12). ", bold=True, color=AMBER), "Thrust margin, vibration, wiring errors, print fits, budget, CAD consistency and motor-screw access."]),
         dict(text=[dict(text="R-06 battery safety ", bold=True, color=AMBER), "is low likelihood but severe: controls are procedural."]),
         dict(text="Most mitigations are inexpensive tests that precede the first flight; none needs flight to close.", color=MUTED),
     ], size=10, after=7)
@@ -314,7 +319,7 @@ def build(deck):
     # ------------------------------------------------------------ 38 top risks
     s = std(deck, "10  Risks, open items and tradeoffs", "Top risks and how each will be addressed", "est",
             "Score = severity x likelihood. Gate = latest point by which the mitigation must be complete.")
-    top = sorted(RISKS, key=lambda r: -r[2] * r[3])[:10]
+    top = sorted(RISKS, key=lambda r: -r[2] * r[3])[:11]
     rows = [["ID", "Risk", "S", "L", "Score", "Mitigation", "Gate"]]
     for r in top:
         sc = r[2] * r[3]
@@ -324,6 +329,7 @@ def build(deck):
     # ------------------------------------------------------------ 39 readiness
     s = std(deck, "11  Manufacturing readiness and next steps", "Readiness assessment by area", "open",
             "Statuses are this review's assessment against the open items listed; they are not approvals.")
+    mark(deck, s, "readiness")
     rows = [["Area", "Assessment", "Status", "What is needed"],
             ["Components ready for procurement", "Motors, props, AIO, battery, charger, bag, strap: selected with known gaps", cell("Ready with conditions", AMBER), "Staged first order; measure parts on arrival"],
             ["Geometry ready for manufacturing", "None released. Coupons and skids can be printed as fit checks", cell("Not ready", RED), "Real hardware dimensions; reconciled FreeCAD master"],
@@ -348,7 +354,7 @@ def build(deck):
     ], size=10, after=7)
     panel(s, 5.05, 2.3, 4.0, 4.65, "Conditions", tcolor=AMBER)
     bullets(s, 5.19, 2.62, 3.75, 4.3, [
-        "C1  Budget decision (slide 35).",
+        "C1  Budget decision (slide {#budget}).",
         "C2  Measure AIO, battery and prop retention on arrival; update CAD before any frame print.",
         "C3  Thrust, current and temperature test on the exact pair; margin criteria defined (PERF-006).",
         "C4  Re-baseline the simulation to real mass, inertia and propulsion data.",
@@ -363,6 +369,8 @@ def build(deck):
         dict(text="Return for a Critical Design Review with bench data, a reconciled CAD master and a re-baselined simulation.", color=CYAN, after=0),
     ], size=10, after=7)
 
+    if 'appendix_first' in hooks:
+        hooks['appendix_first'](deck)
     # ================================================================ appendix
     # ------------------------------------------------------------ A1 sources
     s = std(deck, "Appendix A1", "Source register (component research, accessed 2026-12-20)", "mfr",

@@ -23,7 +23,7 @@ def build(deck):
 
     # ------------------------------------------------------------ 2 executive summary
     s = std(deck, "01  Executive summary and mission", "A first quadcopter, built to learn from: where the design stands", "mix",
-            "Mission paraphrased from MISSION.md. Requirement IDs from REQUIREMENTS.md. Status statements are drawn from the repository audit on slide 4.")
+            "Mission paraphrased from MISSION.md. Requirement IDs from REQUIREMENTS.md. Status statements are drawn from the repository audit on slide {#audit}.")
     panel(s, CM, 1.3, 6.15, 3.55, "Mission and objectives")
     bullets(s, CM + 0.15, 1.6, 5.85, 3.2, [
         dict(text=[dict(text="Mission: ", bold=True, color=WHITE), "design, build and fly a first quadcopter that hovers stably under remote pilot control, as an end-to-end exercise in rapid prototyping, additive manufacturing, electric propulsion, flight dynamics and PID control. It becomes the baseline for later multirotor and eVTOL work."]),
@@ -45,7 +45,7 @@ def build(deck):
     s.text(CM + 0.15, 5.32, W - 2 * CM - 0.3, 1.6, [
         dict(text=[dict(text="Proceed with conditions.", bold=True, color=GREEN, size=14)], after=4),
         dict(text="1  Adopt Concept B as the baseline airframe for detailed design (DD-015).", after=2),
-        dict(text="2  Release a staged first purchase of bench-characterisation hardware, within the budget decision on slide 35.", after=2),
+        dict(text="2  Release a staged first purchase of bench-characterisation hardware, within the budget decision on slide {#budget}.", after=2),
         dict(text="3  Authorise non-flight fit-check prints of the airframe parts.", after=4),
         dict(text="Not requested: flight, custom-control flight, or release of a final printed frame.", color=AMBER)], size=11)
 
@@ -75,7 +75,7 @@ def build(deck):
     ], size=10, after=4)
     panel(s, 6.75, 4.75, 6.08, 2.2, "Not requested", tcolor=RED)
     bullets(s, 6.9, 5.07, 5.8, 1.85, [
-        "Any flight, including tethered, until the staged gates on slide 39 are met.",
+        "Any flight, including tethered, until the staged gates on slide {#readiness} are met.",
         "Flight of custom control code (SW-002, SW-006): first flight uses vendor-supported firmware.",
         "Release of the printed frame for production or any claim of structural adequacy.",
     ], size=10, after=4)
@@ -83,6 +83,7 @@ def build(deck):
     # ------------------------------------------------------------ 4 audit
     s = std(deck, "01  Executive summary and mission", "Project audit: what exists, and how far it can be trusted", "ver",
             "Audit performed 2026-12-20 by inspecting repository files and re-running tests, not only reading summaries. Test counts re-run by the simulation analysis agent in a scratch copy: 24/24 unit, 55/55 scenario checks, 44/44 pilot checks.")
+    mark(deck, s, "audit")
     rows = [["Area", "Deliverables inspected", "Evidence level", "Caveat"],
             ["Requirements and plan", "MISSION, REQUIREMENTS (SYS, PERF, MECH, ELEC, SW, CST, SCH), TEST_PLAN, DESIGN_DECISIONS to DD-015", cell("VERIFIED: lead-approved baseline", GREEN), "DD-015 (Concept B) is proposed, not approved"],
             ["MATLAB 6-DOF simulation", "Plant, propulsion table, cascaded PID, 7 scenarios, interactive simulator; 24/24 tests, 55/55 scenario and 44/44 pilot checks re-run", cell("VERIFIED internally", GREEN), "Assumed plant; 350 g and a 4S/1606 table; no hardware validation"],
@@ -190,6 +191,7 @@ def build(deck):
     # ------------------------------------------------------------ 13 concept B overview
     s = std(deck, "03  Mechanical design and geometry selection", "Concept B: modular two-plate chassis with replaceable arms", "concept",
             "Parameters from the Blender concept B model (PDR/renders/B/dim_meta.json, Mechanical/comparison/metrics_concept_B.json) and CONCEPT_SPEC.md. Hardware dimensions are placeholders from BOM.md.")
+    s.chip(6.7, 0.25, "BLENDER LAYOUT (see R-14)", AMBER)
     s.image(os.path.join(REN, "B", "hero_annotated.png"), CM, 1.28, 7.6, 4.2, fit="contain", crop=(0, 34, 1920, 1080))
     rows = [["Parameter", "Value (concept geometry)"],
             ["Layout", "X quad, 4 motors, 132 mm diagonal (\u00b146.7 mm)"],
@@ -210,6 +212,8 @@ def build(deck):
     # ------------------------------------------------------------ 14 exploded
     s = std(deck, "03  Mechanical design and geometry selection", "Exploded assembly with component identification", "concept",
             "Exploded offsets are presentation offsets, not an assembly sequence. Legend source: PDR/renders/B/legend.json.")
+    s.chip(6.7, 0.25, "BLENDER LAYOUT (see R-14)", AMBER)
+    mark(deck, s, "exploded")
     s.image(os.path.join(REN, "B", "exploded_annotated.png"), CM, 1.25, 8.75, 5.7, fit="contain", crop=(0, 34, 1920, 1080))
     leg = json.load(open(os.path.join(REN, "B", "legend.json")))
     rows = [["#", "Part", "Source"]]
@@ -237,6 +241,7 @@ def build(deck):
     # ------------------------------------------------------------ 16 dimensions
     s = std(deck, "03  Mechanical design and geometry selection", "Dimensioned views: only dimensions that are exact in the geometry", "concept",
             "Dimension lines were generated from the Blender camera projection (PDR/renders/B/dim_meta.json). Span includes the placeholder prop mesh (76.66 mm swept disc).")
+    s.chip(6.7, 0.25, "BLENDER LAYOUT (see R-14)", AMBER)
     s.image(os.path.join(REN, "B", "dim_top.png"), CM, 1.25, 6.1, 3.43, fit="contain")
     s.image(os.path.join(REN, "B", "dim_side.png"), 6.73, 1.25, 6.1, 3.43, fit="contain")
     rows = [["Dimension", "Value", "Basis", "Dimension", "Value", "Basis"],
@@ -244,12 +249,13 @@ def build(deck):
             ["Prop swept disc", "76.7 mm", "Placeholder prop (nominal 76.5)", "Arm gap between plates", "6.0 mm", "Model"],
             ["Overall span, X and Y", "170.0 mm", "Motor offset + tip radius", "Overall height", "70.9 mm", "Model"]]
     s.table(CM, 4.85, [2.1, 1.0, 2.25, 2.1, 1.1, 1.78], rows, size=9, pad=0.05)
-    s.text(CM, 6.35, W - 2 * CM, 0.6, "Not a released drawing. Hardware envelopes are candidates from BOM.md; fastener lengths, tolerances and the AIO outline are open. Blender and FreeCAD layouts differ in detail (slide 19).", size=9.5, color=AMBER)
+    s.text(CM, 6.35, W - 2 * CM, 0.6, "Not a released drawing. Hardware envelopes are candidates from BOM.md; fastener lengths, tolerances and the AIO outline are open. Blender and FreeCAD layouts differ in detail (slide {#cad}).", size=9.5, color=AMBER)
 
     # ------------------------------------------------------------ 17 CG / mass
     cg = json.load(open(os.path.join(PDR, "supporting", "calculations", "cg_inertia_concept_B.json")))
     s = std(deck, "03  Mechanical design and geometry selection", "Centre of gravity, mass and inertia: preliminary estimate", "est",
             "Method: exact mesh volume and second moments for printed parts, point masses for placeholder hardware (PDR/supporting/calculations/cg_inertia_concept_B.md). Effective-fill factors are assumptions; no slicer data.")
+    s.chip(6.7, 0.25, "BLENDER LAYOUT (see R-14)", AMBER)
     s.image(os.path.join(REN, "B", "component_id.png"), CM, 1.25, 7.3, 4.1, fit="contain", crop=(0, 34, 1920, 1080))
     rows = [["Scenario", "Total mass", "CG x, z [mm]", "Ixx / Iyy / Izz [g mm\u00b2]"],
             ["25% effective fill", "142.5 g", "-0.5, -3.5", "137k / 139k / 204k"],
@@ -268,6 +274,7 @@ def build(deck):
     # ------------------------------------------------------------ 18 geometry table
     s = std(deck, "03  Mechanical design and geometry selection", "Geometry decisions, rationale and open items", "concept",
             "Rationale lines are design intent. Open items are the work needed before a CAD freeze (MECH-007).")
+    mark(deck, s, "geometry")
     rows = [["Topic", "Selected geometry (Concept B)", "Why", "Open"],
             ["Motor arrangement", "X quad, \u00b146.7 mm, 132 mm diagonal; CW/CCW pairs", "Matches simulation motor order FL, FR, RR, RL", "Confirm board motor numbering and spin directions"],
             ["Arm geometry", "12 x 6 mm straight arm, clamped between plates, triangular lightening cut-outs", "Replaceable; flat print; simple section", "Section stiffness, creep and crush not analysed"],
@@ -282,6 +289,7 @@ def build(deck):
     # ------------------------------------------------------------ 19 CAD status
     s = std(deck, "03  Mechanical design and geometry selection", "CAD status: editable parametric models exist; one master is still needed", "concept",
             "FreeCAD masters re-opened in a fresh process and checked (counts below). Blender and FreeCAD concept B models follow the same architecture but differ in layout details (comparison section 4).")
+    mark(deck, s, "cad")
     s.image(os.path.join(REN, "B", "freecad_master.png"), CM, 1.28, 6.1, 3.43, fit="contain", crop=(0, 34, 1920, 1080))
     rows = [["FreeCAD concept B master", "Result"],
             ["Objects / valid bodies", "173 objects, 10 of 10 bodies valid"],

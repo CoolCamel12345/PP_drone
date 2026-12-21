@@ -1,0 +1,66 @@
+{
+ "view": "01_motor_prop_cassette",
+ "cam_loc": [
+  194.5484161376953,
+  -10.795143127441406,
+  55.93955993652344
+ ],
+ "title": "",
+ "res": [
+  1920,
+  1080
+ ],
+ "anchors": [
+  {
+   "n": 1,
+   "obj": "Motor_FL",
+   "xy": [
+    1016.1,
+    412.2
+   ],
+   "label": "XING2 1404 motor (envelope dia 19.9 x 18.4)",
+   "iface": "seated on cassette boss"
+  },
+  {
+   "n": 2,
+   "obj": "Hub_FL",
+   "xy": [
+    1017.4,
+    197.8
+   ],
+   "label": "Gemfan 3016 prop (swept disc dia 76.49; hub dia is illustrative)",
+   "iface": "bore 1.5 on shaft; retention not published"
+  },
+  {
+   "n": 3,
+   "obj": "Cassette_FL",
+   "xy": [
+    968.3,
+    630.8
+   ],
+   "label": "MotorCassette C1 (printed)",
+   "iface": "dia 14 boss; M2 9 x 9 mm pattern under motor"
+  },
+  {
+   "n": 4,
+   "obj": "Arm_FL",
+   "xy": [
+    1072.2,
+    680.3
+   ],
+   "label": "Arm A1 (printed)",
+   "iface": "C1 bolted by 2x M3 at 19 mm pitch"
+  }
+ ],
+ "lines": [],
+ "visible": [
+  "BottomPlate",
+  "TopPlate",
+  "Arm_FL",
+  "Cassette_FL",
+  "Motor_FL",
+  "Shaft_FL",
+  "Prop_FL",
+  "Hub_FL"
+ ]
+}

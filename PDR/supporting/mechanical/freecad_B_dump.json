@@ -1,0 +1,3094 @@
+{
+ "params": [
+  {
+   "A": "alias",
+   "B": "value",
+   "C": "unit",
+   "D": "status / comment"
+  },
+  {
+   "A": "prop_d",
+   "B": 76.5,
+   "C": "mm",
+   "D": "CANDIDATE datasheet: Gemfan 3016 swept disc (BOM.md); verify"
+  },
+  {
+   "A": "prop_hub_t",
+   "B": 5.5,
+   "C": "mm",
+   "D": "CANDIDATE datasheet hub thickness"
+  },
+  {
+   "A": "prop_t",
+   "B": 1,
+   "C": "mm",
+   "D": "ASSUMPTION: thin envelope disc used for clearance checks"
+  },
+  {
+   "A": "prop_gap",
+   "B": 1.5,
+   "C": "mm",
+   "D": "ASSUMPTION: prop-plane offset above motor top (shaft/nut stack-up unverified)"
+  },
+  {
+   "A": "motor_d",
+   "B": 19.9,
+   "C": "mm",
+   "D": "CANDIDATE: XING2 1404 body diameter; verify"
+  },
+  {
+   "A": "motor_h",
+   "B": 18.4,
+   "C": "mm",
+   "D": "CANDIDATE: motor body height; verify"
+  },
+  {
+   "A": "motor_pattern",
+   "B": 9,
+   "C": "mm",
+   "D": "PLACEHOLDER: 9x9 4-hole pattern; verify"
+  },
+  {
+   "A": "m2_clear_d",
+   "B": 2.2,
+   "C": "mm",
+   "D": "ASSUMPTION: M2 clearance hole"
+  },
+  {
+   "A": "m3_clear_d",
+   "B": 3.4,
+   "C": "mm",
+   "D": "ASSUMPTION: M3 clearance hole"
+  },
+  {
+   "A": "fc_pattern",
+   "B": 26,
+   "C": "mm",
+   "D": "PLACEHOLDER: 26x26 hole pattern; verify"
+  },
+  {
+   "A": "fc_outline",
+   "B": 32,
+   "C": "mm",
+   "D": "PLACEHOLDER: FC board outline not published"
+  },
+  {
+   "A": "fc_stack_h",
+   "B": 8,
+   "C": "mm",
+   "D": "PLACEHOLDER: stack height not published"
+  },
+  {
+   "A": "battery_L",
+   "B": 64,
+   "C": "mm",
+   "D": "CANDIDATE seller data; verify delivered pack"
+  },
+  {
+   "A": "battery_W",
+   "B": 28,
+   "C": "mm",
+   "D": "CANDIDATE seller data"
+  },
+  {
+   "A": "battery_H",
+   "B": 20,
+   "C": "mm",
+   "D": "CANDIDATE seller data"
+  },
+  {
+   "A": "batt_clear",
+   "B": 3,
+   "C": "mm",
+   "D": "PLACEHOLDER clearance per side"
+  },
+  {
+   "A": "min_wall",
+   "B": 1.2,
+   "C": "mm",
+   "D": "ASSUMPTION: FDM minimum wall"
+  },
+  {
+   "A": "motor_xy",
+   "B": 46.7,
+   "C": "mm",
+   "D": "SPEC: motor |x|=|y| (132 mm diagonal)"
+  },
+  {
+   "A": "motor_r",
+   "B": 66.04377336282354,
+   "C": "mm",
+   "D": "derived: motor radius from body centre"
+  },
+  {
+   "A": "plate_t",
+   "B": 3,
+   "C": "mm",
+   "D": "SPEC: plate thickness"
+  },
+  {
+   "A": "plate_L",
+   "B": 64,
+   "C": "mm",
+   "D": "SPEC: plate length (= battery_L, battery slides through open ends)"
+  },
+  {
+   "A": "plate_W",
+   "B": 64,
+   "C": "mm",
+   "D": "DEVIATION from spec 46: widened so arm clamp posts clear battery bay"
+  },
+  {
+   "A": "plate_chamf",
+   "B": 3,
+   "C": "mm",
+   "D": "style chamfer on plate corners"
+  },
+  {
+   "A": "bay_gap",
+   "B": 21,
+   "C": "mm",
+   "D": "ASSUMPTION: plate spacing = battery_H + 1 mm (spec 20 mm)"
+  },
+  {
+   "A": "clamp_r",
+   "B": 34,
+   "C": "mm",
+   "D": "arm clamp-centre radius from body centre (arm local origin)"
+  },
+  {
+   "A": "post_sp",
+   "B": 8,
+   "C": "mm",
+   "D": "arm clamp post spacing along arm"
+  },
+  {
+   "A": "post_d",
+   "B": 7,
+   "C": "mm",
+   "D": "arm clamp post / plate standoff diameter (M3 bolt)"
+  },
+  {
+   "A": "arm_w",
+   "B": 12,
+   "C": "mm",
+   "D": "SPEC: arm width"
+  },
+  {
+   "A": "arm_t",
+   "B": 6,
+   "C": "mm",
+   "D": "SPEC: arm thickness"
+  },
+  {
+   "A": "arm_u0",
+   "B": -4,
+   "C": "mm",
+   "D": "arm root start along arm axis"
+  },
+  {
+   "A": "arm_u1",
+   "B": -1,
+   "C": "mm",
+   "D": "arm full-width start"
+  },
+  {
+   "A": "motor_u",
+   "B": 32.04377336282354,
+   "C": "mm",
+   "D": "motor axis position along arm from clamp origin"
+  },
+  {
+   "A": "arm_tip_chamf",
+   "B": 4,
+   "C": "mm"
+  },
+  {
+   "A": "cass_L",
+   "B": 26,
+   "C": "mm",
+   "D": "motor cassette length along arm"
+  },
+  {
+   "A": "cass_W",
+   "B": 16,
+   "C": "mm",
+   "D": "motor cassette width"
+  },
+  {
+   "A": "cass_t",
+   "B": 3,
+   "C": "mm",
+   "D": "cassette base thickness"
+  },
+  {
+   "A": "cass_bolt_sp",
+   "B": 19,
+   "C": "mm",
+   "D": "cassette-to-arm M3 bolt spacing"
+  },
+  {
+   "A": "arm_u_end",
+   "B": 46.04377336282354,
+   "C": "mm",
+   "D": "arm tip"
+  },
+  {
+   "A": "boss_d",
+   "B": 14,
+   "C": "mm",
+   "D": "motor seat boss diameter"
+  },
+  {
+   "A": "boss_h",
+   "B": 2,
+   "C": "mm",
+   "D": "motor seat boss height"
+  },
+  {
+   "A": "bore_d",
+   "B": 7,
+   "C": "mm",
+   "D": "motor shaft/bell relief bore (PLACEHOLDER)"
+  },
+  {
+   "A": "slot_w",
+   "B": 4,
+   "C": "mm",
+   "D": "arm lightening slot width"
+  },
+  {
+   "A": "rail_w",
+   "B": 2,
+   "C": "mm",
+   "D": "battery cradle rail width"
+  },
+  {
+   "A": "rail_h",
+   "B": 4,
+   "C": "mm",
+   "D": "battery cradle rail height"
+  },
+  {
+   "A": "rail_L",
+   "B": 56,
+   "C": "mm"
+  },
+  {
+   "A": "strap_x",
+   "B": 22,
+   "C": "mm",
+   "D": "battery strap slot x position"
+  },
+  {
+   "A": "strap_L",
+   "B": 16,
+   "C": "mm"
+  },
+  {
+   "A": "strap_w",
+   "B": 3,
+   "C": "mm"
+  },
+  {
+   "A": "fc_post_h",
+   "B": 3,
+   "C": "mm",
+   "D": "FC standoff height"
+  },
+  {
+   "A": "fc_post_d",
+   "B": 5,
+   "C": "mm"
+  },
+  {
+   "A": "hatch_half",
+   "B": 18,
+   "C": "mm",
+   "D": "hatch octagon half-width"
+  },
+  {
+   "A": "hatch_L",
+   "B": 34,
+   "C": "mm",
+   "D": "hatch octagon diagonal line |x|+|y|"
+  },
+  {
+   "A": "hatch_wall",
+   "B": 1.6,
+   "C": "mm"
+  },
+  {
+   "A": "hatch_h",
+   "B": 12.6,
+   "C": "mm",
+   "D": "hatch height"
+  },
+  {
+   "A": "hatch_ear_t",
+   "B": 3,
+   "C": "mm"
+  },
+  {
+   "A": "hatch_lug_y",
+   "B": 24,
+   "C": "mm",
+   "D": "hatch M3 lug y position"
+  },
+  {
+   "A": "skid_L",
+   "B": 96,
+   "C": "mm",
+   "D": "bolt-on skid length"
+  },
+  {
+   "A": "skid_t",
+   "B": 5,
+   "C": "mm"
+  },
+  {
+   "A": "skid_H",
+   "B": 22,
+   "C": "mm",
+   "D": "skid overall height"
+  },
+  {
+   "A": "skid_w",
+   "B": 8,
+   "C": "mm",
+   "D": "skid width (Y)"
+  },
+  {
+   "A": "skid_up_x",
+   "B": 14,
+   "C": "mm",
+   "D": "skid upright x position"
+  },
+  {
+   "A": "skid_up_w",
+   "B": 10,
+   "C": "mm"
+  },
+  {
+   "A": "skid_y",
+   "B": 27,
+   "C": "mm",
+   "D": "skid y offset from centreline"
+  },
+  {
+   "A": "z_bplate",
+   "B": -13.5,
+   "C": "mm",
+   "D": "global z: bottom plate underside"
+  },
+  {
+   "A": "z_arm",
+   "B": -10.5,
+   "C": "mm",
+   "D": "global z: arm underside"
+  },
+  {
+   "A": "z_cass",
+   "B": -4.5,
+   "C": "mm"
+  },
+  {
+   "A": "z_motor",
+   "B": 0.5,
+   "C": "mm"
+  },
+  {
+   "A": "z_prop",
+   "B": 20.4,
+   "C": "mm",
+   "D": "prop disc plane"
+  },
+  {
+   "A": "z_tplate",
+   "B": 10.5,
+   "C": "mm"
+  },
+  {
+   "A": "z_fc",
+   "B": 16.5,
+   "C": "mm"
+  },
+  {
+   "A": "z_skid",
+   "B": -35.5,
+   "C": "mm"
+  }
+ ],
+ "bodies": {
+  "BottomPlate": {
+   "label": "BottomPlate",
+   "volume_mm3": 12515.14870032051,
+   "bbox": [
+    -32.0,
+    -32.0,
+    0.0,
+    32.0,
+    32.0,
+    7.0
+   ]
+  },
+  "TopPlate": {
+   "label": "TopPlate",
+   "volume_mm3": 11818.011515292746,
+   "bbox": [
+    -32.0,
+    -32.0,
+    0.0,
+    32.0,
+    32.0,
+    6.0
+   ]
+  },
+  "Hatch": {
+   "label": "Hatch",
+   "volume_mm3": 4840.611755112061,
+   "bbox": [
+    -18.0,
+    -29.0,
+    0.0,
+    18.0,
+    29.0,
+    12.6
+   ]
+  },
+  "Arm": {
+   "label": "Arm",
+   "volume_mm3": 4059.6512201535647,
+   "bbox": [
+    -7.5,
+    -6.0,
+    -7.105427357601002e-15,
+    46.04377336282354,
+    6.000000000000001,
+    21.0
+   ]
+  },
+  "Cassette": {
+   "label": "MotorCassette",
+   "volume_mm3": 1214.7411680712546,
+   "bbox": [
+    -13.0,
+    -8.0,
+    0.0,
+    13.0,
+    8.0,
+    5.0
+   ]
+  },
+  "Skid": {
+   "label": "Skid",
+   "volume_mm3": 6000.515078169523,
+   "bbox": [
+    -48.0,
+    -4.000000000000003,
+    -1.841988458119408e-15,
+    48.0,
+    4.000000000000005,
+    22.000000000000007
+   ]
+  },
+  "PropDisc": {
+   "label": "PROPDISC_template",
+   "volume_mm3": 4596.346401742718,
+   "bbox": [
+    -38.25,
+    -38.25,
+    0.0,
+    38.25,
+    38.25,
+    1.0
+   ]
+  },
+  "Motor": {
+   "label": "PLACEHOLDER_Motor",
+   "volume_mm3": 5722.869691041231,
+   "bbox": [
+    -9.95,
+    -9.95,
+    0.0,
+    9.95,
+    9.95,
+    18.4
+   ]
+  },
+  "Battery": {
+   "label": "PLACEHOLDER_Battery",
+   "volume_mm3": 35840.0,
+   "bbox": [
+    -32.0,
+    -14.0,
+    0.0,
+    32.0,
+    14.0,
+    20.0
+   ]
+  },
+  "FCStack": {
+   "label": "PLACEHOLDER_FC_Stack",
+   "volume_mm3": 8070.357532453001,
+   "bbox": [
+    -16.0,
+    -16.0,
+    0.0,
+    16.0,
+    16.0,
+    8.0
+   ]
+  }
+ },
+ "links": [
+  {
+   "name": "L_BottomPlate",
+   "label": "BottomPlate_inst",
+   "target": "BottomPlate",
+   "pos": [
+    0.0,
+    0.0,
+    -13.5
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_TopPlate",
+   "label": "TopPlate_inst",
+   "target": "TopPlate",
+   "pos": [
+    0.0,
+    0.0,
+    10.5
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_Hatch",
+   "label": "Hatch_inst",
+   "target": "Hatch",
+   "pos": [
+    0.0,
+    0.0,
+    13.5
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_Skid_L",
+   "label": "Skid_L",
+   "target": "Skid",
+   "pos": [
+    0.0,
+    27.0,
+    -35.5
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_Skid_R",
+   "label": "Skid_R",
+   "target": "Skid",
+   "pos": [
+    0.0,
+    -27.0,
+    -35.5
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_Arm_FL",
+   "label": "Arm_FL",
+   "target": "Arm",
+   "pos": [
+    24.04174,
+    24.04174,
+    -10.5
+   ],
+   "rot_deg": [
+    45.00000000000001,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_MotorCassette_FL",
+   "label": "MotorCassette_FL",
+   "target": "Cassette",
+   "pos": [
+    46.7,
+    46.7,
+    -4.5
+   ],
+   "rot_deg": [
+    45.00000000000001,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_PLACEHOLDER_Motor_FL",
+   "label": "PLACEHOLDER_Motor_FL",
+   "target": "Motor",
+   "pos": [
+    46.7,
+    46.7,
+    0.5
+   ],
+   "rot_deg": [
+    45.00000000000001,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_PROPDISC_FL",
+   "label": "PROPDISC_FL",
+   "target": "PropDisc",
+   "pos": [
+    46.7,
+    46.7,
+    20.4
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_Arm_FR",
+   "label": "Arm_FR",
+   "target": "Arm",
+   "pos": [
+    24.04174,
+    -24.04174,
+    -10.5
+   ],
+   "rot_deg": [
+    -45.000000000000014,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_MotorCassette_FR",
+   "label": "MotorCassette_FR",
+   "target": "Cassette",
+   "pos": [
+    46.7,
+    -46.7,
+    -4.5
+   ],
+   "rot_deg": [
+    -45.000000000000014,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_PLACEHOLDER_Motor_FR",
+   "label": "PLACEHOLDER_Motor_FR",
+   "target": "Motor",
+   "pos": [
+    46.7,
+    -46.7,
+    0.5
+   ],
+   "rot_deg": [
+    -45.000000000000014,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_PROPDISC_FR",
+   "label": "PROPDISC_FR",
+   "target": "PropDisc",
+   "pos": [
+    46.7,
+    -46.7,
+    20.4
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_Arm_RR",
+   "label": "Arm_RR",
+   "target": "Arm",
+   "pos": [
+    -24.04174,
+    -24.04174,
+    -10.5
+   ],
+   "rot_deg": [
+    -135.0,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_MotorCassette_RR",
+   "label": "MotorCassette_RR",
+   "target": "Cassette",
+   "pos": [
+    -46.7,
+    -46.7,
+    -4.5
+   ],
+   "rot_deg": [
+    -135.0,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_PLACEHOLDER_Motor_RR",
+   "label": "PLACEHOLDER_Motor_RR",
+   "target": "Motor",
+   "pos": [
+    -46.7,
+    -46.7,
+    0.5
+   ],
+   "rot_deg": [
+    -135.0,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_PROPDISC_RR",
+   "label": "PROPDISC_RR",
+   "target": "PropDisc",
+   "pos": [
+    -46.7,
+    -46.7,
+    20.4
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_Arm_RL",
+   "label": "Arm_RL",
+   "target": "Arm",
+   "pos": [
+    -24.04174,
+    24.04174,
+    -10.5
+   ],
+   "rot_deg": [
+    135.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_MotorCassette_RL",
+   "label": "MotorCassette_RL",
+   "target": "Cassette",
+   "pos": [
+    -46.7,
+    46.7,
+    -4.5
+   ],
+   "rot_deg": [
+    135.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_PLACEHOLDER_Motor_RL",
+   "label": "PLACEHOLDER_Motor_RL",
+   "target": "Motor",
+   "pos": [
+    -46.7,
+    46.7,
+    0.5
+   ],
+   "rot_deg": [
+    135.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_PROPDISC_RL",
+   "label": "PROPDISC_RL",
+   "target": "PropDisc",
+   "pos": [
+    -46.7,
+    46.7,
+    20.4
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_PLACEHOLDER_Battery",
+   "label": "PLACEHOLDER_Battery_inst",
+   "target": "Battery",
+   "pos": [
+    0.0,
+    0.0,
+    -10.5
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "L_PLACEHOLDER_FC_Stack",
+   "label": "PLACEHOLDER_FC_Stack_inst",
+   "target": "FCStack",
+   "pos": [
+    0.0,
+    0.0,
+    16.5
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "sketches": {},
+ "features": {
+  "BottomPlate": [
+   {
+    "name": "Sk_plan",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_plan",
+    "geo": [
+     {
+      "t": "line",
+      "p1": [
+       32.0,
+       -29.0
+      ],
+      "p2": [
+       32.0,
+       29.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       32.0,
+       29.0
+      ],
+      "p2": [
+       29.0,
+       32.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       29.0,
+       32.0
+      ],
+      "p2": [
+       -29.0,
+       32.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -29.0,
+       32.0
+      ],
+      "p2": [
+       -32.0,
+       29.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -32.0,
+       29.0
+      ],
+      "p2": [
+       -32.0,
+       -29.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -32.0,
+       -29.0
+      ],
+      "p2": [
+       -29.0,
+       -32.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -29.0,
+       -32.0
+      ],
+      "p2": [
+       29.0,
+       -32.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       29.0,
+       -32.0
+      ],
+      "p2": [
+       32.0,
+       -29.0
+      ]
+     },
+     {
+      "t": "circle",
+      "c": [
+       21.2133,
+       21.2133
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       26.87018,
+       26.87018
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       21.2133,
+       -21.2133
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       26.87018,
+       -26.87018
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       -21.2133,
+       21.2133
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       -26.87018,
+       26.87018
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       -21.2133,
+       -21.2133
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       -26.87018,
+       -26.87018
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       14.0,
+       27.0
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       -14.0,
+       27.0
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       14.0,
+       -27.0
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       -14.0,
+       -27.0
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "line",
+      "p1": [
+       20.5,
+       -8.0
+      ],
+      "p2": [
+       23.5,
+       -8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       23.5,
+       -8.0
+      ],
+      "p2": [
+       23.5,
+       8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       23.5,
+       8.0
+      ],
+      "p2": [
+       20.5,
+       8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       20.5,
+       8.0
+      ],
+      "p2": [
+       20.5,
+       -8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -23.5,
+       -8.0
+      ],
+      "p2": [
+       -20.5,
+       -8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -20.5,
+       -8.0
+      ],
+      "p2": [
+       -20.5,
+       8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -20.5,
+       8.0
+      ],
+      "p2": [
+       -23.5,
+       8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -23.5,
+       8.0
+      ],
+      "p2": [
+       -23.5,
+       -8.0
+      ]
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pad_plate",
+    "type": "PartDesign::Pad",
+    "label": "Pad_plate",
+    "Length": "3.0 mm",
+    "Length2": "10.0 mm",
+    "Type": "Length"
+   },
+   {
+    "name": "Sk_rails",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_rails",
+    "geo": [
+     {
+      "t": "line",
+      "p1": [
+       -28.0,
+       15.0
+      ],
+      "p2": [
+       28.0,
+       15.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       28.0,
+       15.0
+      ],
+      "p2": [
+       28.0,
+       17.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       28.0,
+       17.0
+      ],
+      "p2": [
+       -28.0,
+       17.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -28.0,
+       17.0
+      ],
+      "p2": [
+       -28.0,
+       15.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -28.0,
+       -17.0
+      ],
+      "p2": [
+       28.0,
+       -17.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       28.0,
+       -17.0
+      ],
+      "p2": [
+       28.0,
+       -15.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       28.0,
+       -15.0
+      ],
+      "p2": [
+       -28.0,
+       -15.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -28.0,
+       -15.0
+      ],
+      "p2": [
+       -28.0,
+       -17.0
+      ]
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     3.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pad_rails",
+    "type": "PartDesign::Pad",
+    "label": "Pad_rails",
+    "Length": "4.0 mm",
+    "Length2": "10.0 mm",
+    "Type": "Length"
+   }
+  ],
+  "TopPlate": [
+   {
+    "name": "Sk_plan001",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_plan001",
+    "geo": [
+     {
+      "t": "line",
+      "p1": [
+       32.0,
+       -29.0
+      ],
+      "p2": [
+       32.0,
+       29.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       32.0,
+       29.0
+      ],
+      "p2": [
+       29.0,
+       32.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       29.0,
+       32.0
+      ],
+      "p2": [
+       -29.0,
+       32.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -29.0,
+       32.0
+      ],
+      "p2": [
+       -32.0,
+       29.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -32.0,
+       29.0
+      ],
+      "p2": [
+       -32.0,
+       -29.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -32.0,
+       -29.0
+      ],
+      "p2": [
+       -29.0,
+       -32.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -29.0,
+       -32.0
+      ],
+      "p2": [
+       29.0,
+       -32.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       29.0,
+       -32.0
+      ],
+      "p2": [
+       32.0,
+       -29.0
+      ]
+     },
+     {
+      "t": "circle",
+      "c": [
+       21.2133,
+       21.2133
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       26.87018,
+       26.87018
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       21.2133,
+       -21.2133
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       26.87018,
+       -26.87018
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       -21.2133,
+       21.2133
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       -26.87018,
+       26.87018
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       -21.2133,
+       -21.2133
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       -26.87018,
+       -26.87018
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       0.0,
+       24.0
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       0.0,
+       -24.0
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "line",
+      "p1": [
+       20.5,
+       -8.0
+      ],
+      "p2": [
+       23.5,
+       -8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       23.5,
+       -8.0
+      ],
+      "p2": [
+       23.5,
+       8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       23.5,
+       8.0
+      ],
+      "p2": [
+       20.5,
+       8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       20.5,
+       8.0
+      ],
+      "p2": [
+       20.5,
+       -8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -23.5,
+       -8.0
+      ],
+      "p2": [
+       -20.5,
+       -8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -20.5,
+       -8.0
+      ],
+      "p2": [
+       -20.5,
+       8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -20.5,
+       8.0
+      ],
+      "p2": [
+       -23.5,
+       8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -23.5,
+       8.0
+      ],
+      "p2": [
+       -23.5,
+       -8.0
+      ]
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pad_plate001",
+    "type": "PartDesign::Pad",
+    "label": "Pad_plate001",
+    "Length": "3.0 mm",
+    "Length2": "10.0 mm",
+    "Type": "Length"
+   },
+   {
+    "name": "Sk_fcposts",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_fcposts",
+    "geo": [
+     {
+      "t": "circle",
+      "c": [
+       13.0,
+       13.0
+      ],
+      "r": 2.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       -13.0,
+       13.0
+      ],
+      "r": 2.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       -13.0,
+       -13.0
+      ],
+      "r": 2.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       13.0,
+       -13.0
+      ],
+      "r": 2.5
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     3.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pad_fcposts",
+    "type": "PartDesign::Pad",
+    "label": "Pad_fcposts",
+    "Length": "3.0 mm",
+    "Length2": "10.0 mm",
+    "Type": "Length"
+   },
+   {
+    "name": "Sk_fcholes",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_fcholes",
+    "geo": [
+     {
+      "t": "circle",
+      "c": [
+       13.0,
+       13.0
+      ],
+      "r": 1.1
+     },
+     {
+      "t": "circle",
+      "c": [
+       -13.0,
+       13.0
+      ],
+      "r": 1.1
+     },
+     {
+      "t": "circle",
+      "c": [
+       -13.0,
+       -13.0
+      ],
+      "r": 1.1
+     },
+     {
+      "t": "circle",
+      "c": [
+       13.0,
+       -13.0
+      ],
+      "r": 1.1
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     6.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pocket_fcholes",
+    "type": "PartDesign::Pocket",
+    "label": "Pocket_fcholes",
+    "Length": "6.0 mm",
+    "Length2": "5.0 mm",
+    "Type": "Length"
+   }
+  ],
+  "Hatch": [
+   {
+    "name": "Sk_outer",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_outer",
+    "geo": [
+     {
+      "t": "line",
+      "p1": [
+       18.0,
+       -16.0
+      ],
+      "p2": [
+       18.0,
+       16.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       18.0,
+       16.0
+      ],
+      "p2": [
+       16.0,
+       18.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       16.0,
+       18.0
+      ],
+      "p2": [
+       -16.0,
+       18.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -16.0,
+       18.0
+      ],
+      "p2": [
+       -18.0,
+       16.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -18.0,
+       16.0
+      ],
+      "p2": [
+       -18.0,
+       -16.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -18.0,
+       -16.0
+      ],
+      "p2": [
+       -16.0,
+       -18.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -16.0,
+       -18.0
+      ],
+      "p2": [
+       16.0,
+       -18.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       16.0,
+       -18.0
+      ],
+      "p2": [
+       18.0,
+       -16.0
+      ]
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pad_shell",
+    "type": "PartDesign::Pad",
+    "label": "Pad_shell",
+    "Length": "12.6 mm",
+    "Length2": "10.0 mm",
+    "Type": "Length"
+   },
+   {
+    "name": "Sk_cavity",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_cavity",
+    "geo": [
+     {
+      "t": "line",
+      "p1": [
+       16.4,
+       -15.337264000000001
+      ],
+      "p2": [
+       16.4,
+       15.337264000000001
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       16.4,
+       15.337264000000001
+      ],
+      "p2": [
+       15.337264000000001,
+       16.4
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       15.337264000000001,
+       16.4
+      ],
+      "p2": [
+       -15.337264000000001,
+       16.4
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -15.337264000000001,
+       16.4
+      ],
+      "p2": [
+       -16.4,
+       15.337264000000001
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -16.4,
+       15.337264000000001
+      ],
+      "p2": [
+       -16.4,
+       -15.337264000000001
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -16.4,
+       -15.337264000000001
+      ],
+      "p2": [
+       -15.337264000000001,
+       -16.4
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -15.337264000000001,
+       -16.4
+      ],
+      "p2": [
+       15.337264000000001,
+       -16.4
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       15.337264000000001,
+       -16.4
+      ],
+      "p2": [
+       16.4,
+       -15.337264000000001
+      ]
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pocket_cavity",
+    "type": "PartDesign::Pocket",
+    "label": "Pocket_cavity",
+    "Length": "11.0 mm",
+    "Length2": "5.0 mm",
+    "Type": "Length"
+   },
+   {
+    "name": "Sk_ears",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_ears",
+    "geo": [
+     {
+      "t": "line",
+      "p1": [
+       -5.0,
+       17.0
+      ],
+      "p2": [
+       5.0,
+       17.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       5.0,
+       17.0
+      ],
+      "p2": [
+       5.0,
+       29.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       5.0,
+       29.0
+      ],
+      "p2": [
+       -5.0,
+       29.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -5.0,
+       29.0
+      ],
+      "p2": [
+       -5.0,
+       17.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -5.0,
+       -29.0
+      ],
+      "p2": [
+       5.0,
+       -29.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       5.0,
+       -29.0
+      ],
+      "p2": [
+       5.0,
+       -17.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       5.0,
+       -17.0
+      ],
+      "p2": [
+       -5.0,
+       -17.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -5.0,
+       -17.0
+      ],
+      "p2": [
+       -5.0,
+       -29.0
+      ]
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pad_ears",
+    "type": "PartDesign::Pad",
+    "label": "Pad_ears",
+    "Length": "3.0 mm",
+    "Length2": "10.0 mm",
+    "Type": "Length"
+   },
+   {
+    "name": "Sk_earholes",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_earholes",
+    "geo": [
+     {
+      "t": "circle",
+      "c": [
+       0.0,
+       24.0
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       0.0,
+       -24.0
+      ],
+      "r": 1.7
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     3.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pocket_earholes",
+    "type": "PartDesign::Pocket",
+    "label": "Pocket_earholes",
+    "Length": "3.0 mm",
+    "Length2": "5.0 mm",
+    "Type": "Length"
+   },
+   {
+    "name": "Sk_vents",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_vents",
+    "geo": [
+     {
+      "t": "line",
+      "p1": [
+       -8.2,
+       -8.0
+      ],
+      "p2": [
+       -5.799999999999999,
+       -8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -5.799999999999999,
+       -8.0
+      ],
+      "p2": [
+       -5.799999999999999,
+       8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -5.799999999999999,
+       8.0
+      ],
+      "p2": [
+       -8.2,
+       8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -8.2,
+       8.0
+      ],
+      "p2": [
+       -8.2,
+       -8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -1.2,
+       -8.0
+      ],
+      "p2": [
+       1.2,
+       -8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       1.2,
+       -8.0
+      ],
+      "p2": [
+       1.2,
+       8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       1.2,
+       8.0
+      ],
+      "p2": [
+       -1.2,
+       8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -1.2,
+       8.0
+      ],
+      "p2": [
+       -1.2,
+       -8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       5.8,
+       -8.0
+      ],
+      "p2": [
+       8.2,
+       -8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       8.2,
+       -8.0
+      ],
+      "p2": [
+       8.2,
+       8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       8.2,
+       8.0
+      ],
+      "p2": [
+       5.8,
+       8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       5.8,
+       8.0
+      ],
+      "p2": [
+       5.8,
+       -8.0
+      ]
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     12.6
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pocket_vents",
+    "type": "PartDesign::Pocket",
+    "label": "Pocket_vents",
+    "Length": "1.6 mm",
+    "Length2": "5.0 mm",
+    "Type": "Length"
+   }
+  ],
+  "Arm": [
+   {
+    "name": "Sk_plan002",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_plan002",
+    "geo": [
+     {
+      "t": "line",
+      "p1": [
+       -4.0,
+       -3.5
+      ],
+      "p2": [
+       -1.0000000000000002,
+       -6.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -1.0000000000000002,
+       -6.0
+      ],
+      "p2": [
+       42.04377336282354,
+       -6.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       42.04377336282354,
+       -6.0
+      ],
+      "p2": [
+       46.04377336282354,
+       -2.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       46.04377336282354,
+       -2.0
+      ],
+      "p2": [
+       46.04377336282354,
+       2.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       46.04377336282354,
+       2.0
+      ],
+      "p2": [
+       42.04377336282354,
+       6.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       42.04377336282354,
+       6.0
+      ],
+      "p2": [
+       -1.0,
+       6.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -1.0,
+       6.0
+      ],
+      "p2": [
+       -4.0,
+       3.5
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -4.0,
+       3.5
+      ],
+      "p2": [
+       -4.0,
+       -3.5
+      ]
+     },
+     {
+      "t": "circle",
+      "c": [
+       22.543773362823543,
+       0.0
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       41.54377336282354,
+       0.0
+      ],
+      "r": 1.7
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pad_plan",
+    "type": "PartDesign::Pad",
+    "label": "Pad_plan",
+    "Length": "6.0 mm",
+    "Length2": "10.0 mm",
+    "Type": "Length"
+   },
+   {
+    "name": "Fillet_tip",
+    "type": "PartDesign::Fillet",
+    "label": "Fillet_tip",
+    "Radius": "1.5 mm"
+   },
+   {
+    "name": "Sk_posts",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_posts",
+    "geo": [
+     {
+      "t": "circle",
+      "c": [
+       -4.0,
+       0.0
+      ],
+      "r": 3.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       4.0,
+       0.0
+      ],
+      "r": 3.5
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pad_posts",
+    "type": "PartDesign::Pad",
+    "label": "Pad_posts",
+    "Length": "21.0 mm",
+    "Length2": "10.0 mm",
+    "Type": "Length"
+   },
+   {
+    "name": "Sk_postbolt",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_postbolt",
+    "geo": [
+     {
+      "t": "circle",
+      "c": [
+       -4.0,
+       0.0
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       4.0,
+       0.0
+      ],
+      "r": 1.7
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     21.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pocket_postbolt",
+    "type": "PartDesign::Pocket",
+    "label": "Pocket_postbolt",
+    "Length": "5.0 mm",
+    "Length2": "5.0 mm",
+    "Type": "ThroughAll"
+   },
+   {
+    "name": "Sk_slot",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_slot",
+    "geo": [
+     {
+      "t": "line",
+      "p1": [
+       9.5,
+       -2.0
+      ],
+      "p2": [
+       17.043773362823543,
+       -2.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       17.043773362823543,
+       -2.0
+      ],
+      "p2": [
+       17.043773362823543,
+       2.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       17.043773362823543,
+       2.0
+      ],
+      "p2": [
+       9.5,
+       2.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       9.5,
+       2.0
+      ],
+      "p2": [
+       9.5,
+       -2.0
+      ]
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     6.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pocket_slot",
+    "type": "PartDesign::Pocket",
+    "label": "Pocket_slot",
+    "Length": "6.0 mm",
+    "Length2": "5.0 mm",
+    "Type": "Length"
+   }
+  ],
+  "Cassette": [
+   {
+    "name": "Sk_base",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_base",
+    "geo": [
+     {
+      "t": "line",
+      "p1": [
+       -13.0,
+       -8.0
+      ],
+      "p2": [
+       13.0,
+       -8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       13.0,
+       -8.0
+      ],
+      "p2": [
+       13.0,
+       8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       13.0,
+       8.0
+      ],
+      "p2": [
+       -13.0,
+       8.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -13.0,
+       8.0
+      ],
+      "p2": [
+       -13.0,
+       -8.0
+      ]
+     },
+     {
+      "t": "circle",
+      "c": [
+       -9.5,
+       0.0
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       9.5,
+       0.0
+      ],
+      "r": 1.7
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pad_base",
+    "type": "PartDesign::Pad",
+    "label": "Pad_base",
+    "Length": "3.0 mm",
+    "Length2": "10.0 mm",
+    "Type": "Length"
+   },
+   {
+    "name": "Fillet_corners",
+    "type": "PartDesign::Fillet",
+    "label": "Fillet_corners",
+    "Radius": "3.0 mm"
+   },
+   {
+    "name": "Sk_boss",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_boss",
+    "geo": [
+     {
+      "t": "circle",
+      "c": [
+       0.0,
+       0.0
+      ],
+      "r": 7.0
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     3.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pad_boss",
+    "type": "PartDesign::Pad",
+    "label": "Pad_boss",
+    "Length": "2.0 mm",
+    "Length2": "10.0 mm",
+    "Type": "Length"
+   },
+   {
+    "name": "Sk_bore",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_bore",
+    "geo": [
+     {
+      "t": "circle",
+      "c": [
+       0.0,
+       0.0
+      ],
+      "r": 3.5
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     5.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pocket_bore",
+    "type": "PartDesign::Pocket",
+    "label": "Pocket_bore",
+    "Length": "5.0 mm",
+    "Length2": "5.0 mm",
+    "Type": "Length"
+   },
+   {
+    "name": "Sk_m2",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_m2",
+    "geo": [
+     {
+      "t": "circle",
+      "c": [
+       4.5,
+       4.5
+      ],
+      "r": 1.1
+     },
+     {
+      "t": "circle",
+      "c": [
+       -4.5,
+       4.5
+      ],
+      "r": 1.1
+     },
+     {
+      "t": "circle",
+      "c": [
+       -4.5,
+       -4.5
+      ],
+      "r": 1.1
+     },
+     {
+      "t": "circle",
+      "c": [
+       4.5,
+       -4.5
+      ],
+      "r": 1.1
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     5.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pocket_m2",
+    "type": "PartDesign::Pocket",
+    "label": "Pocket_m2",
+    "Length": "5.0 mm",
+    "Length2": "5.0 mm",
+    "Type": "Length"
+   }
+  ],
+  "Skid": [
+   {
+    "name": "Sk_profile",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_profile",
+    "geo": [
+     {
+      "t": "line",
+      "p1": [
+       -44.0,
+       -3e-16
+      ],
+      "p2": [
+       44.0,
+       -9.244463733058732e-33
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       44.0,
+       0.0
+      ],
+      "p2": [
+       48.0,
+       5.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       48.0,
+       5.0
+      ],
+      "p2": [
+       19.0,
+       5.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       19.0,
+       5.0
+      ],
+      "p2": [
+       19.0,
+       22.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       19.0,
+       22.0
+      ],
+      "p2": [
+       9.0,
+       22.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       9.0,
+       22.0
+      ],
+      "p2": [
+       9.0,
+       5.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       9.0,
+       5.0
+      ],
+      "p2": [
+       -9.0,
+       5.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -9.0,
+       5.0
+      ],
+      "p2": [
+       -9.0,
+       22.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -9.0,
+       22.0
+      ],
+      "p2": [
+       -19.0,
+       22.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -19.0,
+       22.0
+      ],
+      "p2": [
+       -19.0,
+       5.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -19.0,
+       5.0
+      ],
+      "p2": [
+       -48.0,
+       5.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -48.0,
+       5.0
+      ],
+      "p2": [
+       -44.0,
+       -2.6025921325505403e-16
+      ]
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "support_normal_z": 2.220446049250313e-16
+   },
+   {
+    "name": "Pad_profile",
+    "type": "PartDesign::Pad",
+    "label": "Pad_profile",
+    "Length": "8.0 mm",
+    "Length2": "10.0 mm",
+    "Type": "Length"
+   },
+   {
+    "name": "Sk_bolts",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_bolts",
+    "geo": [
+     {
+      "t": "circle",
+      "c": [
+       14.0,
+       0.0
+      ],
+      "r": 1.7
+     },
+     {
+      "t": "circle",
+      "c": [
+       -14.0,
+       0.0
+      ],
+      "r": 1.7
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     22.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pocket_bolts",
+    "type": "PartDesign::Pocket",
+    "label": "Pocket_bolts",
+    "Length": "5.0 mm",
+    "Length2": "5.0 mm",
+    "Type": "ThroughAll"
+   }
+  ],
+  "PropDisc": [
+   {
+    "name": "Sk_disc",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_disc",
+    "geo": [
+     {
+      "t": "circle",
+      "c": [
+       0.0,
+       0.0
+      ],
+      "r": 38.25
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pad_disc",
+    "type": "PartDesign::Pad",
+    "label": "Pad_disc",
+    "Length": "1.0 mm",
+    "Length2": "10.0 mm",
+    "Type": "Length"
+   }
+  ],
+  "Motor": [
+   {
+    "name": "Sk_mot",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_mot",
+    "geo": [
+     {
+      "t": "circle",
+      "c": [
+       0.0,
+       0.0
+      ],
+      "r": 9.95
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pad_mot",
+    "type": "PartDesign::Pad",
+    "label": "Pad_mot",
+    "Length": "18.4 mm",
+    "Length2": "10.0 mm",
+    "Type": "Length"
+   }
+  ],
+  "Battery": [
+   {
+    "name": "Sk_bat",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_bat",
+    "geo": [
+     {
+      "t": "line",
+      "p1": [
+       -32.0,
+       -14.0
+      ],
+      "p2": [
+       32.0,
+       -14.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       32.0,
+       -14.0
+      ],
+      "p2": [
+       32.0,
+       14.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       32.0,
+       14.0
+      ],
+      "p2": [
+       -32.0,
+       14.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -32.0,
+       14.0
+      ],
+      "p2": [
+       -32.0,
+       -14.0
+      ]
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pad_bat",
+    "type": "PartDesign::Pad",
+    "label": "Pad_bat",
+    "Length": "20.0 mm",
+    "Length2": "10.0 mm",
+    "Type": "Length"
+   }
+  ],
+  "FCStack": [
+   {
+    "name": "Sk_fc",
+    "type": "Sketcher::SketchObject",
+    "label": "Sk_fc",
+    "geo": [
+     {
+      "t": "line",
+      "p1": [
+       -16.0,
+       -16.0
+      ],
+      "p2": [
+       16.0,
+       -16.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       16.0,
+       -16.0
+      ],
+      "p2": [
+       16.0,
+       16.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       16.0,
+       16.0
+      ],
+      "p2": [
+       -16.0,
+       16.0
+      ]
+     },
+     {
+      "t": "line",
+      "p1": [
+       -16.0,
+       16.0
+      ],
+      "p2": [
+       -16.0,
+       -16.0
+      ]
+     },
+     {
+      "t": "circle",
+      "c": [
+       13.0,
+       13.0
+      ],
+      "r": 1.1
+     },
+     {
+      "t": "circle",
+      "c": [
+       -13.0,
+       13.0
+      ],
+      "r": 1.1
+     },
+     {
+      "t": "circle",
+      "c": [
+       -13.0,
+       -13.0
+      ],
+      "r": 1.1
+     },
+     {
+      "t": "circle",
+      "c": [
+       13.0,
+       -13.0
+      ],
+      "r": 1.1
+     }
+    ],
+    "placement": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "support_normal_z": 1.0
+   },
+   {
+    "name": "Pad_fc",
+    "type": "PartDesign::Pad",
+    "label": "Pad_fc",
+    "Length": "8.0 mm",
+    "Length2": "10.0 mm",
+    "Type": "Length"
+   }
+  ]
+ }
+}

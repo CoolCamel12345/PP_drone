@@ -39,6 +39,8 @@ PP Drone is an educational first-quadcopter project supporting a longer-term eVT
 | Task | Assigned agent | Status | Dependencies | Expected deliverable |
 |---|---|---|---|---|
 | Mechanical concept sprint: FreeCAD parametric models | freecad-cad-engineer (subagent) | Done 2026-12-20 | `Mechanical/design_notes/CONCEPT_SPEC.md` | FreeCAD masters, STEP/STL, validation; see `agents/freecad-cad-engineer.md` |
+| PDR mechanical expansion: part drawings (B-01 to B-08), modularity, electronics-integration renders and overlays | mechanical-drawings and component-integration (subagents) | Done 2026-12-20 | FreeCAD master read-only | `PDR/mechanical/`, `PDR/renders/integration/`, deck slides 20-24 and 31-38; findings R-17, R-18; Blender vs FreeCAD layout decision (R-14) open |
+| Concept B full FreeCAD assembly (Mechanical/Concept_B_CAD) | concept-b-cad-engineer (subagent) | In progress | Existing master and scripts (read-only) | See `agents/concept-b-cad-engineer.md` |
 | Preliminary Design Review package (deck, PDF, BOM workbook, supporting docs) | component-research, blender-render, simulation-analysis (subagents) | Done 2026-12-20; proposed for supervisor review | Mechanical, Simulation, repo audit | `PDR/` (see `PDR/README.md`); recommendation: ready to proceed with conditions; PDF from an independent renderer, PPTX not opened in PowerPoint/Keynote |
 | Lead integration review: configuration, state/log API, test coverage, docs | Codex (lead) | In progress | Component modules delivered | Coherent simulation package and documented limitations |
 | Run and inspect seven repeatable scenarios | Claude Code (lead) | Done 2026-12-20 | MATLAB R2026b batch | `reports/SCENARIO_FINDINGS.md`, `reports/scenarios/`; gain set v2 proposed as DD-011 |

@@ -1,0 +1,82 @@
+{
+ "view": "06_skid_interface",
+ "cam_loc": [
+  118.59088134765625,
+  -205.40542602539062,
+  -137.6812744140625
+ ],
+ "title": "",
+ "res": [
+  1920,
+  1080
+ ],
+ "anchors": [
+  {
+   "n": 1,
+   "obj": "Skid_R",
+   "xy": [
+    944.1,
+    430.3
+   ],
+   "label": "Skid S1 upright top: M3 hole at x = +14 (2 per skid)",
+   "iface": "S1 lowered 22 mm for clarity"
+  },
+  {
+   "n": 2,
+   "obj": "BottomPlate",
+   "xy": [
+    944.7,
+    211.4
+   ],
+   "label": "P1 underside hole dia 3.4 at (14, -27)",
+   "iface": "matches skid bolt x = +/-14 (printed-to-printed)"
+  }
+ ],
+ "lines": [
+  {
+   "a": [
+    944.1,
+    430.3
+   ],
+   "b": [
+    944.7,
+    211.4
+   ]
+  },
+  {
+   "a": [
+    679.1,
+    498.3
+   ],
+   "b": [
+    689.8,
+    287.7
+   ]
+  },
+  {
+   "a": [
+    1210.6,
+    632.9
+   ],
+   "b": [
+    1202.0,
+    439.7
+   ]
+  },
+  {
+   "a": [
+    972.9,
+    681.9
+   ],
+   "b": [
+    972.4,
+    495.4
+   ]
+  }
+ ],
+ "visible": [
+  "BottomPlate",
+  "Skid_L",
+  "Skid_R"
+ ]
+}

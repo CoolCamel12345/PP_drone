@@ -77,3 +77,11 @@ def cell(text, color=None, bold=False, fill=None):
     if bold: d["bold"] = True
     if fill: d["fill"] = fill
     return d
+
+
+def mark(deck, s, key):
+    """Register slide s under a key so text can say {#key} and be resolved to its final number."""
+    if not hasattr(deck, "keys"):
+        deck.keys = {}
+    deck.keys[key] = deck.slides.index(s) + 1
+    return s
