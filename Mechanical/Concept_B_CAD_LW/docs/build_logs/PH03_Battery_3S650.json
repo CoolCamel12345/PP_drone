@@ -1,0 +1,26 @@
+{
+ "file": "PH03_Battery_3S650",
+ "errors": [],
+ "sketches": [
+  {
+   "sketch": "Sk_pack",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
+  }
+ ],
+ "solid": {
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 35840.0,
+  "bbox": [
+   -32.0,
+   -14.0,
+   0.0,
+   32.0,
+   14.0,
+   20.0
+  ]
+ }
+}

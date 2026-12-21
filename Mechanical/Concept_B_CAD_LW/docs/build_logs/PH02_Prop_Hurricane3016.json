@@ -1,0 +1,40 @@
+{
+ "file": "PH02_Prop_Hurricane3016",
+ "errors": [],
+ "sketches": [
+  {
+   "sketch": "Sk_hub",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 1,
+   "constraints": 2
+  },
+  {
+   "sketch": "Sk_blade_envelope",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 2,
+   "constraints": 4
+  },
+  {
+   "sketch": "Sk_shaft_bore",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 1,
+   "constraints": 2
+  }
+ ],
+ "solid": {
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 4871.703,
+  "bbox": [
+   -38.245,
+   -38.245,
+   0.0,
+   38.245,
+   38.245,
+   5.5
+  ]
+ }
+}

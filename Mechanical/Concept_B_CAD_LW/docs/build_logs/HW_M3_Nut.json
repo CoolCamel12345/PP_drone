@@ -1,0 +1,33 @@
+{
+ "file": "HW_M3_Nut",
+ "errors": [],
+ "sketches": [
+  {
+   "sketch": "Sk_hex",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 6,
+   "constraints": 18
+  },
+  {
+   "sketch": "Sk_thread",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 1,
+   "constraints": 2
+  }
+ ],
+ "solid": {
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 45.909,
+  "bbox": [
+   -2.75,
+   -3.175,
+   0.0,
+   2.75,
+   3.175,
+   2.4
+  ]
+ }
+}

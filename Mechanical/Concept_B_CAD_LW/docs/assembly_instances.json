@@ -1,0 +1,4646 @@
+[
+ {
+  "name": "BottomPlate",
+  "part": "CB01_BottomPlate",
+  "body": "BottomPlate",
+  "parent": null,
+  "group": "Chassis",
+  "kind": "part",
+  "pos_expr": [
+   "0",
+   "0",
+   "z_bplate"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   0,
+   0,
+   0
+  ],
+  "expected_global_pos": [
+   0.0,
+   0.0,
+   -3.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   0.0,
+   0.0,
+   -3.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": null
+ },
+ {
+  "name": "TopPlate",
+  "part": "CB02_TopPlate",
+  "body": "TopPlate",
+  "parent": "BottomPlate",
+  "group": "Chassis",
+  "kind": "part",
+  "pos_expr": [
+   "0",
+   "0",
+   "plate_t+arm_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   0,
+   0,
+   30
+  ],
+  "expected_global_pos": [
+   0.0,
+   0.0,
+   6.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   0.0,
+   0.0,
+   6.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Hatch",
+  "part": "CB03_Hatch",
+  "body": "Hatch",
+  "parent": "TopPlate",
+  "group": "Chassis",
+  "kind": "part",
+  "pos_expr": [
+   "0",
+   "0",
+   "plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   0,
+   0,
+   95
+  ],
+  "expected_global_pos": [
+   0.0,
+   0.0,
+   9.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   0.0,
+   0.0,
+   9.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "AIO_FC",
+  "part": "PH04_AIO_FC_26x26",
+  "body": "AIO_FC",
+  "parent": "TopPlate",
+  "group": "Electronics",
+  "kind": "purchased",
+  "pos_expr": [
+   "0",
+   "0",
+   "plate_t+fc_post_h"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   0,
+   0,
+   64
+  ],
+  "expected_global_pos": [
+   0.0,
+   0.0,
+   14.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   0.0,
+   0.0,
+   14.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Capacitor",
+  "part": "PH06_Capacitor",
+  "body": "Capacitor",
+  "parent": "BottomPlate",
+  "group": "Electronics",
+  "kind": "purchased",
+  "pos_expr": [
+   "-4",
+   "0",
+   "plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   0,
+   0,
+   14
+  ],
+  "expected_global_pos": [
+   -4.0,
+   0.0,
+   0.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   -4.0,
+   0.0,
+   0.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "BatteryTray",
+  "part": "CB09_BatteryTray",
+  "body": "BatteryTray",
+  "parent": "BottomPlate",
+  "group": "BatterySystem",
+  "kind": "part",
+  "pos_expr": [
+   "0",
+   "0",
+   "-tray_H"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   0,
+   0,
+   -32
+  ],
+  "expected_global_pos": [
+   0.0,
+   0.0,
+   -31.4
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   0.0,
+   0.0,
+   -31.4
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Battery",
+  "part": "PH03_Battery_3S650",
+  "body": "Battery",
+  "parent": "BatteryTray",
+  "group": "BatterySystem",
+  "kind": "purchased",
+  "pos_expr": [
+   "0",
+   "0",
+   "tray_floor_t+batt_clear_z"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   0,
+   0,
+   -62
+  ],
+  "expected_global_pos": [
+   0.0,
+   0.0,
+   -29.1
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   0.0,
+   0.0,
+   -29.1
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "XT30_Lead",
+  "part": "PH05_XT30_Lead",
+  "body": "XT30Lead",
+  "parent": "Battery",
+  "group": "BatterySystem",
+  "kind": "purchased",
+  "pos_expr": [
+   "-(battery_L/2)",
+   "0",
+   "battery_H"
+  ],
+  "rotz": 0,
+  "flip": false,
+  "explode_offset": [
+   -24,
+   0,
+   -62
+  ],
+  "expected_global_pos": [
+   -32.0,
+   0.0,
+   -9.1
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   -32.0,
+   0.0,
+   -9.1
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x6_tray_0",
+  "part": "HW_M3x6",
+  "body": "Screw",
+  "parent": "BottomPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "tray_post_x",
+   "tray_post_y",
+   "plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   6,
+   6,
+   12
+  ],
+  "expected_global_pos": [
+   36.4,
+   9.0,
+   0.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   36.4,
+   9.0,
+   0.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_tray_0",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "BatteryTray",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "tray_post_x",
+   "tray_post_y",
+   "tray_H-m3_nut_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   6,
+   6,
+   -40
+  ],
+  "expected_global_pos": [
+   36.4,
+   9.0,
+   -5.4
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   36.4,
+   9.0,
+   -5.4
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x6_tray_1",
+  "part": "HW_M3x6",
+  "body": "Screw",
+  "parent": "BottomPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "tray_post_x",
+   "-tray_post_y",
+   "plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   6,
+   -6,
+   12
+  ],
+  "expected_global_pos": [
+   36.4,
+   -9.0,
+   0.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   36.4,
+   -9.0,
+   0.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_tray_1",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "BatteryTray",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "tray_post_x",
+   "-tray_post_y",
+   "tray_H-m3_nut_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   6,
+   -6,
+   -40
+  ],
+  "expected_global_pos": [
+   36.4,
+   -9.0,
+   -5.4
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   36.4,
+   -9.0,
+   -5.4
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x6_tray_2",
+  "part": "HW_M3x6",
+  "body": "Screw",
+  "parent": "BottomPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-tray_post_x",
+   "tray_post_y",
+   "plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -6,
+   6,
+   12
+  ],
+  "expected_global_pos": [
+   -36.4,
+   9.0,
+   0.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   -36.4,
+   9.0,
+   0.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_tray_2",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "BatteryTray",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-tray_post_x",
+   "tray_post_y",
+   "tray_H-m3_nut_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -6,
+   6,
+   -40
+  ],
+  "expected_global_pos": [
+   -36.4,
+   9.0,
+   -5.4
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   -36.4,
+   9.0,
+   -5.4
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x6_tray_3",
+  "part": "HW_M3x6",
+  "body": "Screw",
+  "parent": "BottomPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-tray_post_x",
+   "-tray_post_y",
+   "plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -6,
+   -6,
+   12
+  ],
+  "expected_global_pos": [
+   -36.4,
+   -9.0,
+   0.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   -36.4,
+   -9.0,
+   0.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_tray_3",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "BatteryTray",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-tray_post_x",
+   "-tray_post_y",
+   "tray_H-m3_nut_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -6,
+   -6,
+   -40
+  ],
+  "expected_global_pos": [
+   -36.4,
+   -9.0,
+   -5.4
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   -36.4,
+   -9.0,
+   -5.4
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x14_boss_0",
+  "part": "HW_M3x14",
+  "body": "Screw",
+  "parent": "TopPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "boss_x",
+   "boss_y",
+   "plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   0,
+   0,
+   80
+  ],
+  "expected_global_pos": [
+   28.0,
+   9.0,
+   9.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   28.0,
+   9.0,
+   9.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_boss_0",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "BottomPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "boss_x",
+   "boss_y",
+   "pocket_depth_proud-m3_nut_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   0,
+   0,
+   -16
+  ],
+  "expected_global_pos": [
+   28.0,
+   9.0,
+   -4.2
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   28.0,
+   9.0,
+   -4.2
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x14_boss_1",
+  "part": "HW_M3x14",
+  "body": "Screw",
+  "parent": "TopPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "boss_x",
+   "-boss_y",
+   "plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   0,
+   0,
+   80
+  ],
+  "expected_global_pos": [
+   28.0,
+   -9.0,
+   9.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   28.0,
+   -9.0,
+   9.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_boss_1",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "BottomPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "boss_x",
+   "-boss_y",
+   "pocket_depth_proud-m3_nut_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   0,
+   0,
+   -16
+  ],
+  "expected_global_pos": [
+   28.0,
+   -9.0,
+   -4.2
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   28.0,
+   -9.0,
+   -4.2
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x14_boss_2",
+  "part": "HW_M3x14",
+  "body": "Screw",
+  "parent": "TopPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-boss_x",
+   "boss_y",
+   "plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   0,
+   0,
+   80
+  ],
+  "expected_global_pos": [
+   -28.0,
+   9.0,
+   9.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   -28.0,
+   9.0,
+   9.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_boss_2",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "BottomPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-boss_x",
+   "boss_y",
+   "pocket_depth_proud-m3_nut_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   0,
+   0,
+   -16
+  ],
+  "expected_global_pos": [
+   -28.0,
+   9.0,
+   -4.2
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   -28.0,
+   9.0,
+   -4.2
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x14_boss_3",
+  "part": "HW_M3x14",
+  "body": "Screw",
+  "parent": "TopPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-boss_x",
+   "-boss_y",
+   "plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   0,
+   0,
+   80
+  ],
+  "expected_global_pos": [
+   -28.0,
+   -9.0,
+   9.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   -28.0,
+   -9.0,
+   9.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_boss_3",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "BottomPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-boss_x",
+   "-boss_y",
+   "pocket_depth_proud-m3_nut_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   0,
+   0,
+   -16
+  ],
+  "expected_global_pos": [
+   -28.0,
+   -9.0,
+   -4.2
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   -28.0,
+   -9.0,
+   -4.2
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x8_hatch_0",
+  "part": "HW_M3x8",
+  "body": "Screw",
+  "parent": "Hatch",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "hatch_lug_x",
+   "0",
+   "lug_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   4,
+   0,
+   112
+  ],
+  "expected_global_pos": [
+   24.0,
+   0.0,
+   12.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   24.0,
+   -0.0,
+   12.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_hatch_0",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "TopPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "hatch_lug_x",
+   "0",
+   "pocket_depth_proud-m3_nut_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   4,
+   0,
+   18
+  ],
+  "expected_global_pos": [
+   24.0,
+   0.0,
+   4.8
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   24.0,
+   0.0,
+   4.8
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x8_hatch_1",
+  "part": "HW_M3x8",
+  "body": "Screw",
+  "parent": "Hatch",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-hatch_lug_x",
+   "0",
+   "lug_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -4,
+   0,
+   112
+  ],
+  "expected_global_pos": [
+   -24.0,
+   0.0,
+   12.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   -24.0,
+   0.0,
+   12.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_hatch_1",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "TopPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-hatch_lug_x",
+   "0",
+   "pocket_depth_proud-m3_nut_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -4,
+   0,
+   18
+  ],
+  "expected_global_pos": [
+   -24.0,
+   0.0,
+   4.8
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   -24.0,
+   0.0,
+   4.8
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_fc_0",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "AIO_FC",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "fc_post_xy",
+   "fc_post_xy",
+   "fc_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   3,
+   3,
+   84
+  ],
+  "expected_global_pos": [
+   13.0,
+   13.0,
+   15.6
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   13.0,
+   13.0,
+   15.6
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M2_fc_0",
+  "part": "HW_M2_Nut",
+  "body": "Nut",
+  "parent": "TopPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "fc_post_xy",
+   "fc_post_xy",
+   "plate_t+fc_post_h-m2_nut_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   3,
+   3,
+   40
+  ],
+  "expected_global_pos": [
+   13.0,
+   13.0,
+   12.4
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   13.0,
+   13.0,
+   12.4
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_fc_1",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "AIO_FC",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "fc_post_xy",
+   "-fc_post_xy",
+   "fc_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   3,
+   -3,
+   84
+  ],
+  "expected_global_pos": [
+   13.0,
+   -13.0,
+   15.6
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   13.0,
+   -13.0,
+   15.6
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M2_fc_1",
+  "part": "HW_M2_Nut",
+  "body": "Nut",
+  "parent": "TopPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "fc_post_xy",
+   "-fc_post_xy",
+   "plate_t+fc_post_h-m2_nut_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   3,
+   -3,
+   40
+  ],
+  "expected_global_pos": [
+   13.0,
+   -13.0,
+   12.4
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   13.0,
+   -13.0,
+   12.4
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_fc_2",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "AIO_FC",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-fc_post_xy",
+   "fc_post_xy",
+   "fc_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -3,
+   3,
+   84
+  ],
+  "expected_global_pos": [
+   -13.0,
+   13.0,
+   15.6
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   -13.0,
+   13.0,
+   15.6
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M2_fc_2",
+  "part": "HW_M2_Nut",
+  "body": "Nut",
+  "parent": "TopPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-fc_post_xy",
+   "fc_post_xy",
+   "plate_t+fc_post_h-m2_nut_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -3,
+   3,
+   40
+  ],
+  "expected_global_pos": [
+   -13.0,
+   13.0,
+   12.4
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   -13.0,
+   13.0,
+   12.4
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_fc_3",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "AIO_FC",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-fc_post_xy",
+   "-fc_post_xy",
+   "fc_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -3,
+   -3,
+   84
+  ],
+  "expected_global_pos": [
+   -13.0,
+   -13.0,
+   15.6
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   -13.0,
+   -13.0,
+   15.6
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M2_fc_3",
+  "part": "HW_M2_Nut",
+  "body": "Nut",
+  "parent": "TopPlate",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-fc_post_xy",
+   "-fc_post_xy",
+   "plate_t+fc_post_h-m2_nut_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -3,
+   -3,
+   40
+  ],
+  "expected_global_pos": [
+   -13.0,
+   -13.0,
+   12.4
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   -13.0,
+   -13.0,
+   12.4
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Arm_FL",
+  "part": "CB04_Arm",
+  "body": "Arm",
+  "parent": "BottomPlate",
+  "group": "ArmModule_FL",
+  "kind": "part",
+  "pos_expr": [
+   "0",
+   "0",
+   "plate_t"
+  ],
+  "rotz": 45,
+  "flip": false,
+  "explode_offset": [
+   43.840199999999996,
+   43.840199999999996,
+   0
+  ],
+  "expected_global_pos": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "global_pos": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Cassette_FL",
+  "part": "CB05_MotorCassette",
+  "body": "MotorCassette",
+  "parent": "Arm_FL",
+  "group": "ArmModule_FL",
+  "kind": "part",
+  "pos_expr": [
+   "motor_r",
+   "0",
+   "arm_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   43.840199999999996,
+   43.840199999999996,
+   22
+  ],
+  "expected_global_pos": [
+   46.7,
+   46.7,
+   6.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "global_pos": [
+   46.7,
+   46.7,
+   6.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Motor_FL",
+  "part": "PH01_Motor_XING2_1404",
+  "body": "Motor",
+  "parent": "Cassette_FL",
+  "group": "ArmModule_FL",
+  "kind": "purchased",
+  "pos_expr": [
+   "0",
+   "0",
+   "cass_t+boss_h"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   43.840199999999996,
+   43.840199999999996,
+   44
+  ],
+  "expected_global_pos": [
+   46.7,
+   46.7,
+   11.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "global_pos": [
+   46.7,
+   46.7,
+   11.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Prop_FL",
+  "part": "PH02_Prop_Hurricane3016",
+  "body": "Prop",
+  "parent": "Motor_FL",
+  "group": "ArmModule_FL",
+  "kind": "purchased",
+  "pos_expr": [
+   "0",
+   "0",
+   "motor_h+prop_seat"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   43.840199999999996,
+   43.840199999999996,
+   78
+  ],
+  "expected_global_pos": [
+   46.7,
+   46.7,
+   29.9
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "global_pos": [
+   46.7,
+   46.7,
+   29.9
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "ClampPlate_FL",
+  "part": "CB06_ArmClampPlate",
+  "body": "ArmClampPlate",
+  "parent": "TopPlate",
+  "group": "ArmModule_FL",
+  "kind": "part",
+  "pos_expr": [
+   "clamp_rc*0.70710678",
+   "clamp_rc*0.70710678",
+   "plate_t"
+  ],
+  "rotz": 45,
+  "flip": false,
+  "explode_offset": [
+   14.142,
+   14.142,
+   56
+  ],
+  "expected_global_pos": [
+   22.981,
+   22.981,
+   9.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "global_pos": [
+   22.981,
+   22.981,
+   9.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Strut_FL",
+  "part": "CB07_LandingStrut",
+  "body": "LandingStrut",
+  "parent": "BottomPlate",
+  "group": "LandingGear",
+  "kind": "part",
+  "pos_expr": [
+   "clamp_rc*0.70710678",
+   "clamp_rc*0.70710678",
+   "-strut_H"
+  ],
+  "rotz": 45,
+  "flip": false,
+  "explode_offset": [
+   19.7988,
+   19.7988,
+   -26
+  ],
+  "expected_global_pos": [
+   22.981,
+   22.981,
+   -37.4
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "global_pos": [
+   22.981,
+   22.981,
+   -37.4
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x20_clamp_FL_0",
+  "part": "HW_M3x20",
+  "body": "Screw",
+  "parent": "ClampPlate_FL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-(clamp_r2-clamp_r1)/2",
+   "0",
+   "clamp_plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   14.142,
+   14.142,
+   104
+  ],
+  "expected_global_pos": [
+   20.5061,
+   20.5061,
+   12.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "global_pos": [
+   20.5061,
+   20.5061,
+   12.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_clamp_FL_0",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "Strut_FL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-(clamp_r2-clamp_r1)/2",
+   "0",
+   "strut_H-flange_t-0.4"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   19.7988,
+   19.7988,
+   -40
+  ],
+  "expected_global_pos": [
+   20.5061,
+   20.5061,
+   -7.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "global_pos": [
+   20.5061,
+   20.5061,
+   -7.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x20_clamp_FL_1",
+  "part": "HW_M3x20",
+  "body": "Screw",
+  "parent": "ClampPlate_FL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "(clamp_r2-clamp_r1)/2",
+   "0",
+   "clamp_plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   14.142,
+   14.142,
+   104
+  ],
+  "expected_global_pos": [
+   25.4558,
+   25.4558,
+   12.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "global_pos": [
+   25.4558,
+   25.4558,
+   12.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_clamp_FL_1",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "Strut_FL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "(clamp_r2-clamp_r1)/2",
+   "0",
+   "strut_H-flange_t-0.4"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   19.7988,
+   19.7988,
+   -40
+  ],
+  "expected_global_pos": [
+   25.4558,
+   25.4558,
+   -7.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "global_pos": [
+   25.4558,
+   25.4558,
+   -7.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x10_cass_FL_0",
+  "part": "HW_M3x10",
+  "body": "Screw",
+  "parent": "Cassette_FL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-cass_bolt_sp/2",
+   "0",
+   "cass_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   43.840199999999996,
+   43.840199999999996,
+   34
+  ],
+  "expected_global_pos": [
+   36.8005,
+   36.8005,
+   9.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "global_pos": [
+   36.8005,
+   36.8005,
+   9.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_cass_FL_0",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "Arm_FL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "motor_r-cass_bolt_sp/2",
+   "0",
+   "0"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   43.840199999999996,
+   43.840199999999996,
+   -14
+  ],
+  "expected_global_pos": [
+   36.8005,
+   36.8005,
+   0.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "global_pos": [
+   36.8005,
+   36.8005,
+   0.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x10_cass_FL_1",
+  "part": "HW_M3x10",
+  "body": "Screw",
+  "parent": "Cassette_FL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "cass_bolt_sp/2",
+   "0",
+   "cass_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   43.840199999999996,
+   43.840199999999996,
+   34
+  ],
+  "expected_global_pos": [
+   56.5995,
+   56.5995,
+   9.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "global_pos": [
+   56.5995,
+   56.5995,
+   9.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_cass_FL_1",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "Arm_FL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "motor_r+cass_bolt_sp/2",
+   "0",
+   "0"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   43.840199999999996,
+   43.840199999999996,
+   -14
+  ],
+  "expected_global_pos": [
+   56.5995,
+   56.5995,
+   0.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "global_pos": [
+   56.5995,
+   56.5995,
+   -0.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_motor_FL_0",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "Cassette_FL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "motor_pattern/2",
+   "motor_pattern/2",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   43.840199999999996,
+   43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   46.7,
+   53.064,
+   7.5
+  ],
+  "expected_global_q": [
+   0.92388,
+   0.382683,
+   0.0,
+   0.0
+  ],
+  "global_pos": [
+   46.7,
+   53.064,
+   7.5
+  ],
+  "global_q": [
+   0.92388,
+   0.382683,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_motor_FL_1",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "Cassette_FL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "motor_pattern/2",
+   "-motor_pattern/2",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   43.840199999999996,
+   43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   53.064,
+   46.7,
+   7.5
+  ],
+  "expected_global_q": [
+   0.92388,
+   0.382683,
+   0.0,
+   0.0
+  ],
+  "global_pos": [
+   53.064,
+   46.7,
+   7.5
+  ],
+  "global_q": [
+   0.92388,
+   0.382683,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_motor_FL_2",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "Cassette_FL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-motor_pattern/2",
+   "motor_pattern/2",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   43.840199999999996,
+   43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   40.336,
+   46.7,
+   7.5
+  ],
+  "expected_global_q": [
+   0.92388,
+   0.382683,
+   0.0,
+   0.0
+  ],
+  "global_pos": [
+   40.336,
+   46.7,
+   7.5
+  ],
+  "global_q": [
+   0.92388,
+   0.382683,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_motor_FL_3",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "Cassette_FL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-motor_pattern/2",
+   "-motor_pattern/2",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   43.840199999999996,
+   43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   46.7,
+   40.336,
+   7.5
+  ],
+  "expected_global_q": [
+   0.92388,
+   0.382683,
+   0.0,
+   0.0
+  ],
+  "global_pos": [
+   46.7,
+   40.336,
+   7.5
+  ],
+  "global_q": [
+   0.92388,
+   0.382683,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Arm_FR",
+  "part": "CB04_Arm",
+  "body": "Arm",
+  "parent": "BottomPlate",
+  "group": "ArmModule_FR",
+  "kind": "part",
+  "pos_expr": [
+   "0",
+   "0",
+   "plate_t"
+  ],
+  "rotz": -45,
+  "flip": false,
+  "explode_offset": [
+   43.840199999999996,
+   -43.840199999999996,
+   0
+  ],
+  "expected_global_pos": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   -0.92388
+  ],
+  "global_pos": [
+   -0.0,
+   0.0,
+   0.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   -0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Cassette_FR",
+  "part": "CB05_MotorCassette",
+  "body": "MotorCassette",
+  "parent": "Arm_FR",
+  "group": "ArmModule_FR",
+  "kind": "part",
+  "pos_expr": [
+   "motor_r",
+   "0",
+   "arm_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   43.840199999999996,
+   -43.840199999999996,
+   22
+  ],
+  "expected_global_pos": [
+   46.7,
+   -46.7,
+   6.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   -0.92388
+  ],
+  "global_pos": [
+   46.7,
+   -46.7,
+   6.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   -0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Motor_FR",
+  "part": "PH01_Motor_XING2_1404",
+  "body": "Motor",
+  "parent": "Cassette_FR",
+  "group": "ArmModule_FR",
+  "kind": "purchased",
+  "pos_expr": [
+   "0",
+   "0",
+   "cass_t+boss_h"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   43.840199999999996,
+   -43.840199999999996,
+   44
+  ],
+  "expected_global_pos": [
+   46.7,
+   -46.7,
+   11.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   -0.92388
+  ],
+  "global_pos": [
+   46.7,
+   -46.7,
+   11.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   -0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Prop_FR",
+  "part": "PH02_Prop_Hurricane3016",
+  "body": "Prop",
+  "parent": "Motor_FR",
+  "group": "ArmModule_FR",
+  "kind": "purchased",
+  "pos_expr": [
+   "0",
+   "0",
+   "motor_h+prop_seat"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   43.840199999999996,
+   -43.840199999999996,
+   78
+  ],
+  "expected_global_pos": [
+   46.7,
+   -46.7,
+   29.9
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   -0.92388
+  ],
+  "global_pos": [
+   46.7,
+   -46.7,
+   29.9
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   -0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "ClampPlate_FR",
+  "part": "CB06_ArmClampPlate",
+  "body": "ArmClampPlate",
+  "parent": "TopPlate",
+  "group": "ArmModule_FR",
+  "kind": "part",
+  "pos_expr": [
+   "clamp_rc*0.70710678",
+   "-clamp_rc*0.70710678",
+   "plate_t"
+  ],
+  "rotz": -45,
+  "flip": false,
+  "explode_offset": [
+   14.142,
+   -14.142,
+   56
+  ],
+  "expected_global_pos": [
+   22.981,
+   -22.981,
+   9.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   -0.92388
+  ],
+  "global_pos": [
+   22.981,
+   -22.981,
+   9.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   -0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Strut_FR",
+  "part": "CB07_LandingStrut",
+  "body": "LandingStrut",
+  "parent": "BottomPlate",
+  "group": "LandingGear",
+  "kind": "part",
+  "pos_expr": [
+   "clamp_rc*0.70710678",
+   "-clamp_rc*0.70710678",
+   "-strut_H"
+  ],
+  "rotz": -45,
+  "flip": false,
+  "explode_offset": [
+   19.7988,
+   -19.7988,
+   -26
+  ],
+  "expected_global_pos": [
+   22.981,
+   -22.981,
+   -37.4
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   -0.92388
+  ],
+  "global_pos": [
+   22.981,
+   -22.981,
+   -37.4
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   -0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x20_clamp_FR_0",
+  "part": "HW_M3x20",
+  "body": "Screw",
+  "parent": "ClampPlate_FR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-(clamp_r2-clamp_r1)/2",
+   "0",
+   "clamp_plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   14.142,
+   -14.142,
+   104
+  ],
+  "expected_global_pos": [
+   20.5061,
+   -20.5061,
+   12.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   -0.92388
+  ],
+  "global_pos": [
+   20.5061,
+   -20.5061,
+   12.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   -0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_clamp_FR_0",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "Strut_FR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-(clamp_r2-clamp_r1)/2",
+   "0",
+   "strut_H-flange_t-0.4"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   19.7988,
+   -19.7988,
+   -40
+  ],
+  "expected_global_pos": [
+   20.5061,
+   -20.5061,
+   -7.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   -0.92388
+  ],
+  "global_pos": [
+   20.5061,
+   -20.5061,
+   -7.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   -0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x20_clamp_FR_1",
+  "part": "HW_M3x20",
+  "body": "Screw",
+  "parent": "ClampPlate_FR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "(clamp_r2-clamp_r1)/2",
+   "0",
+   "clamp_plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   14.142,
+   -14.142,
+   104
+  ],
+  "expected_global_pos": [
+   25.4558,
+   -25.4558,
+   12.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   -0.92388
+  ],
+  "global_pos": [
+   25.4558,
+   -25.4558,
+   12.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   -0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_clamp_FR_1",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "Strut_FR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "(clamp_r2-clamp_r1)/2",
+   "0",
+   "strut_H-flange_t-0.4"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   19.7988,
+   -19.7988,
+   -40
+  ],
+  "expected_global_pos": [
+   25.4558,
+   -25.4558,
+   -7.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   -0.92388
+  ],
+  "global_pos": [
+   25.4558,
+   -25.4558,
+   -7.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   -0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x10_cass_FR_0",
+  "part": "HW_M3x10",
+  "body": "Screw",
+  "parent": "Cassette_FR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-cass_bolt_sp/2",
+   "0",
+   "cass_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   43.840199999999996,
+   -43.840199999999996,
+   34
+  ],
+  "expected_global_pos": [
+   36.8005,
+   -36.8005,
+   9.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   -0.92388
+  ],
+  "global_pos": [
+   36.8005,
+   -36.8005,
+   9.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   -0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_cass_FR_0",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "Arm_FR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "motor_r-cass_bolt_sp/2",
+   "0",
+   "0"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   43.840199999999996,
+   -43.840199999999996,
+   -14
+  ],
+  "expected_global_pos": [
+   36.8005,
+   -36.8005,
+   0.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   -0.92388
+  ],
+  "global_pos": [
+   36.8005,
+   -36.8005,
+   -0.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   -0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x10_cass_FR_1",
+  "part": "HW_M3x10",
+  "body": "Screw",
+  "parent": "Cassette_FR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "cass_bolt_sp/2",
+   "0",
+   "cass_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   43.840199999999996,
+   -43.840199999999996,
+   34
+  ],
+  "expected_global_pos": [
+   56.5995,
+   -56.5995,
+   9.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   -0.92388
+  ],
+  "global_pos": [
+   56.5995,
+   -56.5995,
+   9.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   -0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_cass_FR_1",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "Arm_FR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "motor_r+cass_bolt_sp/2",
+   "0",
+   "0"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   43.840199999999996,
+   -43.840199999999996,
+   -14
+  ],
+  "expected_global_pos": [
+   56.5995,
+   -56.5995,
+   0.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.382683,
+   -0.92388
+  ],
+  "global_pos": [
+   56.5995,
+   -56.5995,
+   0.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   -0.382683,
+   0.92388
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_motor_FR_0",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "Cassette_FR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "motor_pattern/2",
+   "motor_pattern/2",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   43.840199999999996,
+   -43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   53.064,
+   -46.7,
+   7.5
+  ],
+  "expected_global_q": [
+   -0.92388,
+   0.382683,
+   0.0,
+   -0.0
+  ],
+  "global_pos": [
+   53.064,
+   -46.7,
+   7.5
+  ],
+  "global_q": [
+   0.92388,
+   -0.382683,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_motor_FR_1",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "Cassette_FR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "motor_pattern/2",
+   "-motor_pattern/2",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   43.840199999999996,
+   -43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   46.7,
+   -53.064,
+   7.5
+  ],
+  "expected_global_q": [
+   -0.92388,
+   0.382683,
+   0.0,
+   -0.0
+  ],
+  "global_pos": [
+   46.7,
+   -53.064,
+   7.5
+  ],
+  "global_q": [
+   0.92388,
+   -0.382683,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_motor_FR_2",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "Cassette_FR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-motor_pattern/2",
+   "motor_pattern/2",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   43.840199999999996,
+   -43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   46.7,
+   -40.336,
+   7.5
+  ],
+  "expected_global_q": [
+   -0.92388,
+   0.382683,
+   0.0,
+   -0.0
+  ],
+  "global_pos": [
+   46.7,
+   -40.336,
+   7.5
+  ],
+  "global_q": [
+   0.92388,
+   -0.382683,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_motor_FR_3",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "Cassette_FR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-motor_pattern/2",
+   "-motor_pattern/2",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   43.840199999999996,
+   -43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   40.336,
+   -46.7,
+   7.5
+  ],
+  "expected_global_q": [
+   -0.92388,
+   0.382683,
+   0.0,
+   -0.0
+  ],
+  "global_pos": [
+   40.336,
+   -46.7,
+   7.5
+  ],
+  "global_q": [
+   0.92388,
+   -0.382683,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Arm_RR",
+  "part": "CB04_Arm",
+  "body": "Arm",
+  "parent": "BottomPlate",
+  "group": "ArmModule_RR",
+  "kind": "part",
+  "pos_expr": [
+   "0",
+   "0",
+   "plate_t"
+  ],
+  "rotz": -135,
+  "flip": false,
+  "explode_offset": [
+   -43.840199999999996,
+   -43.840199999999996,
+   0
+  ],
+  "expected_global_pos": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "global_pos": [
+   -0.0,
+   0.0,
+   -0.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Cassette_RR",
+  "part": "CB05_MotorCassette",
+  "body": "MotorCassette",
+  "parent": "Arm_RR",
+  "group": "ArmModule_RR",
+  "kind": "part",
+  "pos_expr": [
+   "motor_r",
+   "0",
+   "arm_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -43.840199999999996,
+   -43.840199999999996,
+   22
+  ],
+  "expected_global_pos": [
+   -46.7,
+   -46.7,
+   6.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "global_pos": [
+   -46.7,
+   -46.7,
+   6.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Motor_RR",
+  "part": "PH01_Motor_XING2_1404",
+  "body": "Motor",
+  "parent": "Cassette_RR",
+  "group": "ArmModule_RR",
+  "kind": "purchased",
+  "pos_expr": [
+   "0",
+   "0",
+   "cass_t+boss_h"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -43.840199999999996,
+   -43.840199999999996,
+   44
+  ],
+  "expected_global_pos": [
+   -46.7,
+   -46.7,
+   11.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "global_pos": [
+   -46.7,
+   -46.7,
+   11.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Prop_RR",
+  "part": "PH02_Prop_Hurricane3016",
+  "body": "Prop",
+  "parent": "Motor_RR",
+  "group": "ArmModule_RR",
+  "kind": "purchased",
+  "pos_expr": [
+   "0",
+   "0",
+   "motor_h+prop_seat"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -43.840199999999996,
+   -43.840199999999996,
+   78
+  ],
+  "expected_global_pos": [
+   -46.7,
+   -46.7,
+   29.9
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "global_pos": [
+   -46.7,
+   -46.7,
+   29.9
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "ClampPlate_RR",
+  "part": "CB06_ArmClampPlate",
+  "body": "ArmClampPlate",
+  "parent": "TopPlate",
+  "group": "ArmModule_RR",
+  "kind": "part",
+  "pos_expr": [
+   "-clamp_rc*0.70710678",
+   "-clamp_rc*0.70710678",
+   "plate_t"
+  ],
+  "rotz": -135,
+  "flip": false,
+  "explode_offset": [
+   -14.142,
+   -14.142,
+   56
+  ],
+  "expected_global_pos": [
+   -22.981,
+   -22.981,
+   9.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "global_pos": [
+   -22.981,
+   -22.981,
+   9.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Strut_RR",
+  "part": "CB07_LandingStrut",
+  "body": "LandingStrut",
+  "parent": "BottomPlate",
+  "group": "LandingGear",
+  "kind": "part",
+  "pos_expr": [
+   "-clamp_rc*0.70710678",
+   "-clamp_rc*0.70710678",
+   "-strut_H"
+  ],
+  "rotz": -135,
+  "flip": false,
+  "explode_offset": [
+   -19.7988,
+   -19.7988,
+   -26
+  ],
+  "expected_global_pos": [
+   -22.981,
+   -22.981,
+   -37.4
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "global_pos": [
+   -22.981,
+   -22.981,
+   -37.4
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x20_clamp_RR_0",
+  "part": "HW_M3x20",
+  "body": "Screw",
+  "parent": "ClampPlate_RR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-(clamp_r2-clamp_r1)/2",
+   "0",
+   "clamp_plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -14.142,
+   -14.142,
+   104
+  ],
+  "expected_global_pos": [
+   -20.5061,
+   -20.5061,
+   12.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "global_pos": [
+   -20.5061,
+   -20.5061,
+   12.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_clamp_RR_0",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "Strut_RR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-(clamp_r2-clamp_r1)/2",
+   "0",
+   "strut_H-flange_t-0.4"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -19.7988,
+   -19.7988,
+   -40
+  ],
+  "expected_global_pos": [
+   -20.5061,
+   -20.5061,
+   -7.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "global_pos": [
+   -20.5061,
+   -20.5061,
+   -7.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x20_clamp_RR_1",
+  "part": "HW_M3x20",
+  "body": "Screw",
+  "parent": "ClampPlate_RR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "(clamp_r2-clamp_r1)/2",
+   "0",
+   "clamp_plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -14.142,
+   -14.142,
+   104
+  ],
+  "expected_global_pos": [
+   -25.4558,
+   -25.4558,
+   12.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "global_pos": [
+   -25.4558,
+   -25.4558,
+   12.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_clamp_RR_1",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "Strut_RR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "(clamp_r2-clamp_r1)/2",
+   "0",
+   "strut_H-flange_t-0.4"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -19.7988,
+   -19.7988,
+   -40
+  ],
+  "expected_global_pos": [
+   -25.4558,
+   -25.4558,
+   -7.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "global_pos": [
+   -25.4558,
+   -25.4558,
+   -7.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x10_cass_RR_0",
+  "part": "HW_M3x10",
+  "body": "Screw",
+  "parent": "Cassette_RR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-cass_bolt_sp/2",
+   "0",
+   "cass_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -43.840199999999996,
+   -43.840199999999996,
+   34
+  ],
+  "expected_global_pos": [
+   -36.8005,
+   -36.8005,
+   9.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "global_pos": [
+   -36.8005,
+   -36.8005,
+   9.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_cass_RR_0",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "Arm_RR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "motor_r-cass_bolt_sp/2",
+   "0",
+   "0"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -43.840199999999996,
+   -43.840199999999996,
+   -14
+  ],
+  "expected_global_pos": [
+   -36.8005,
+   -36.8005,
+   0.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "global_pos": [
+   -36.8005,
+   -36.8005,
+   0.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x10_cass_RR_1",
+  "part": "HW_M3x10",
+  "body": "Screw",
+  "parent": "Cassette_RR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "cass_bolt_sp/2",
+   "0",
+   "cass_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -43.840199999999996,
+   -43.840199999999996,
+   34
+  ],
+  "expected_global_pos": [
+   -56.5995,
+   -56.5995,
+   9.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "global_pos": [
+   -56.5995,
+   -56.5995,
+   9.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_cass_RR_1",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "Arm_RR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "motor_r+cass_bolt_sp/2",
+   "0",
+   "0"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -43.840199999999996,
+   -43.840199999999996,
+   -14
+  ],
+  "expected_global_pos": [
+   -56.5995,
+   -56.5995,
+   0.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "global_pos": [
+   -56.5995,
+   -56.5995,
+   -0.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   -0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_motor_RR_0",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "Cassette_RR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "motor_pattern/2",
+   "motor_pattern/2",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   -43.840199999999996,
+   -43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   -46.7,
+   -53.064,
+   7.5
+  ],
+  "expected_global_q": [
+   -0.382683,
+   0.92388,
+   0.0,
+   -0.0
+  ],
+  "global_pos": [
+   -46.7,
+   -53.064,
+   7.5
+  ],
+  "global_q": [
+   -0.382683,
+   0.92388,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_motor_RR_1",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "Cassette_RR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "motor_pattern/2",
+   "-motor_pattern/2",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   -43.840199999999996,
+   -43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   -53.064,
+   -46.7,
+   7.5
+  ],
+  "expected_global_q": [
+   -0.382683,
+   0.92388,
+   0.0,
+   -0.0
+  ],
+  "global_pos": [
+   -53.064,
+   -46.7,
+   7.5
+  ],
+  "global_q": [
+   -0.382683,
+   0.92388,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_motor_RR_2",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "Cassette_RR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-motor_pattern/2",
+   "motor_pattern/2",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   -43.840199999999996,
+   -43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   -40.336,
+   -46.7,
+   7.5
+  ],
+  "expected_global_q": [
+   -0.382683,
+   0.92388,
+   0.0,
+   -0.0
+  ],
+  "global_pos": [
+   -40.336,
+   -46.7,
+   7.5
+  ],
+  "global_q": [
+   -0.382683,
+   0.92388,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_motor_RR_3",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "Cassette_RR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-motor_pattern/2",
+   "-motor_pattern/2",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   -43.840199999999996,
+   -43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   -46.7,
+   -40.336,
+   7.5
+  ],
+  "expected_global_q": [
+   -0.382683,
+   0.92388,
+   0.0,
+   -0.0
+  ],
+  "global_pos": [
+   -46.7,
+   -40.336,
+   7.5
+  ],
+  "global_q": [
+   -0.382683,
+   0.92388,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Arm_RL",
+  "part": "CB04_Arm",
+  "body": "Arm",
+  "parent": "BottomPlate",
+  "group": "ArmModule_RL",
+  "kind": "part",
+  "pos_expr": [
+   "0",
+   "0",
+   "plate_t"
+  ],
+  "rotz": 135,
+  "flip": false,
+  "explode_offset": [
+   -43.840199999999996,
+   43.840199999999996,
+   0
+  ],
+  "expected_global_pos": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "global_pos": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Cassette_RL",
+  "part": "CB05_MotorCassette",
+  "body": "MotorCassette",
+  "parent": "Arm_RL",
+  "group": "ArmModule_RL",
+  "kind": "part",
+  "pos_expr": [
+   "motor_r",
+   "0",
+   "arm_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -43.840199999999996,
+   43.840199999999996,
+   22
+  ],
+  "expected_global_pos": [
+   -46.7,
+   46.7,
+   6.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "global_pos": [
+   -46.7,
+   46.7,
+   6.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Motor_RL",
+  "part": "PH01_Motor_XING2_1404",
+  "body": "Motor",
+  "parent": "Cassette_RL",
+  "group": "ArmModule_RL",
+  "kind": "purchased",
+  "pos_expr": [
+   "0",
+   "0",
+   "cass_t+boss_h"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -43.840199999999996,
+   43.840199999999996,
+   44
+  ],
+  "expected_global_pos": [
+   -46.7,
+   46.7,
+   11.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "global_pos": [
+   -46.7,
+   46.7,
+   11.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Prop_RL",
+  "part": "PH02_Prop_Hurricane3016",
+  "body": "Prop",
+  "parent": "Motor_RL",
+  "group": "ArmModule_RL",
+  "kind": "purchased",
+  "pos_expr": [
+   "0",
+   "0",
+   "motor_h+prop_seat"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -43.840199999999996,
+   43.840199999999996,
+   78
+  ],
+  "expected_global_pos": [
+   -46.7,
+   46.7,
+   29.9
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "global_pos": [
+   -46.7,
+   46.7,
+   29.9
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "ClampPlate_RL",
+  "part": "CB06_ArmClampPlate",
+  "body": "ArmClampPlate",
+  "parent": "TopPlate",
+  "group": "ArmModule_RL",
+  "kind": "part",
+  "pos_expr": [
+   "-clamp_rc*0.70710678",
+   "clamp_rc*0.70710678",
+   "plate_t"
+  ],
+  "rotz": 135,
+  "flip": false,
+  "explode_offset": [
+   -14.142,
+   14.142,
+   56
+  ],
+  "expected_global_pos": [
+   -22.981,
+   22.981,
+   9.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "global_pos": [
+   -22.981,
+   22.981,
+   9.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Strut_RL",
+  "part": "CB07_LandingStrut",
+  "body": "LandingStrut",
+  "parent": "BottomPlate",
+  "group": "LandingGear",
+  "kind": "part",
+  "pos_expr": [
+   "-clamp_rc*0.70710678",
+   "clamp_rc*0.70710678",
+   "-strut_H"
+  ],
+  "rotz": 135,
+  "flip": false,
+  "explode_offset": [
+   -19.7988,
+   19.7988,
+   -26
+  ],
+  "expected_global_pos": [
+   -22.981,
+   22.981,
+   -37.4
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "global_pos": [
+   -22.981,
+   22.981,
+   -37.4
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x20_clamp_RL_0",
+  "part": "HW_M3x20",
+  "body": "Screw",
+  "parent": "ClampPlate_RL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-(clamp_r2-clamp_r1)/2",
+   "0",
+   "clamp_plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -14.142,
+   14.142,
+   104
+  ],
+  "expected_global_pos": [
+   -20.5061,
+   20.5061,
+   12.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "global_pos": [
+   -20.5061,
+   20.5061,
+   12.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_clamp_RL_0",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "Strut_RL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-(clamp_r2-clamp_r1)/2",
+   "0",
+   "strut_H-flange_t-0.4"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -19.7988,
+   19.7988,
+   -40
+  ],
+  "expected_global_pos": [
+   -20.5061,
+   20.5061,
+   -7.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "global_pos": [
+   -20.5061,
+   20.5061,
+   -7.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x20_clamp_RL_1",
+  "part": "HW_M3x20",
+  "body": "Screw",
+  "parent": "ClampPlate_RL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "(clamp_r2-clamp_r1)/2",
+   "0",
+   "clamp_plate_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -14.142,
+   14.142,
+   104
+  ],
+  "expected_global_pos": [
+   -25.4558,
+   25.4558,
+   12.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "global_pos": [
+   -25.4558,
+   25.4558,
+   12.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_clamp_RL_1",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "Strut_RL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "(clamp_r2-clamp_r1)/2",
+   "0",
+   "strut_H-flange_t-0.4"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -19.7988,
+   19.7988,
+   -40
+  ],
+  "expected_global_pos": [
+   -25.4558,
+   25.4558,
+   -7.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "global_pos": [
+   -25.4558,
+   25.4558,
+   -7.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x10_cass_RL_0",
+  "part": "HW_M3x10",
+  "body": "Screw",
+  "parent": "Cassette_RL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-cass_bolt_sp/2",
+   "0",
+   "cass_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -43.840199999999996,
+   43.840199999999996,
+   34
+  ],
+  "expected_global_pos": [
+   -36.8005,
+   36.8005,
+   9.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "global_pos": [
+   -36.8005,
+   36.8005,
+   9.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_cass_RL_0",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "Arm_RL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "motor_r-cass_bolt_sp/2",
+   "0",
+   "0"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -43.840199999999996,
+   43.840199999999996,
+   -14
+  ],
+  "expected_global_pos": [
+   -36.8005,
+   36.8005,
+   0.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "global_pos": [
+   -36.8005,
+   36.8005,
+   0.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M3x10_cass_RL_1",
+  "part": "HW_M3x10",
+  "body": "Screw",
+  "parent": "Cassette_RL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "cass_bolt_sp/2",
+   "0",
+   "cass_t"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -43.840199999999996,
+   43.840199999999996,
+   34
+  ],
+  "expected_global_pos": [
+   -56.5995,
+   56.5995,
+   9.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "global_pos": [
+   -56.5995,
+   56.5995,
+   9.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Nut_M3_cass_RL_1",
+  "part": "HW_M3_Nut",
+  "body": "Nut",
+  "parent": "Arm_RL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "motor_r+cass_bolt_sp/2",
+   "0",
+   "0"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -43.840199999999996,
+   43.840199999999996,
+   -14
+  ],
+  "expected_global_pos": [
+   -56.5995,
+   56.5995,
+   0.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "global_pos": [
+   -56.5995,
+   56.5995,
+   -0.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.92388,
+   0.382683
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_motor_RL_0",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "Cassette_RL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "motor_pattern/2",
+   "motor_pattern/2",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   -43.840199999999996,
+   43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   -53.064,
+   46.7,
+   7.5
+  ],
+  "expected_global_q": [
+   0.382683,
+   0.92388,
+   0.0,
+   0.0
+  ],
+  "global_pos": [
+   -53.064,
+   46.7,
+   7.5
+  ],
+  "global_q": [
+   0.382683,
+   0.92388,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_motor_RL_1",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "Cassette_RL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "motor_pattern/2",
+   "-motor_pattern/2",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   -43.840199999999996,
+   43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   -46.7,
+   53.064,
+   7.5
+  ],
+  "expected_global_q": [
+   0.382683,
+   0.92388,
+   0.0,
+   0.0
+  ],
+  "global_pos": [
+   -46.7,
+   53.064,
+   7.5
+  ],
+  "global_q": [
+   0.382683,
+   0.92388,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_motor_RL_2",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "Cassette_RL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-motor_pattern/2",
+   "motor_pattern/2",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   -43.840199999999996,
+   43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   -46.7,
+   40.336,
+   7.5
+  ],
+  "expected_global_q": [
+   0.382683,
+   0.92388,
+   0.0,
+   0.0
+  ],
+  "global_pos": [
+   -46.7,
+   40.336,
+   7.5
+  ],
+  "global_q": [
+   0.382683,
+   0.92388,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x6_motor_RL_3",
+  "part": "HW_M2x6",
+  "body": "Screw",
+  "parent": "Cassette_RL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-motor_pattern/2",
+   "-motor_pattern/2",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   -43.840199999999996,
+   43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   -40.336,
+   46.7,
+   7.5
+  ],
+  "expected_global_q": [
+   0.382683,
+   0.92388,
+   0.0,
+   0.0
+  ],
+  "global_pos": [
+   -40.336,
+   46.7,
+   7.5
+  ],
+  "global_q": [
+   0.382683,
+   0.92388,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ }
+]

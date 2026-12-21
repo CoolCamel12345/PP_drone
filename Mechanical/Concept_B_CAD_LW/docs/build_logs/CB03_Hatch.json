@@ -1,0 +1,75 @@
+{
+ "file": "CB03_Hatch",
+ "errors": [],
+ "sketches": [
+  {
+   "sketch": "Sk_outer",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 8,
+   "constraints": 24
+  },
+  {
+   "sketch": "Sk_cavity",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 8,
+   "constraints": 24
+  },
+  {
+   "sketch": "Sk_lugs",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 8,
+   "constraints": 24
+  },
+  {
+   "sketch": "Sk_lug_holes",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 2,
+   "constraints": 6
+  },
+  {
+   "sketch": "Sk_sensor_pad",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
+  },
+  {
+   "sketch": "Sk_sensor_pilots",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
+  },
+  {
+   "sketch": "Sk_side_vents",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 12,
+   "constraints": 36
+  },
+  {
+   "sketch": "Sk_antenna_port",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 1,
+   "constraints": 3
+  }
+ ],
+ "solid": {
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 6170.113,
+  "bbox": [
+   -29.0,
+   -19.6,
+   0.0,
+   29.0,
+   19.6,
+   15.1
+  ]
+ }
+}
