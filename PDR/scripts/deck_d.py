@@ -2,98 +2,111 @@
 import json, os
 from deck_common import *
 
-CAD = os.path.join(ROOT, "Mechanical", "Concept_B_CAD")
+CAD = os.path.join(ROOT, "Mechanical", "Concept_B_CAD_LW")
 CR = os.path.join(CAD, "renders")
 CD = os.path.join(CAD, "drawings")
-SRC = "Source: Mechanical/Concept_B_CAD (docs/BOM_ConceptB_CAD.md, INSPECTION.md, DESIGN_CHANGES.md, VERIFICATION.md). Geometric checks only; purchased parts are placeholders; not analysed, not released."
+SRC = "Source: Mechanical/Concept_B_CAD_LW (LIGHTWEIGHT_CHANGES.md, docs/BOM_ConceptB_CAD.md, INSPECTION.md, VERIFICATION.md). Geometric checks only; purchased parts are placeholders; not analysed, not released."
 SHEETS = [("CB-00", "Overall assembly"), ("CB-01", "Bottom plate"), ("CB-02", "Top plate"), ("CB-03", "Hatch"), ("CB-04", "Arm"),
-          ("CB-05", "Motor cassette"), ("CB-06", "Arm clamp plate"), ("CB-07", "Landing strut"), ("CB-08", "Skid"), ("CB-09", "Battery tray")]
+          ("CB-05", "Motor cassette"), ("CB-06", "Arm clamp plate"), ("CB-07", "Landing strut"), ("CB-09", "Battery tray")]
 FILES = {k: f for k, f in [(x[0], [n for n in os.listdir(CD) if n.startswith(x[0]) and n.endswith("dark_1920x1080.png")][0]) for x in SHEETS]}
 
 
-def build_primary(deck):
-    s = std(deck, "03  Primary design: Concept B CAD assembly", "Primary design: complete parametric FreeCAD assembly", "concept", SRC)
+def build_primary(deck, struct=None):
+    H3 = "03  Working design: lightweight Concept B"
+    s = std(deck, H3, "Working design: lightweight Concept B FreeCAD assembly", "concept", SRC)
     mark(deck, s, "primary")
     s.image(os.path.join(CR, "ConceptB_CAD_01_hero_assembled.png"), CM, 1.25, 8.3, 4.67, fit="contain", crop=(0, 34, 1920, 1080))
     panel(s, 9.0, 1.3, 3.83, 4.62, "Key figures (millimetres)")
-    rows = [["Motor spacing, adjacent / diagonal", "93.4 / 132.1"], ["Prop span (swept discs)", "169.9"], ["Plates L \u00d7 W \u00d7 t", "82 \u00d7 58 \u00d7 3"],
-            ["Arm L \u00d7 W \u00d7 t", "69.04 \u00d7 15 \u00d7 6"], ["Envelope height", "74.8"], ["Printed mass bound (22 parts)", "109.7 g"], ["Modelled total, excl. fasteners/wires", "222.9 g"]]
+    rows = [["Motor spacing, adjacent / diagonal", "93.4 / 132.1"], ["Prop span (swept discs)", "169.9"], ["Plates L \u00d7 W \u00d7 t", "82 \u00d7 58 \u00d7 2.4"],
+            ["Arm L \u00d7 root W \u00d7 t", "69.04 \u00d7 15 \u00d7 6"], ["Envelope height", "71.4"], ["Printed mass bound (21 parts)", "75.3 g"], ["Modelled total, published masses", "190.5 g"]]
     s.table(9.12, 1.65, [2.3, 1.3], rows, size=9, header=False, pad=0.05)
-    bullets(s, 9.12, 4.35, 3.6, 1.55, ["23 native part files and 1 assembly: 118 solids, 117 fixed joints.", "Single master parameter source, written into every file.", dict(text="Purchased parts are placeholder envelopes.", color=AMBER)], size=9, after=3)
-    s.text(CM, 6.05, 12.33, 0.95, [dict(text="Built on 2026-12-20 as the primary Concept B design on the project lead's instruction. Design changes against the earlier FreeCAD master are proposed, not approved, and are listed on the next slides. Not structurally analysed, no tolerances, not manufacturing-ready.", color=TXT, after=3),
-                                    dict(text="The PDR drawings B-01 to B-08 and the integration renders (slides {#intmap} to {#intverify}) were made from the earlier master and still need regenerating for this assembly.", color=AMBER)], size=9.8)
+    bullets(s, 9.12, 4.35, 3.6, 1.55, ["Built from the master parameter file; 8 printed part types, 21 printed instances.", "Honeycomb plates and tray, I-section arms, no skids.", dict(text="Purchased parts and strap are placeholder envelopes.", color=AMBER)], size=9, after=3)
+    s.text(CM, 6.05, W - 2 * CM, 0.95, [dict(text="Chosen by the project lead on 2026-12-21 as the working design (Mechanical/Concept_B_CAD_LW). All changes against the first Concept B CAD are proposed, not approved. Not structurally analysed beyond the screening on slide {#cadstruct}; no print test; not manufacturing-ready.", color=TXT, after=3),
+                                    dict(text="Printed bound 75.3 g assumes 100% infill and is an upper bound; the 190.5 g total uses published masses for motors, battery, AIO and XT30 and 1 g per strap, and excludes fasteners, wires and solder.", color=AMBER)], size=9.5)
 
-    s = std(deck, "03  Primary design: Concept B CAD assembly", "Exploded assembly: every part is its own component", "concept", SRC)
+    s = std(deck, H3, "Exploded assembly: every part is its own component", "concept", SRC)
     mark(deck, s, "cadexp")
     s.image(os.path.join(CR, "ConceptB_CAD_02_exploded.png"), CM, 1.25, 8.6, 4.84, fit="contain", crop=(0, 34, 1920, 1080))
     panel(s, 9.3, 1.3, 3.53, 5.65, "Structure")
-    bullets(s, 9.43, 1.62, 3.3, 5.3, ["Native Assembly workbench: grounded chassis, 117 fixed joints, 118 links.", "A hidden exploded configuration driven by one parameter, explode_factor (diagonal 251.6 to 436.8 mm).",
-                                       "Each printed part is a separate PartDesign body in its own file, with named features and a Params spreadsheet.", "Hardware (M3 and M2 screws, nuts) is modelled and placed at hole centres.",
-                                       dict(text="Not tested: opening in the FreeCAD GUI, other CAD packages, slicing.", color=AMBER)], size=9.5, after=5)
+    bullets(s, 9.43, 1.62, 3.3, 5.3, ["Native Assembly workbench: grounded chassis, fixed joints, one hidden exploded configuration.", "Each printed part is its own PartDesign body and file; STEP exports of every part and the assembly are in the CAD folder for SolidWorks.",
+                                       "Motor and cassette are a service module: two M3 screws free it from the arm, so the motor M2 screws are fitted on the bench.",
+                                       dict(text="Not tested: other CAD packages, slicing.", color=AMBER)], size=9.5, after=5)
 
-    s = std(deck, "03  Primary design: Concept B CAD assembly", "Design changes against the earlier master, and what each one costs", "mix", SRC + " All changes proposed, not approved.")
+    s = std(deck, H3, "Changes against the first Concept B CAD, and what each costs", "mix", SRC + " All changes proposed, not approved.")
     mark(deck, s, "cadchg")
-    rows = [["#", "Change", "Reason", "Cost"],
-            ["1", "Plates 64 \u00d7 64 to 82 \u00d7 58 mm, chamfered", "Room for tray posts, FC posts and the arm clamp pattern", "More printed mass"],
-            ["2", "Plate gap 21 to 6 mm; arms clamped between plates", "Old spacing left arms unsupported and was not tied to a hole pattern", "Battery can no longer sit between plates"],
-            ["3", "Battery in an underslung strapped tray", "Only placement that fits a 64 \u00d7 28 \u00d7 20 mm pack with a 6 mm gap; matches the Blender concept", "Height about 75 mm (spec quoted 28 mm); lead and strap routing open"],
-            ["4", "Arm width 12 to 15 mm", "M3 clamp holes, nut traps, lead groove with 1.6 mm walls", "More mass"],
-            ["5", "Cassette 26 to 36 mm, bolt pitch 19 to 28 mm", "Two M3 cassette bolts clear of the 16 mm M2 pattern and 7 mm bore", ""],
-            ["6", "Hatch 39.2 mm square, top below the prop disc", "Earlier hatch overlapped the clamp plates and the prop plane", "0.5 mm to AIO, 0.96 mm to clamp plates"],
-            ["7", "Skids plus 4 identical struts; strut flange doubles as arm clamp plate", "Removes separate leg fasteners", "Strut coupled to the arm clamp bolts; cantilevered flange"],
-            ["8", "Cable routing: lead groove, pocket under motor, tie slots", "Lead path verified with a rigid-tube test", "Bundle size assumed"],
-            ["9", "Clamp screws M3\u00d718 to M3\u00d720", "Thread engagement through the plate stack", ""]]
-    s.table(CM, 1.3, [0.4, 4.2, 4.6, 3.13], rows, size=9, pad=0.055, maxh=4.6)
-    s.text(CM, 6.0, W - 2 * CM, 0.95, [dict(text="Total effect: printed mass bound 77.2 g to 109.7 g; modelled total 222.9 g, above the 137 to 178 g mass budget used earlier in this review.", color=AMBER, after=3),
-                                         dict(text="The three battery placements in the project (spec top-mounted, Blender underslung, earlier FreeCAD between plates) are now reduced to one; confirm with the project lead (R-14).", color=MUTED)], size=10)
+    rows = [["#", "Change", "Reason", "Cost / risk"],
+            ["1", "Skids removed; each strut ends in a 12 \u00d7 10 mm foot pad", "Saves 9.4 g and 8 fasteners", "Four-point stance on a 63 mm square; ground clearance under tray 6 mm"],
+            ["2", "Arm: concave taper 15 to 10 mm, regained to 12 mm at the outer bolt; I-section (1.6 mm flanges, 2.4 mm web) over r = 55 to 76 mm", "Arm 6.53 to 5.31 g each", "Thin PLA; bridges of 5 mm; thin wall where groove meets taper (about 0.8 mm)"],
+            ["3", "Plates 3.0 to 2.4 mm with clipped honeycomb, 1.2 mm border, solid rings round bolts and clamp bands", "Bottom 16.5 to 8.4 g, top 15.3 to 9.1 g", "Ribs 1.4 to 1.6 mm; no stress analysis beyond screening"],
+            ["4", "Battery tray: 1.2 mm floor and walls, clipped honeycomb floor, hollow posts", "15.4 to 8.1 g", "Pack rests on 1.6 mm ribs; strap zones solid"],
+            ["5", "Strap modelled (placeholder, 1.5 mm assumed) through the existing slots", "Closes the unmodelled strap (R-18)", "Real strap thickness unknown"],
+            ["6", "Cosmetic three-blade prop models for viewing only", "Visual", "Not a fit or performance model"]]
+    s.table(CM, 1.3, [0.4, 4.6, 3.6, 3.73], rows, size=9, pad=0.055, maxh=4.5)
+    s.text(CM, 5.95, W - 2 * CM, 1.0, [dict(text="Net effect: printed bound 109.7 g to 75.3 g (-31%). The first Concept B CAD, the earlier FreeCAD master and the Blender layout are all superseded by this design and kept only for reference.", color=AMBER, after=3),
+                                         dict(text="The strut flange still doubles as the arm clamp plate, so a strut load goes through the clamp bolts (to be checked on the structural slide).", color=MUTED)], size=10)
 
-    s = std(deck, "03  Primary design: Concept B CAD assembly", "Printed-part schedule and print readiness", "concept", SRC + " Mass = 1.24 g/cm3 \u00d7 volume, 100% infill upper bound, not slicer output.")
+    s = std(deck, H3, "Printed-part schedule and print readiness", "concept", SRC + " Mass = 1.24 g/cm3 \u00d7 volume, 100% infill upper bound, not slicer output.")
     mark(deck, s, "cadsched")
     rows = [["ID", "Part", "Qty", "Mass each (g)", "Notes", "Readiness"],
-            ["CB01", "Bottom plate", "1", "16.47", "Spacer bosses, battery-lead window", cell("Fit-check print", GREEN)],
-            ["CB02", "Top plate", "1", "15.28", "FC posts, cable window, tray access holes", cell("Fit-check print", GREEN)],
+            ["CB01", "Bottom plate", "1", "8.37", "2.4 mm honeycomb; solid rings and clamp bands", cell("Fit-check print", GREEN)],
+            ["CB02", "Top plate", "1", "9.12", "Honeycomb outside the hatch footprint", cell("Fit-check print", GREEN)],
             ["CB03", "Hatch", "1", "7.65", "0.96 mm to clamp plates; thin walls", cell("Fit-check print", GREEN)],
-            ["CB04", "Arm", "4", "6.53", "Clamped PLA joint; 1.6 mm walls round lead groove", cell("Needs engineering", RED)],
-            ["CB05", "Motor cassette", "4", "2.37", "16 mm M2 pattern, 7 mm bore", cell("Fit-check print", GREEN)],
+            ["CB04", "Arm", "4", "5.31", "Tapered I-section; clamped PLA joint", cell("Needs engineering", RED)],
+            ["CB05", "Motor cassette", "4", "2.37", "9 mm M2 pattern, 7 mm bore", cell("Fit-check print", GREEN)],
             ["CB06", "Arm clamp plate", "4", "0.33", "Nut traps shared with strut", cell("Fit-check print", GREEN)],
-            ["CB07", "Landing strut", "4", "2.13", "Flange cantilevered past plate edge", cell("Needs engineering", RED)],
-            ["CB08", "Skid", "2", "4.70", "84 \u00d7 12 \u00d7 4 mm", cell("Fit-check print", GREEN)],
-            ["CB09", "Battery tray", "1", "15.41", "0.3 mm floor gap to pack: check tolerance", cell("Fit-check print", GREEN)]]
-    s.table(CM, 1.3, [0.7, 1.8, 0.5, 1.3, 5.6, 2.43], rows, size=9.5, pad=0.06, maxh=4.2)
-    s.text(CM, 5.6, W - 2 * CM, 1.35, [dict(text="Fit-check print means a PLA print to check geometry and clearances, with no load and no flight. It does not mean the part is released.", color=TXT, after=4),
-                                         dict(text="Purchased placeholders: motor, prop (swept disc), battery, AIO (outline unpublished), XT30 lead, capacitor. Fastener lengths and supplier are assumptions; heat-set inserts are unselected.", color=AMBER, after=4),
-                                         dict(text="Full list with volumes: Mechanical/Concept_B_CAD/docs/BOM_ConceptB_CAD.xlsx (does not replace the project BOM).", color=MUTED)], size=9.8)
+            ["CB07", "Landing strut", "4", "2.50", "Foot pad; flange cantilevered past plate edge", cell("Needs engineering", RED)],
+            ["CB09", "Battery tray", "1", "8.08", "Honeycomb floor, hollow posts, 1.2 mm walls", cell("Fit-check print", GREEN)]]
+    s.table(CM, 1.3, [0.7, 1.8, 0.5, 1.3, 5.6, 2.43], rows, size=9.5, pad=0.06, maxh=4.0)
+    s.text(CM, 5.45, W - 2 * CM, 1.5, [dict(text="Fit-check print means a PLA print to check geometry and clearances, with no load and no flight. It does not mean the part is released. CB08 (skid) no longer exists.", color=TXT, after=4),
+                                         dict(text="Purchased placeholders: motor, prop (swept disc), battery, AIO (outline unpublished), XT30 lead, capacitor, strap. Fastener lengths and supplier are assumptions; the CAD fastener set weighs 6 g in nylon or 43 g in steel (decision needed).", color=AMBER, after=4),
+                                         dict(text="Full list: Mechanical/Concept_B_CAD_LW/docs/BOM_ConceptB_CAD.xlsx (does not replace the project BOM).", color=MUTED)], size=9.8)
 
-    s = std(deck, "03  Primary design: Concept B CAD assembly", "Inspection: no interference, tight clearances, access limits", "est", SRC)
+    s = std(deck, H3, "Inspection: no interference, tight clearances, access limits", "est", SRC + " Cable-path test was not re-run for this variant (too slow with the honeycomb plates): the cable result is from the first CAD.")
     mark(deck, s, "cadinsp")
     rows = [["Check", "Result", "Caveat"],
-            ["Interference, 118 solids", cell("0 overlapping pairs; 38 designed face contacts", GREEN), "Zero overlap is not proof of fit"],
+            ["Interference, all solids", cell("0 overlapping pairs", GREEN), "Zero overlap is not proof of fit"],
             ["Battery to tray", "0.5 mm per side, 0.3 mm floor", "Candidate pack size; swell and shrink-wrap unknown"],
             ["Hatch to AIO", "0.5 mm", "AIO outline and height are placeholders"],
             ["Hatch to clamp plates (\u00d74)", cell("0.96 mm", AMBER), "First thing to check on a fit print"],
-            ["Hatch to prop disc", "3.26 mm plan; 10.6 mm minimum in 3D", "Earlier master: 3.75 mm with vertical overlap. Real prop and flow not assessed"],
-            ["Motor and fastener alignment", "0.000 mm", "By construction, not a measurement; printed holes will shrink"],
-            ["Cable paths (rigid-tube test)", "Motor leads 77.9 mm and battery lead 35.7 mm clear", "Bundle diameters assumed; connectors and strain relief not modelled"],
-            ["Fastener access", cell("FC and 16 motor M2 screws blocked in the assembled state", RED), "Hatch off for the FC; cassette off for a motor swap"],
-            ["Tool", cell("M3 socket needs 2.5 mm hex; BOM lists 1.5 mm", AMBER), "Resolve against the delivered fasteners"],
-            ["Disassembly", "Complete sequence found by automatic access test", "Feasibility only; wiring not considered"]]
+            ["Hatch to prop disc", "3.26 mm plan; 11.1 mm minimum in 3D", "Real prop and flow not assessed"],
+            ["Tray to ground", "6.0 mm", "Struts end in pads; no skids"],
+            ["Motor M2 screws (16)", "Under the arm: fitted on the bench", "Motor swap = remove cassette (2 M3 screws); closes R-17"],
+            ["FC M2 screws", "Reached after removing the hatch", "By design; hatch is the access cover"],
+            ["Tool", cell("M3 socket needs 2.5 mm hex; BOM lists 1.5 mm", AMBER), "Correct the BOM tool line"],
+            ["Cable paths", cell("Not re-run for this variant", AMBER), "First CAD: 77.9 mm motor path vs 120 mm lead, clear"]]
     s.table(CM, 1.3, [2.6, 4.6, 5.13], rows, size=9, pad=0.055, maxh=4.9)
-    s.text(CM, 6.35, W - 2 * CM, 0.65, "Verified in a fresh process: all 236 links resolve, 23 parts reopen as single valid solids, STEP re-import volume error 0.0%, STL watertight (volume error 0.2% or less), explode and hide toggles work. A parameter change (motor spacing 46.7 to 50.7 mm) rebuilt cleanly in a scratch copy; editing only the assembly file's parameters does not change part geometry.", size=9, color=MUTED)
+    s.text(CM, 6.35, W - 2 * CM, 0.65, "Verified in a fresh process: links resolve, parts reopen as single valid solids, STEP re-import and STL checks pass (docs/VERIFICATION.md). A joint-frame parameter change rebuilt cleanly in a scratch copy; editing only the assembly file's parameters does not change part geometry.", size=9, color=MUTED)
 
-    s = std(deck, "03  Primary design: Concept B CAD assembly", "Mass growth erodes the thrust margin (screening only)", "est",
-            "Arithmetic on the scaled screening thrust (propulsion_screening.json): total maximum thrust 302.4 gf at 11.1 V and 389.7 gf at 12.6 V, scaled from one published datum for a different prop and voltage. Mass 222.9 g from the CAD BOM excludes fasteners, wires, solder and strap.")
+    s = std(deck, H3, "Mass and thrust margin (screening, not validated)", "est",
+            "Sources: reports/simulation_rebaseline_2026-12-21.md and reports/propulsion_margin_2026-12-21.md. No published thrust data exists for this motor and prop on 3S: two independent estimates disagree by up to 1.8\u00d7, and a thrust-stand test is required before any figure is relied on.")
     mark(deck, s, "cadmass")
-    rows = [["Case", "Mass (g)", "Hover thrust per motor (gf)", "T/W at 11.1 V", "T/W at 12.6 V"],
-            ["Earlier mass budget, low", "137.5", "34", "2.20", "2.83"],
-            ["Earlier mass budget, high", "178.4", "45", "1.70", "2.18"],
-            [cell("Concept B CAD, modelled total", WHITE, True), cell("222.9", WHITE, True), cell("56", WHITE, True), cell("1.36", AMBER, True), cell("1.75", AMBER, True)]]
-    s.table(CM, 1.4, [3.6, 1.6, 3.2, 1.9, 2.03], rows, size=11, pad=0.09)
-    panel(s, CM, 3.3, 6.0, 3.65, "Reading", tcolor=AMBER)
-    bullets(s, CM + 0.14, 3.62, 5.75, 3.3, ["The new geometry is about 45 g heavier than the 178 g upper estimate, mostly from larger plates, wider arms, struts and the tray.", "Thrust-to-weight falls below the usual 2:1 rule of thumb at the lower voltage, on low-confidence scaling.",
-                                              "Fasteners, wires, solder and strap are not yet in the mass, so the real number will be higher."], size=10, after=6)
-    panel(s, 6.83, 3.3, 6.0, 3.65, "Actions", tcolor=CYAN)
-    bullets(s, 6.97, 3.62, 5.75, 3.3, ["Thrust-stand test on the exact motor and prop, as already required (risk R-04).", "Lightening pass on plates and arms with the slicer mass (25 to 40% infill), and re-check CG.",
-                                         "Re-baseline the simulation to the measured mass (risk R-02).", "Treat this as a design-review item for the project lead before any purchase beyond stage 1."], size=10, after=6)
+    rows = [["Mass case", "Mass (g)", "T/W, estimate (a) 302 gf total", "T/W, estimate (b) nominal 540 gf total"],
+            ["Printed 25% infill + 6 g hardware", "139.5", "2.17", "3.87"],
+            ["Printed 40% infill + 8 g hardware", "155.8", "1.94", "3.47"],
+            ["CAD, 100% infill, published masses", "190.5", "1.59", "2.83"],
+            ["100% infill, 8 g hardware", "201", "1.50", "2.69"],
+            [cell("100% infill, CAD fasteners in steel", WHITE, True), cell("239.8", WHITE, True), cell("1.26", AMBER, True), cell("2.25", AMBER, True)]]
+    s.table(CM, 1.4, [4.0, 1.4, 3.5, 3.43], rows, size=10.5, pad=0.08)
+    panel(s, CM, 3.75, 6.0, 3.2, "Reading", tcolor=AMBER)
+    bullets(s, CM + 0.14, 4.07, 5.75, 2.85, ["The old simulation used 350 g; the real aircraft is likely 140 to 200 g.", "Steel fasteners from the CAD would add 43 g; nylon 6 g (not suitable for primary loads).",
+                                               "The existing control gains stay stable across 32 runs, but a 0.7 rad/s kick needed rescaled gains to settle within 2 s at the heaviest case."], size=10, after=6)
+    panel(s, 6.83, 3.75, 6.0, 3.2, "Actions", tcolor=CYAN)
+    bullets(s, 6.97, 4.07, 5.75, 2.85, ["Thrust-stand test on the exact motor and prop (R-04, R-19) before relying on any T/W.", "Decide the fastener material and count; weigh the real parts.",
+                                          "Adopt a measured-mass simulation baseline after weighing (R-02).", "Slice for real infill mass; 25 to 40% may be optimistic for 1.2 to 2.4 mm walls."], size=10, after=6)
+
+    # structural screening slide: content comes from PDR/supporting/structural_slide.json (written from reports/structural after review)
+    import json as _json
+    sp = os.path.join(ROOT, "PDR", "supporting", "structural_slide.json")
+    s = std(deck, H3, "Structural screening: printed parts (screening level)", "est",
+            "Source: reports/structural/structural_screening_2026-12-21.md. Screening-level analysis of a concept model; PLA properties from cited data, FDM anisotropy derated; not a certification and not a flight-readiness claim.")
+    mark(deck, s, "cadstruct")
+    if os.path.exists(sp):
+        J = _json.load(open(sp))
+        rows = [["Part / load case", "Result", "Margin", "Recommendation"]] + [[r[0], r[1], r[2], r[3]] for r in J["rows"]]
+        s.table(CM, 1.3, [3.0, 3.6, 1.5, 4.23], rows, size=9, pad=0.055, maxh=4.6)
+        s.text(CM, 6.0, W - 2 * CM, 0.95, [dict(text=J["note"], color=AMBER, after=3)], size=9.8)
+    else:
+        s.text(CM, 1.6, W - 2 * CM, 1.0, "Structural screening not yet complete when this deck was built.", color=AMBER, size=14)
     return deck
 
 

@@ -5,7 +5,7 @@ Units millimetres. Generated 2026-12-20 from the FreeCAD masters; open `PPDrone_
 | Folder | Source | Notes |
 |---|---|---|
 | `Concept_B_Original/` | `Mechanical/Concept_B_CAD/` | Skids, rectangular arms, 3 mm solid plates, solid tray floor. 114 solids. |
-| `Concept_B_Lightweight/` | `Mechanical/Concept_B_CAD_LW/` | No skids, tapered I-section arms, 2.4 mm honeycomb plates, honeycomb tray. 104 solids. Proposed, not approved. |
+| `Concept_B_Lightweight/` | `Mechanical/Concept_B_CAD_LW/` | No skids, tapered I-section arms, 2.4 mm honeycomb plates, honeycomb tray. 106 solids (adds 2 strap placeholders). Proposed, not approved. |
 
 - The assembly STEP is a flat set of solids in assembled positions (no joints or mates carry over); each part is a separate solid. It contains printed parts, fasteners and purchased-part placeholder envelopes (motor, battery, AIO board, XT30, capacitor). Propellers (disc envelopes and cosmetic models) are excluded.
 - Purchased parts are simple envelopes from published dimensions, not manufacturer models. Fastener lengths, strap and wiring are assumptions.

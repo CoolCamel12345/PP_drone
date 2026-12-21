@@ -221,7 +221,7 @@ out["fastener_access"] = acc
 
 # ---------------- 7. masses / CG ----------------
 rho = 1.24e-3  # g/mm3 (PLA, assumption) as upper bound at 100 % infill
-pub_mass = {"Motor": 9.1, "Prop": 1.18, "Battery": 62.0, "AIO_FC": 5.58, "XT30_Lead": 4.5, "Capacitor": 0.0}
+pub_mass = {"Motor": 9.1, "Prop": 1.18, "Battery": 62.0, "AIO_FC": 5.58, "XT30_Lead": 4.5, "Capacitor": 0.0, "Strap": 1.0}
 rows = []
 for i in I:
     sh = S[i["name"]]
@@ -231,7 +231,7 @@ for i in I:
     elif i["kind"] == "purchased":
         key = [k for k in pub_mass if i["name"].startswith(k)][0]
         m = pub_mass[key]
-        basis = "published mass" if m else "not published (0 used)"
+        basis = ("ASSUMPTION 1 g per strap (not published)" if key == "Strap" else "published mass") if m else "not published (0 used)"
     else:
         m = 0.0
         basis = "fastener mass not modelled"

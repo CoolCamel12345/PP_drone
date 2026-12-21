@@ -1,13 +1,13 @@
 {
- "root": "/Users/warrenschindler/Documents/PP_drone/PP_drone/Mechanical/Concept_B_CAD",
- "links_total": 236,
+ "root": "/Users/warrenschindler/Documents/PP_drone/PP_drone/Mechanical/Concept_B_CAD_LW",
+ "links_total": 220,
  "links_unresolved": [],
  "links_outside_root": [],
- "joints": 117,
+ "joints": 109,
  "asm_invalid": [],
  "explode": {
-  "diag_factor0": 251.64,
-  "diag_factor1": 436.77,
+  "diag_factor0": 250.65,
+  "diag_factor1": 423.44,
   "toggles": true
  },
  "hide_show": {
@@ -20,31 +20,31 @@
    "bodies": 1,
    "solids": 1,
    "valid": true,
-   "volume_mm3": 13283.667,
+   "volume_mm3": 6748.104,
    "feature_errors": [],
-   "sketches_fully_constrained": true,
-   "step_volume_mm3": 13283.667,
+   "sketches_fully_constrained": false,
+   "step_volume_mm3": 6748.104,
    "step_vol_err_pct": 0.0,
    "step_ok": true,
    "stl": "stl/CB01_BottomPlate.stl",
    "stl_watertight_solid": true,
-   "stl_facets": 5248,
-   "stl_vol_err_pct": 0.003
+   "stl_facets": 26368,
+   "stl_vol_err_pct": 0.014
   },
   "CB02_TopPlate": {
    "bodies": 1,
    "solids": 1,
    "valid": true,
-   "volume_mm3": 12323.373,
+   "volume_mm3": 7358.635,
    "feature_errors": [],
-   "sketches_fully_constrained": true,
-   "step_volume_mm3": 12323.373,
+   "sketches_fully_constrained": false,
+   "step_volume_mm3": 7358.635,
    "step_vol_err_pct": 0.0,
    "step_ok": true,
    "stl": "stl/CB02_TopPlate.stl",
    "stl_watertight_solid": true,
-   "stl_facets": 6816,
-   "stl_vol_err_pct": 0.001
+   "stl_facets": 28976,
+   "stl_vol_err_pct": 0.009
   },
   "CB03_Hatch": {
    "bodies": 1,
@@ -65,16 +65,16 @@
    "bodies": 1,
    "solids": 1,
    "valid": true,
-   "volume_mm3": 5263.759,
+   "volume_mm3": 4284.104,
    "feature_errors": [],
    "sketches_fully_constrained": true,
-   "step_volume_mm3": 5263.759,
+   "step_volume_mm3": 4284.104,
    "step_vol_err_pct": 0.0,
    "step_ok": true,
    "stl": "stl/CB04_Arm.stl",
    "stl_watertight_solid": true,
-   "stl_facets": 1348,
-   "stl_vol_err_pct": 0.008
+   "stl_facets": 1620,
+   "stl_vol_err_pct": 0.009
   },
   "CB05_MotorCassette": {
    "bodies": 1,
@@ -110,46 +110,31 @@
    "bodies": 1,
    "solids": 1,
    "valid": true,
-   "volume_mm3": 1721.428,
+   "volume_mm3": 2014.414,
    "feature_errors": [],
    "sketches_fully_constrained": true,
-   "step_volume_mm3": 1721.428,
+   "step_volume_mm3": 2014.414,
    "step_vol_err_pct": 0.0,
    "step_ok": true,
    "stl": "stl/CB07_LandingStrut.stl",
    "stl_watertight_solid": true,
-   "stl_facets": 880,
-   "stl_vol_err_pct": 0.005
-  },
-  "CB08_Skid": {
-   "bodies": 1,
-   "solids": 1,
-   "valid": true,
-   "volume_mm3": 3790.668,
-   "feature_errors": [],
-   "sketches_fully_constrained": true,
-   "step_volume_mm3": 3790.668,
-   "step_vol_err_pct": 0.0,
-   "step_ok": true,
-   "stl": "stl/CB08_Skid.stl",
-   "stl_watertight_solid": true,
-   "stl_facets": 1044,
-   "stl_vol_err_pct": 0.007
+   "stl_facets": 604,
+   "stl_vol_err_pct": 0.002
   },
   "CB09_BatteryTray": {
    "bodies": 1,
    "solids": 1,
    "valid": true,
-   "volume_mm3": 12425.706,
+   "volume_mm3": 6517.268,
    "feature_errors": [],
-   "sketches_fully_constrained": true,
-   "step_volume_mm3": 12425.706,
+   "sketches_fully_constrained": false,
+   "step_volume_mm3": 6517.268,
    "step_vol_err_pct": 0.0,
    "step_ok": true,
    "stl": "stl/CB09_BatteryTray.stl",
    "stl_watertight_solid": true,
-   "stl_facets": 2336,
-   "stl_vol_err_pct": 0.051
+   "stl_facets": 12396,
+   "stl_vol_err_pct": 0.054
   },
   "HW_M2_Nut": {
    "bodies": 1,
@@ -360,11 +345,26 @@
    "stl_watertight_solid": true,
    "stl_facets": 248,
    "stl_vol_err_pct": 0.166
+  },
+  "PH07_Strap": {
+   "bodies": 1,
+   "solids": 1,
+   "valid": true,
+   "volume_mm3": 1737.0,
+   "feature_errors": [],
+   "sketches_fully_constrained": true,
+   "step_volume_mm3": 1737.0,
+   "step_vol_err_pct": 0.0,
+   "step_ok": true,
+   "stl": "stl/reference_nonprinted/PH07_Strap.stl",
+   "stl_watertight_solid": true,
+   "stl_facets": 32,
+   "stl_vol_err_pct": 0.0
   }
  },
  "assembly_step": {
-  "solids": 118,
+  "solids": 110,
   "valid": true,
-  "volume_mm3": 176477.2
+  "volume_mm3": 151671.1
  }
 }

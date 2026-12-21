@@ -11,7 +11,7 @@ PUB = {"PH01_Motor_XING2_1404": 9.1, "PH02_Prop_Hurricane3016": 1.18, "PH03_Batt
 DESC = {"CB01_BottomPlate": "Bottom plate, spacer bosses, battery-lead window", "CB02_TopPlate": "Top plate, FC posts, cable window, tray access holes",
         "CB03_Hatch": "FC hatch / enclosure with sensor and antenna provisions", "CB04_Arm": "Arm with clamp, cassette holes, lead groove",
         "CB05_MotorCassette": "Motor mounting cassette (16 mm M2 pattern, 7 mm bore)", "CB06_ArmClampPlate": "Arm clamp / reinforcement plate",
-        "CB07_LandingStrut": "Landing strut (flange doubles as arm clamp)", "CB08_Skid": "Skid", "CB09_BatteryTray": "Underslung battery tray with strap slots",
+        "CB07_LandingStrut": "Landing strut (flange doubles as arm clamp)", "CB09_BatteryTray": "Underslung battery tray with strap slots",
         "PH01_Motor_XING2_1404": "Motor (placeholder envelope, CANDIDATE)", "PH02_Prop_Hurricane3016": "Propeller (swept disc envelope, CANDIDATE)",
         "PH03_Battery_3S650": "3S 650 mAh battery (envelope, CANDIDATE)", "PH04_AIO_FC_26x26": "26x26 AIO flight controller (PLACEHOLDER outline)",
         "PH05_XT30_Lead": "XT30 pigtail (PLACEHOLDER envelope)", "PH06_Capacitor": "Capacitor (PLACEHOLDER)"}

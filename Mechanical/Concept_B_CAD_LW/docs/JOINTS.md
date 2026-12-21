@@ -2,7 +2,7 @@
 
 `assembly/PPDrone_ConceptB_Assembly.FCStd` uses the native FreeCAD Assembly workbench: one `Assembly::AssemblyObject`, a `JointGroup`, a `GroundedJoint` on the bottom plate, and one **Fixed** joint per child. Joint references point at external-file `App::Link` objects, which link to the part files in `parts/`.
 
-- Structure is **flat**: 118 links under the assembly, 117 Fixed joints plus one grounded. Logical grouping exists only in the `Exploded_View` App::Part (sub-Parts) and in `docs/assembly_instances.json`.
+- Structure is **flat**: 110 links under the assembly, 109 Fixed joints plus one grounded. Logical grouping exists only in the `Exploded_View` App::Part (sub-Parts) and in `docs/assembly_instances.json`.
 - Each child joint frame (`Placement1`) has its translation expression-bound to `Params.*` in the assembly file, so changing those cells moves joint frames only. Part geometry changes come from the Params sheet inside each part file, or from a rebuild (`scripts/rebuild_assembly.sh` after editing `scripts/cb_params.py`; see VERIFICATION.md).
 - Fixed joints model a rigid bolted stack. No sliding, rotating or compliance is modelled (motors do not spin, the prop is static).
 - Quirk: the first in-process solve can leave strut orientation wrong; `finalize_assembly.py` reopens and re-solves until the error is below 1e-4 and stores the result. If you edit joints in the GUI, press Solve again.
@@ -12,10 +12,10 @@
 |---|---|
 | Chassis | 3 |
 | Electronics | 2 |
-| BatterySystem | 3 |
-| Hardware | 84 |
+| BatterySystem | 5 |
+| Hardware | 76 |
 | ArmModule_FL | 5 |
-| LandingGear | 6 |
+| LandingGear | 4 |
 | ArmModule_FR | 5 |
 | ArmModule_RR | 5 |
 | ArmModule_RL | 5 |
@@ -28,6 +28,8 @@
 | Capacitor | BottomPlate | (-4, 0, plate_t) | 0.0 |
 | BatteryTray | BottomPlate | (0, 0, -tray_H) | 0.0 |
 | Battery | BatteryTray | (0, 0, tray_floor_t+batt_clear_z) | 0.0 |
+| Strap_0 | BatteryTray | (strap_x, 0, 0) | 0.0 |
+| Strap_1 | BatteryTray | (-strap_x, 0, 0) | 0.0 |
 | XT30_Lead | Battery | (-(battery_L/2), 0, battery_H) | 0 |
 | Screw_M3x6_tray_0 | BottomPlate | (tray_post_x, tray_post_y, plate_t) | 0.0 |
 | Nut_M3_tray_0 | BatteryTray | (tray_post_x, tray_post_y, tray_H-m3_nut_t) | 0.0 |
@@ -129,13 +131,3 @@
 | Screw_M2x6_motor_RL_1 | Cassette_RL | (motor_pattern/2, -motor_pattern/2, m2_cb_depth) | 0.0 |
 | Screw_M2x6_motor_RL_2 | Cassette_RL | (-motor_pattern/2, motor_pattern/2, m2_cb_depth) | 0.0 |
 | Screw_M2x6_motor_RL_3 | Cassette_RL | (-motor_pattern/2, -motor_pattern/2, m2_cb_depth) | 0.0 |
-| Skid_L | BottomPlate | (0, skid_y, z_ground+plate_t) | 0.0 |
-| Skid_R | BottomPlate | (0, -skid_y, z_ground+plate_t) | 0.0 |
-| Screw_M3x6_foot_FL | Skid_L | (skid_foot_x, 0, m3_head_k+0.4) | 0.0 |
-| Nut_M3_foot_FL | Strut_FL | (strut_run, 0, 0) | 0.0 |
-| Screw_M3x6_foot_FR | Skid_R | (skid_foot_x, 0, m3_head_k+0.4) | 0.0 |
-| Nut_M3_foot_FR | Strut_FR | (strut_run, 0, 0) | 0.0 |
-| Screw_M3x6_foot_RR | Skid_R | (-skid_foot_x, 0, m3_head_k+0.4) | 0.0 |
-| Nut_M3_foot_RR | Strut_RR | (strut_run, 0, 0) | 0.0 |
-| Screw_M3x6_foot_RL | Skid_L | (-skid_foot_x, 0, m3_head_k+0.4) | 0.0 |
-| Nut_M3_foot_RL | Strut_RL | (strut_run, 0, 0) | 0.0 |

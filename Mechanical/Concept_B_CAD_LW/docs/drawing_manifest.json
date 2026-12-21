@@ -4,7 +4,7 @@
   "kind": "assembly",
   "span_x": 169.89,
   "span_y": 169.89,
-  "z_min": -39.4,
+  "z_min": -36.0,
   "z_max": 35.4,
   "prop_plane_z": 32.65
  },
@@ -13,7 +13,7 @@
   "kind": "assembly",
   "span_x": 169.89,
   "span_y": 169.89,
-  "z_min": -39.4,
+  "z_min": -36.0,
   "z_max": 35.4,
   "prop_plane_z": 32.65
  },
@@ -22,7 +22,7 @@
   "kind": "overall",
   "x_mm": 82.0,
   "y_mm": 58.0,
-  "z_mm": 9.0,
+  "z_mm": 8.4,
   "source": "BRep bounding box via HLR projection"
  },
  {
@@ -35,97 +35,97 @@
     -36.4,
     -9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     -36.4,
     9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     -28.0,
     -9.0,
     1.2,
-    9.0
+    8.4
    ],
    [
     -28.0,
     9.0,
     1.2,
-    9.0
+    8.4
    ],
    [
     -25.46,
     -25.46,
     0.0,
-    3.0
+    2.4
    ],
    [
     -25.46,
     25.46,
     0.0,
-    3.0
+    2.4
    ],
    [
     -20.51,
     -20.51,
     0.0,
-    3.0
+    2.4
    ],
    [
     -20.51,
     20.51,
     0.0,
-    3.0
+    2.4
    ],
    [
     20.51,
     -20.51,
     0.0,
-    3.0
+    2.4
    ],
    [
     20.51,
     20.51,
     0.0,
-    3.0
+    2.4
    ],
    [
     25.46,
     -25.46,
     0.0,
-    3.0
+    2.4
    ],
    [
     25.46,
     25.46,
     0.0,
-    3.0
+    2.4
    ],
    [
     28.0,
     -9.0,
     1.2,
-    9.0
+    8.4
    ],
    [
     28.0,
     9.0,
     1.2,
-    9.0
+    8.4
    ],
    [
     36.4,
     -9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     36.4,
     9.0,
     0.0,
-    3.0
+    2.4
    ]
   ]
  },
@@ -151,10 +151,10 @@
   "sheet": "CB-01",
   "kind": "param",
   "alias": "plate_t",
-  "value": 3.0,
+  "value": 2.4,
   "unit": "mm",
   "status": "cyan",
-  "note": "SPEC plate thickness"
+  "note": "LW plate thickness (was 3.0)"
  },
  {
   "sheet": "CB-01",
@@ -296,7 +296,7 @@
   "kind": "overall",
   "x_mm": 82.0,
   "y_mm": 58.0,
-  "z_mm": 9.0,
+  "z_mm": 8.4,
   "source": "BRep bounding box via HLR projection"
  },
  {
@@ -309,97 +309,97 @@
     -36.4,
     -9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     -36.4,
     9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     -28.0,
     -9.0,
     1.2,
-    9.0
+    8.4
    ],
    [
     -28.0,
     9.0,
     1.2,
-    9.0
+    8.4
    ],
    [
     -25.46,
     -25.46,
     0.0,
-    3.0
+    2.4
    ],
    [
     -25.46,
     25.46,
     0.0,
-    3.0
+    2.4
    ],
    [
     -20.51,
     -20.51,
     0.0,
-    3.0
+    2.4
    ],
    [
     -20.51,
     20.51,
     0.0,
-    3.0
+    2.4
    ],
    [
     20.51,
     -20.51,
     0.0,
-    3.0
+    2.4
    ],
    [
     20.51,
     20.51,
     0.0,
-    3.0
+    2.4
    ],
    [
     25.46,
     -25.46,
     0.0,
-    3.0
+    2.4
    ],
    [
     25.46,
     25.46,
     0.0,
-    3.0
+    2.4
    ],
    [
     28.0,
     -9.0,
     1.2,
-    9.0
+    8.4
    ],
    [
     28.0,
     9.0,
     1.2,
-    9.0
+    8.4
    ],
    [
     36.4,
     -9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     36.4,
     9.0,
     0.0,
-    3.0
+    2.4
    ]
   ]
  },
@@ -425,10 +425,10 @@
   "sheet": "CB-01",
   "kind": "param",
   "alias": "plate_t",
-  "value": 3.0,
+  "value": 2.4,
   "unit": "mm",
   "status": "cyan",
-  "note": "SPEC plate thickness"
+  "note": "LW plate thickness (was 3.0)"
  },
  {
   "sheet": "CB-01",
@@ -570,7 +570,7 @@
   "kind": "overall",
   "x_mm": 82.0,
   "y_mm": 58.0,
-  "z_mm": 8.0,
+  "z_mm": 7.4,
   "source": "BRep bounding box via HLR projection"
  },
  {
@@ -583,85 +583,85 @@
     -28.0,
     -9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     -28.0,
     9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     -25.46,
     -25.46,
     0.0,
-    3.0
+    2.4
    ],
    [
     -25.46,
     25.46,
     0.0,
-    3.0
+    2.4
    ],
    [
     -24.0,
     0.0,
     1.2,
-    3.0
+    2.4
    ],
    [
     -20.51,
     -20.51,
     0.0,
-    3.0
+    2.4
    ],
    [
     -20.51,
     20.51,
     0.0,
-    3.0
+    2.4
    ],
    [
     20.51,
     -20.51,
     0.0,
-    3.0
+    2.4
    ],
    [
     20.51,
     20.51,
     0.0,
-    3.0
+    2.4
    ],
    [
     24.0,
     0.0,
     1.2,
-    3.0
+    2.4
    ],
    [
     25.46,
     -25.46,
     0.0,
-    3.0
+    2.4
    ],
    [
     25.46,
     25.46,
     0.0,
-    3.0
+    2.4
    ],
    [
     28.0,
     -9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     28.0,
     9.0,
     0.0,
-    3.0
+    2.4
    ]
   ]
  },
@@ -675,25 +675,25 @@
     -36.4,
     -9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     -36.4,
     9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     36.4,
     -9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     36.4,
     9.0,
     0.0,
-    3.0
+    2.4
    ]
   ]
  },
@@ -706,26 +706,26 @@
    [
     -13.0,
     -13.0,
-    3.0,
-    6.4
+    2.4,
+    5.8
    ],
    [
     -13.0,
     13.0,
-    3.0,
-    6.4
+    2.4,
+    5.8
    ],
    [
     13.0,
     -13.0,
-    3.0,
-    6.4
+    2.4,
+    5.8
    ],
    [
     13.0,
     13.0,
-    3.0,
-    6.4
+    2.4,
+    5.8
    ]
   ]
  },
@@ -751,10 +751,10 @@
   "sheet": "CB-02",
   "kind": "param",
   "alias": "plate_t",
-  "value": 3.0,
+  "value": 2.4,
   "unit": "mm",
   "status": "cyan",
-  "note": "SPEC plate thickness"
+  "note": "LW plate thickness (was 3.0)"
  },
  {
   "sheet": "CB-02",
@@ -851,7 +851,7 @@
   "kind": "overall",
   "x_mm": 82.0,
   "y_mm": 58.0,
-  "z_mm": 8.0,
+  "z_mm": 7.4,
   "source": "BRep bounding box via HLR projection"
  },
  {
@@ -864,85 +864,85 @@
     -28.0,
     -9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     -28.0,
     9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     -25.46,
     -25.46,
     0.0,
-    3.0
+    2.4
    ],
    [
     -25.46,
     25.46,
     0.0,
-    3.0
+    2.4
    ],
    [
     -24.0,
     0.0,
     1.2,
-    3.0
+    2.4
    ],
    [
     -20.51,
     -20.51,
     0.0,
-    3.0
+    2.4
    ],
    [
     -20.51,
     20.51,
     0.0,
-    3.0
+    2.4
    ],
    [
     20.51,
     -20.51,
     0.0,
-    3.0
+    2.4
    ],
    [
     20.51,
     20.51,
     0.0,
-    3.0
+    2.4
    ],
    [
     24.0,
     0.0,
     1.2,
-    3.0
+    2.4
    ],
    [
     25.46,
     -25.46,
     0.0,
-    3.0
+    2.4
    ],
    [
     25.46,
     25.46,
     0.0,
-    3.0
+    2.4
    ],
    [
     28.0,
     -9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     28.0,
     9.0,
     0.0,
-    3.0
+    2.4
    ]
   ]
  },
@@ -956,25 +956,25 @@
     -36.4,
     -9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     -36.4,
     9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     36.4,
     -9.0,
     0.0,
-    3.0
+    2.4
    ],
    [
     36.4,
     9.0,
     0.0,
-    3.0
+    2.4
    ]
   ]
  },
@@ -987,26 +987,26 @@
    [
     -13.0,
     -13.0,
-    3.0,
-    6.4
+    2.4,
+    5.8
    ],
    [
     -13.0,
     13.0,
-    3.0,
-    6.4
+    2.4,
+    5.8
    ],
    [
     13.0,
     -13.0,
-    3.0,
-    6.4
+    2.4,
+    5.8
    ],
    [
     13.0,
     13.0,
-    3.0,
-    6.4
+    2.4,
+    5.8
    ]
   ]
  },
@@ -1032,10 +1032,10 @@
   "sheet": "CB-02",
   "kind": "param",
   "alias": "plate_t",
-  "value": 3.0,
+  "value": 2.4,
   "unit": "mm",
   "status": "cyan",
-  "note": "SPEC plate thickness"
+  "note": "LW plate thickness (was 3.0)"
  },
  {
   "sheet": "CB-02",
@@ -1520,7 +1520,7 @@
  {
   "sheet": "CB-04",
   "kind": "overall",
-  "x_mm": 69.044,
+  "x_mm": 69.04,
   "y_mm": 15.0,
   "z_mm": 6.0,
   "source": "BRep bounding box via HLR projection"
@@ -1553,6 +1553,20 @@
     80.04,
     0.0,
     2.4,
+    6.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "hole_group",
+  "dia": 7.0,
+  "count": 1,
+  "positions": [
+   [
+    66.04,
+    0.0,
+    3.4,
     6.0
    ]
   ]
@@ -1695,7 +1709,7 @@
  {
   "sheet": "CB-04",
   "kind": "overall",
-  "x_mm": 69.044,
+  "x_mm": 69.04,
   "y_mm": 15.0,
   "z_mm": 6.0,
   "source": "BRep bounding box via HLR projection"
@@ -1728,6 +1742,20 @@
     80.04,
     0.0,
     2.4,
+    6.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "hole_group",
+  "dia": 7.0,
+  "count": 1,
+  "positions": [
+   [
+    66.04,
+    0.0,
+    3.4,
     6.0
    ]
   ]
@@ -2444,34 +2472,28 @@
  {
   "sheet": "CB-07",
   "kind": "overall",
-  "x_mm": 23.25,
+  "x_mm": 25.0,
   "y_mm": 10.0,
-  "z_mm": 32.4,
+  "z_mm": 33.6,
   "source": "BRep bounding box via HLR projection"
  },
  {
   "sheet": "CB-07",
   "kind": "hole_group",
   "dia": 3.4,
-  "count": 3,
+  "count": 2,
   "positions": [
    [
     -3.5,
     0.0,
-    30.8,
-    32.4
+    32.0,
+    33.6
    ],
    [
     3.5,
     0.0,
-    30.8,
-    32.4
-   ],
-   [
-    12.0,
-    0.0,
-    -4.5,
-    -2.4
+    32.0,
+    33.6
    ]
   ]
  },
@@ -2479,7 +2501,7 @@
   "sheet": "CB-07",
   "kind": "param",
   "alias": "strut_H",
-  "value": 32.4,
+  "value": 33.6,
   "unit": "mm",
   "status": "cyan",
   "note": "DERIVED strut height foot bottom -> flange top"
@@ -2560,10 +2582,10 @@
   "sheet": "CB-07",
   "kind": "param",
   "alias": "foot_L",
-  "value": 8.5,
+  "value": 12.0,
   "unit": "mm",
   "status": "cyan",
-  "note": "strut foot pad radial length"
+  "note": "LW strut foot pad radial length (was 8.5)"
  },
  {
   "sheet": "CB-07",
@@ -2586,34 +2608,28 @@
  {
   "sheet": "CB-07",
   "kind": "overall",
-  "x_mm": 23.25,
+  "x_mm": 25.0,
   "y_mm": 10.0,
-  "z_mm": 32.4,
+  "z_mm": 33.6,
   "source": "BRep bounding box via HLR projection"
  },
  {
   "sheet": "CB-07",
   "kind": "hole_group",
   "dia": 3.4,
-  "count": 3,
+  "count": 2,
   "positions": [
    [
     -3.5,
     0.0,
-    30.8,
-    32.4
+    32.0,
+    33.6
    ],
    [
     3.5,
     0.0,
-    30.8,
-    32.4
-   ],
-   [
-    12.0,
-    0.0,
-    -4.5,
-    -2.4
+    32.0,
+    33.6
    ]
   ]
  },
@@ -2621,7 +2637,7 @@
   "sheet": "CB-07",
   "kind": "param",
   "alias": "strut_H",
-  "value": 32.4,
+  "value": 33.6,
   "unit": "mm",
   "status": "cyan",
   "note": "DERIVED strut height foot bottom -> flange top"
@@ -2702,10 +2718,10 @@
   "sheet": "CB-07",
   "kind": "param",
   "alias": "foot_L",
-  "value": 8.5,
+  "value": 12.0,
   "unit": "mm",
   "status": "cyan",
-  "note": "strut foot pad radial length"
+  "note": "LW strut foot pad radial length (was 8.5)"
  },
  {
   "sheet": "CB-07",
@@ -2724,218 +2740,46 @@
   "unit": "mm",
   "status": "cyan",
   "note": "DERIVED clamp-bolt pitch along the arm"
- },
- {
-  "sheet": "CB-08",
-  "kind": "overall",
-  "x_mm": 84.0,
-  "y_mm": 12.0,
-  "z_mm": 4.0,
-  "source": "BRep bounding box via HLR projection"
- },
- {
-  "sheet": "CB-08",
-  "kind": "hole_group",
-  "dia": 6.1,
-  "count": 2,
-  "positions": [
-   [
-    -31.47,
-    0.0,
-    -2.4,
-    0.0
-   ],
-   [
-    31.47,
-    0.0,
-    -2.4,
-    -0.0
-   ]
-  ]
- },
- {
-  "sheet": "CB-08",
-  "kind": "hole_group",
-  "dia": 3.4,
-  "count": 2,
-  "positions": [
-   [
-    -31.47,
-    0.0,
-    2.4,
-    4.0
-   ],
-   [
-    31.47,
-    0.0,
-    2.4,
-    4.0
-   ]
-  ]
- },
- {
-  "sheet": "CB-08",
-  "kind": "param",
-  "alias": "skid_L",
-  "value": 84.0,
-  "unit": "mm",
-  "status": "cyan",
-  "note": "skid length"
- },
- {
-  "sheet": "CB-08",
-  "kind": "param",
-  "alias": "skid_w",
-  "value": 12.0,
-  "unit": "mm",
-  "status": "cyan",
-  "note": "skid width"
- },
- {
-  "sheet": "CB-08",
-  "kind": "param",
-  "alias": "skid_t",
-  "value": 4.0,
-  "unit": "mm",
-  "status": "cyan",
-  "note": "skid thickness"
- },
- {
-  "sheet": "CB-08",
-  "kind": "param",
-  "alias": "skid_foot_x",
-  "value": 31.4663,
-  "unit": "mm",
-  "status": "cyan",
-  "note": "DERIVED skid screw x"
- },
- {
-  "sheet": "CB-08",
-  "kind": "param",
-  "alias": "m3_head_d",
-  "value": 5.5,
-  "unit": "mm",
-  "status": "amber",
-  "note": "ASSUMPTION M3 pan head diameter"
- },
- {
-  "sheet": "CB-08",
-  "kind": "param",
-  "alias": "m3_head_k",
-  "value": 2.0,
-  "unit": "mm",
-  "status": "amber",
-  "note": "ASSUMPTION M3 head height"
- },
- {
-  "sheet": "CB-08",
-  "kind": "overall",
-  "x_mm": 84.0,
-  "y_mm": 12.0,
-  "z_mm": 4.0,
-  "source": "BRep bounding box via HLR projection"
- },
- {
-  "sheet": "CB-08",
-  "kind": "hole_group",
-  "dia": 6.1,
-  "count": 2,
-  "positions": [
-   [
-    -31.47,
-    0.0,
-    -2.4,
-    0.0
-   ],
-   [
-    31.47,
-    0.0,
-    -2.4,
-    -0.0
-   ]
-  ]
- },
- {
-  "sheet": "CB-08",
-  "kind": "hole_group",
-  "dia": 3.4,
-  "count": 2,
-  "positions": [
-   [
-    -31.47,
-    0.0,
-    2.4,
-    4.0
-   ],
-   [
-    31.47,
-    0.0,
-    2.4,
-    4.0
-   ]
-  ]
- },
- {
-  "sheet": "CB-08",
-  "kind": "param",
-  "alias": "skid_L",
-  "value": 84.0,
-  "unit": "mm",
-  "status": "cyan",
-  "note": "skid length"
- },
- {
-  "sheet": "CB-08",
-  "kind": "param",
-  "alias": "skid_w",
-  "value": 12.0,
-  "unit": "mm",
-  "status": "cyan",
-  "note": "skid width"
- },
- {
-  "sheet": "CB-08",
-  "kind": "param",
-  "alias": "skid_t",
-  "value": 4.0,
-  "unit": "mm",
-  "status": "cyan",
-  "note": "skid thickness"
- },
- {
-  "sheet": "CB-08",
-  "kind": "param",
-  "alias": "skid_foot_x",
-  "value": 31.4663,
-  "unit": "mm",
-  "status": "cyan",
-  "note": "DERIVED skid screw x"
- },
- {
-  "sheet": "CB-08",
-  "kind": "param",
-  "alias": "m3_head_d",
-  "value": 5.5,
-  "unit": "mm",
-  "status": "amber",
-  "note": "ASSUMPTION M3 pan head diameter"
- },
- {
-  "sheet": "CB-08",
-  "kind": "param",
-  "alias": "m3_head_k",
-  "value": 2.0,
-  "unit": "mm",
-  "status": "amber",
-  "note": "ASSUMPTION M3 head height"
  },
  {
   "sheet": "CB-09",
   "kind": "overall",
   "x_mm": 80.6,
-  "y_mm": 41.2,
-  "z_mm": 28.4,
+  "y_mm": 40.4,
+  "z_mm": 27.6,
   "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "hole_group",
+  "dia": 5.4,
+  "count": 4,
+  "positions": [
+   [
+    -36.4,
+    -9.0,
+    -22.1,
+    0.0
+   ],
+   [
+    -36.4,
+    9.0,
+    -22.1,
+    0.0
+   ],
+   [
+    36.4,
+    -9.0,
+    -22.1,
+    0.0
+   ],
+   [
+    36.4,
+    9.0,
+    -22.1,
+    -0.0
+   ]
+  ]
  },
  {
   "sheet": "CB-09",
@@ -2946,26 +2790,26 @@
    [
     -36.4,
     -9.0,
-    25.0,
-    26.0
+    23.6,
+    25.2
    ],
    [
     -36.4,
     9.0,
-    25.0,
-    26.0
+    23.6,
+    25.2
    ],
    [
     36.4,
     -9.0,
-    25.0,
-    26.0
+    23.6,
+    25.2
    ],
    [
     36.4,
     9.0,
-    25.0,
-    26.0
+    23.6,
+    25.2
    ]
   ]
  },
@@ -2991,7 +2835,7 @@
   "sheet": "CB-09",
   "kind": "param",
   "alias": "tray_wall",
-  "value": 1.6,
+  "value": 1.2,
   "unit": "mm",
   "status": "cyan",
   "note": "tray wall thickness"
@@ -3000,7 +2844,7 @@
   "sheet": "CB-09",
   "kind": "param",
   "alias": "tray_floor_t",
-  "value": 2.0,
+  "value": 1.2,
   "unit": "mm",
   "status": "cyan",
   "note": "tray floor thickness"
@@ -3018,7 +2862,7 @@
   "sheet": "CB-09",
   "kind": "param",
   "alias": "tray_H",
-  "value": 28.4,
+  "value": 27.6,
   "unit": "mm",
   "status": "cyan",
   "note": "DERIVED tray height incl. posts (plate underside -> floor underside)"
@@ -3117,9 +2961,41 @@
   "sheet": "CB-09",
   "kind": "overall",
   "x_mm": 80.6,
-  "y_mm": 41.2,
-  "z_mm": 28.4,
+  "y_mm": 40.4,
+  "z_mm": 27.6,
   "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "hole_group",
+  "dia": 5.4,
+  "count": 4,
+  "positions": [
+   [
+    -36.4,
+    -9.0,
+    -22.1,
+    0.0
+   ],
+   [
+    -36.4,
+    9.0,
+    -22.1,
+    0.0
+   ],
+   [
+    36.4,
+    -9.0,
+    -22.1,
+    0.0
+   ],
+   [
+    36.4,
+    9.0,
+    -22.1,
+    -0.0
+   ]
+  ]
  },
  {
   "sheet": "CB-09",
@@ -3130,26 +3006,26 @@
    [
     -36.4,
     -9.0,
-    25.0,
-    26.0
+    23.6,
+    25.2
    ],
    [
     -36.4,
     9.0,
-    25.0,
-    26.0
+    23.6,
+    25.2
    ],
    [
     36.4,
     -9.0,
-    25.0,
-    26.0
+    23.6,
+    25.2
    ],
    [
     36.4,
     9.0,
-    25.0,
-    26.0
+    23.6,
+    25.2
    ]
   ]
  },
@@ -3175,7 +3051,7 @@
   "sheet": "CB-09",
   "kind": "param",
   "alias": "tray_wall",
-  "value": 1.6,
+  "value": 1.2,
   "unit": "mm",
   "status": "cyan",
   "note": "tray wall thickness"
@@ -3184,7 +3060,7 @@
   "sheet": "CB-09",
   "kind": "param",
   "alias": "tray_floor_t",
-  "value": 2.0,
+  "value": 1.2,
   "unit": "mm",
   "status": "cyan",
   "note": "tray floor thickness"
@@ -3202,7 +3078,7 @@
   "sheet": "CB-09",
   "kind": "param",
   "alias": "tray_H",
-  "value": 28.4,
+  "value": 27.6,
   "unit": "mm",
   "status": "cyan",
   "note": "DERIVED tray height incl. posts (plate underside -> floor underside)"

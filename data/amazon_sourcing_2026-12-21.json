@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-21",
+  "note": "Amazon fetches returned HTTP 503; no Amazon prices retrieved; ASINs from search-index results only; nothing purchased.",
+  "baseline_total_usd_before_shipping": 255.88,
+  "amazon_scenario_total_usd": null,
+  "amazon_scenario_note": "price not retrieved",
+  "items": [
+    {
+      "item": "motors_xing2_1404_3000kv",
+      "amazon_asin": "B09XXLZTXK",
+      "amazon_price_usd": null,
+      "amazon_price_status": "price not retrieved",
+      "verdict": "Identical (listed, reported unavailable)",
+      "baseline_price_usd": 56.28
+    },
+    {
+      "item": "props_gemfan_3016",
+      "amazon_asin": "B09NPBJCJX",
+      "amazon_price_usd": null,
+      "amazon_price_status": "price not retrieved",
+      "verdict": "Identical",
+      "baseline_price_usd": 7.98
+    },
+    {
+      "item": "fc_betafpv_f4_20a_aio",
+      "amazon_asin": "B0CKT5ZR3P / B0DP2CFXFQ",
+      "amazon_price_usd": null,
+      "amazon_price_status": "price not retrieved",
+      "verdict": "Identical",
+      "baseline_price_usd": 54.99
+    },
+    {
+      "item": "battery_3s_650mah_xt30",
+      "amazon_asin": "B097SJVQXX (GNB)",
+      "amazon_price_usd": null,
+      "amazon_price_status": "price not retrieved",
+      "verdict": "Equivalent",
+      "baseline_price_usd": 15.49
+    },
+    {
+      "item": "radio_pocket_elrs",
+      "amazon_asin": "B0F3D5Z531 / B0CG93QM4T",
+      "amazon_price_usd": null,
+      "amazon_price_status": "price not retrieved",
+      "verdict": "Identical (reseller)",
+      "baseline_price_usd": 71.5
+    },
+    {
+      "item": "cells_18650",
+      "amazon_asin": "B0HNP91XWV / B0HKKGQBNY",
+      "amazon_price_usd": null,
+      "amazon_price_status": "price not retrieved",
+      "verdict": "Identical",
+      "baseline_price_usd": 11.99
+    },
+    {
+      "item": "charger_skyrc_e3s",
+      "amazon_asin": null,
+      "amazon_price_usd": null,
+      "amazon_price_status": "price not retrieved",
+      "verdict": "Not found on Amazon",
+      "baseline_price_usd": 22.65
+    },
+    {
+      "item": "fasteners_m2_m3",
+      "amazon_asin": "B0HG97NF6R / B09P453D6T",
+      "amazon_price_usd": null,
+      "amazon_price_status": "price not retrieved",
+      "verdict": "Equivalent",
+      "baseline_price_usd": 15.0
+    },
+    {
+      "item": "heat_set_inserts_m3",
+      "amazon_asin": "B0FDKYTMZ8 / B0GSWB7H2V",
+      "amazon_price_usd": null,
+      "amazon_price_status": "price not retrieved",
+      "verdict": "Equivalent",
+      "baseline_price_usd": null
+    },
+    {
+      "item": "nylon_m3_kit",
+      "amazon_asin": "B06XVSPWBW (Guard4U)",
+      "amazon_price_usd": null,
+      "amazon_price_status": "price not retrieved",
+      "verdict": "Equivalent",
+      "baseline_price_usd": null
+    },
+    {
+      "item": "aluminium_m3_screws",
+      "amazon_asin": "B0B41242GX / B0CRZC57T8",
+      "amazon_price_usd": null,
+      "amazon_price_status": "price not retrieved",
+      "verdict": "Equivalent (separate packs)",
+      "baseline_price_usd": null
+    },
+    {
+      "item": "battery_strap",
+      "amazon_asin": "B073Z6ZP67 / B07FPVZ573",
+      "amazon_price_usd": null,
+      "amazon_price_status": "price not retrieved",
+      "verdict": "Equivalent",
+      "baseline_price_usd": null
+    },
+    {
+      "item": "silicone_wire",
+      "amazon_asin": "B07G2JWYDW",
+      "amazon_price_usd": null,
+      "amazon_price_status": "price not retrieved",
+      "verdict": "Equivalent",
+      "baseline_price_usd": null
+    },
+    {
+      "item": "sleeve_tape_solder",
+      "amazon_asin": null,
+      "amazon_price_usd": null,
+      "amazon_price_status": "price not retrieved",
+      "verdict": "Not checked",
+      "baseline_price_usd": null
+    }
+  ]
+}

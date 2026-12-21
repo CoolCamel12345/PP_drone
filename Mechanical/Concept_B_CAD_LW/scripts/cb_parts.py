@@ -464,6 +464,20 @@ def build_tray():
     return ctx, b, "CB09_BatteryTray", {}
 
 
+
+def build_strap():
+    ctx = newctx("PH07_Strap")
+    b = make_body(ctx, "Strap", "PH07_Strap")
+    sy = "(tray_in_W/2+tray_wall+0.5+strap_slot_t/2)"
+    yo = "(" + sy + "+strap_t/2)"; yi = "(" + sy + "-strap_t/2)"
+    zt = "(tray_floor_t+batt_clear_z+battery_H)"
+    sk = mk_sketch(ctx, b, "Sk_strap_loop", plane="YZ")
+    add_polygon(ctx, sk, "so", [("-" + yo, "-strap_t"), (yo, "-strap_t"), (yo, zt + "+strap_t"), ("-" + yo, zt + "+strap_t")])
+    add_polygon(ctx, sk, "si", [("-" + yi, 0), (yi, 0), (yi, zt), ("-" + yi, zt)])
+    pad(ctx, b, sk, "strap_w-0.6", "Pad_strap_loop_PLACEHOLDER", mid=True)
+    return ctx, b, "PH07_Strap", {}
+
+
 # ================================================================== purchased placeholders
 def build_motor():
     ctx = newctx("PH01_Motor_XING2_1404")
@@ -574,7 +588,7 @@ PRINTED = {
 }
 PURCHASED = {
     "PH01_Motor_XING2_1404": build_motor, "PH02_Prop_Hurricane3016": build_prop, "PH03_Battery_3S650": build_battery,
-    "PH04_AIO_FC_26x26": build_aio, "PH05_XT30_Lead": build_xt30, "PH06_Capacitor": build_cap,
+    "PH04_AIO_FC_26x26": build_aio, "PH05_XT30_Lead": build_xt30, "PH06_Capacitor": build_cap, "PH07_Strap": build_strap,
 }
 HARDWARE = {
     "HW_M3x6": lambda: build_screw("m3", "len_m3_tray", "HW_M3x6"),

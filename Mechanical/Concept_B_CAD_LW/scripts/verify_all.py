@@ -38,6 +38,7 @@ FreeCAD.closeDocument(doc.Name)
 parts = {}
 for f in sorted(glob.glob(ROOT + "/parts/*.FCStd")):
     n = os.path.basename(f)[:-6]; e = {}
+    if n.startswith('PH02v'): continue  # cosmetic Part::Feature props, not PartDesign bodies
     d = FreeCAD.openDocument(f); d.recompute()
     bodies = [o for o in d.Objects if o.TypeId == "PartDesign::Body"]
     s = bodies[0].Shape; e["bodies"] = len(bodies); e["solids"] = len(s.Solids); e["valid"] = s.isValid(); e["volume_mm3"] = round(s.Volume, 3)

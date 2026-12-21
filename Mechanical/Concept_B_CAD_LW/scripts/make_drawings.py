@@ -34,7 +34,6 @@ PARTS = [
  ("CB05_MotorCassette", "CB-05", "MOTOR CASSETTE", 4, ["cass_L", "cass_W", "cass_t", "boss_d", "boss_h", "bore_d", "motor_pattern", "m2_clear_d", "m2_cb_d", "m2_cb_depth", "cass_bolt_sp", "m3_clear_d"]),
  ("CB06_ArmClampPlate", "CB-06", "ARM CLAMP / REINFORCEMENT PLATE", 4, ["clamp_plate_L", "clamp_plate_W", "clamp_plate_t", "clamp_pitch", "m3_clear_d"]),
  ("CB07_LandingStrut", "CB-07", "LANDING STRUT", 4, ["strut_H", "flange_in", "flange_out", "flange_W", "flange_t", "strut_leg_t", "strut_leg_w", "leg_top_x", "strut_run", "foot_L", "foot_t", "clamp_pitch"]),
- ("CB08_Skid", "CB-08", "SKID", 2, ["skid_L", "skid_w", "skid_t", "skid_foot_x", "m3_head_d", "m3_head_k"]),
  ("CB09_BatteryTray", "CB-09", "BATTERY TRAY (UNDERSLUNG)", 1, ["tray_in_L", "tray_in_W", "tray_wall", "tray_floor_t", "tray_wall_h", "tray_H", "tray_post_x", "tray_post_y", "tray_post_d", "strap_w", "strap_slot_t", "strap_x", "tray_lead_w", "battery_L", "battery_W", "battery_H"]),
 ]
 DISC = "CONCEPT GEOMETRY - NOT RELEASED - NO TOLERANCES - amber = PLACEHOLDER / CANDIDATE / ASSUMPTION dependent"
@@ -235,7 +234,7 @@ def overall_sheet(theme, sheet_no, n_sheets):
     rows = [("motor spacing (adjacent)", f"{sp:.2f} mm", "cyan"), ("motor diagonal", f"{dg:.2f} mm", "cyan"), ("plate L x W x t", f"{P['plate_L']:g} x {P['plate_W']:g} x {P['plate_t']:g} mm", "cyan"),
             ("arm L / W / t", f"{P['arm_L']:.2f} / {P['arm_w']:g} / {P['arm_t']:g} mm", "cyan"), ("prop disc (swept)", f"{P['prop_d']:g} mm", "amber"),
             ("hatch outer (square)", f"{2 * P['hatch_half']:g} mm", "amber"), ("battery bay (tray in)", f"{P['tray_in_L']:g} x {P['tray_in_W']:g} mm", "amber"),
-            ("gear height", f"{-P['z_ground']-0:.2f} mm below z=0", "cyan"), ("skid span", f"{2 * P['skid_y']:.2f} mm", "cyan")]
+            ("gear height", f"{-P['z_ground']-0:.2f} mm below z=0", "cyan"), ("foot span (centre-centre)", f"{2 * P['skid_y']:.2f} mm", "cyan")]
     y = put_table(S, 0.745 * W, 0.915 * H, 0.24 * W, "KEY MASTER PARAMETERS", rows)
     ins = json.load(open(ROOT + "/docs/inspection.json")); mc = ins["mass_cg"]
     rows2 = [("total (excl. wires, fasteners)", f"{mc['total_g_excluding_fasteners_wires']:.1f} g", "amber"), ("printed, 100% infill bound", f"{mc['printed_total_upper_bound_g']:.1f} g", "amber"),

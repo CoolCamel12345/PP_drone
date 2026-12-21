@@ -301,6 +301,92 @@
   "joint_state": "Up-to-date"
  },
  {
+  "name": "Strap_0",
+  "part": "PH07_Strap",
+  "body": "Strap",
+  "parent": "BatteryTray",
+  "group": "BatterySystem",
+  "kind": "purchased",
+  "pos_expr": [
+   "strap_x",
+   "0",
+   "0"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   14,
+   0,
+   -48
+  ],
+  "expected_global_pos": [
+   12.0,
+   0.0,
+   -30.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   12.0,
+   0.0,
+   -30.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Strap_1",
+  "part": "PH07_Strap",
+  "body": "Strap",
+  "parent": "BatteryTray",
+  "group": "BatterySystem",
+  "kind": "purchased",
+  "pos_expr": [
+   "-strap_x",
+   "0",
+   "0"
+  ],
+  "rotz": 0.0,
+  "flip": false,
+  "explode_offset": [
+   -14,
+   0,
+   -48
+  ],
+  "expected_global_pos": [
+   -12.0,
+   0.0,
+   -30.0
+  ],
+  "expected_global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "global_pos": [
+   -12.0,
+   0.0,
+   -30.0
+  ],
+  "global_q": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
   "name": "XT30_Lead",
   "part": "PH05_XT30_Lead",
   "body": "XT30Lead",

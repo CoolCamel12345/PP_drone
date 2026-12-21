@@ -9,7 +9,7 @@ BODY = {"CB01_BottomPlate": "BottomPlate", "CB02_TopPlate": "TopPlate", "CB03_Ha
         "CB05_MotorCassette": "MotorCassette", "CB06_ArmClampPlate": "ArmClampPlate", "CB07_LandingStrut": "LandingStrut",
         "CB08_Skid": "Skid", "CB09_BatteryTray": "BatteryTray", "PH01_Motor_XING2_1404": "Motor",
         "PH02_Prop_Hurricane3016": "Prop", "PH03_Battery_3S650": "Battery", "PH04_AIO_FC_26x26": "AIO_FC",
-        "PH05_XT30_Lead": "XT30Lead", "PH06_Capacitor": "Capacitor"}
+        "PH05_XT30_Lead": "XT30Lead", "PH06_Capacitor": "Capacitor", "PH07_Strap": "Strap"}
 for f in ("HW_M3x6", "HW_M3x8", "HW_M3x10", "HW_M3x14", "HW_M3x20", "HW_M2x6"):
     BODY[f] = "Screw"
 for f in ("HW_M3_Nut", "HW_M2_Nut"):
@@ -42,6 +42,8 @@ def instances():
     # battery system
     add("BatteryTray", "CB09_BatteryTray", "BottomPlate", (0, 0, "-tray_H"), group="BatterySystem", expl=(0, 0, -32))
     add("Battery", "PH03_Battery_3S650", "BatteryTray", (0, 0, "tray_floor_t+batt_clear_z"), group="BatterySystem", kind="purchased", expl=(0, 0, -62))
+    for i, s in enumerate((1, -1)):
+        add("Strap_%d" % i, "PH07_Strap", "BatteryTray", (sg(s) + "strap_x", 0, 0), group="BatterySystem", kind="purchased", expl=(s * 14, 0, -48), note="PLACEHOLDER strap loop")
     add("XT30_Lead", "PH05_XT30_Lead", "Battery", ("-(battery_L/2)", 0, "battery_H"), rotz=0, group="BatterySystem", kind="purchased", expl=(-24, 0, -62))
     # tray screws (from bottom-plate top face) + nuts in tray posts
     for i, (sx, sy) in enumerate([(1, 1), (1, -1), (-1, 1), (-1, -1)]):

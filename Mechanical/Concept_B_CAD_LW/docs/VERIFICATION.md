@@ -2,22 +2,21 @@
 
 Produced by `scripts/verify_all.py` in a fresh `freecadcmd` process after saving (`docs/verification.json`). This verifies file integrity and consistency of the model; it does not verify the design.
 
-- Assembly reopened: 236 links (118 assembled + 118 exploded), unresolved 0, links pointing outside the tree 0, joints 117, invalid objects 0.
-- Explode toggle: bounding diagonal 251.64 mm at factor 0 vs 436.77 mm at factor 1 (toggles = True).
+- Assembly reopened: 220 links (118 assembled + 118 exploded), unresolved 0, links pointing outside the tree 0, joints 109, invalid objects 0.
+- Explode toggle: bounding diagonal 250.65 mm at factor 0 vs 423.44 mm at factor 1 (toggles = True).
 - Hide/show: {'object': 'BottomPlate', 'hidden_ok': True, 'shown_ok': True}.
-- Whole-assembly STEP: 118 solids, valid = True.
+- Whole-assembly STEP: 110 solids, valid = True.
 
 | Part | Solids | Valid | STEP vol err % | STL watertight | STL vol err % |
 |---|---|---|---|---|---|
-| CB01_BottomPlate | 1 | True | 0.0 | True | 0.003 |
-| CB02_TopPlate | 1 | True | 0.0 | True | 0.001 |
+| CB01_BottomPlate | 1 | True | 0.0 | True | 0.014 |
+| CB02_TopPlate | 1 | True | 0.0 | True | 0.009 |
 | CB03_Hatch | 1 | True | 0.0 | True | 0.002 |
-| CB04_Arm | 1 | True | 0.0 | True | 0.008 |
+| CB04_Arm | 1 | True | 0.0 | True | 0.009 |
 | CB05_MotorCassette | 1 | True | 0.0 | True | 0.001 |
 | CB06_ArmClampPlate | 1 | True | 0.0 | True | 0.034 |
-| CB07_LandingStrut | 1 | True | 0.0 | True | 0.005 |
-| CB08_Skid | 1 | True | 0.0 | True | 0.007 |
-| CB09_BatteryTray | 1 | True | 0.0 | True | 0.051 |
+| CB07_LandingStrut | 1 | True | 0.0 | True | 0.002 |
+| CB09_BatteryTray | 1 | True | 0.0 | True | 0.054 |
 | HW_M2_Nut | 1 | True | 0.0 | True | 0.049 |
 | HW_M2x6 | 1 | True | 0.0 | True | 0.166 |
 | HW_M3_Nut | 1 | True | 0.0 | True | 0.062 |
@@ -32,6 +31,7 @@ Produced by `scripts/verify_all.py` in a fresh `freecadcmd` process after saving
 | PH04_AIO_FC_26x26 | 1 | True | 0.0 | True | 0.001 |
 | PH05_XT30_Lead | 1 | True | 0.0 | True | 0.024 |
 | PH06_Capacitor | 1 | True | 0.0 | True | 0.166 |
+| PH07_Strap | 1 | True | 0.0 | True | 0.0 |
 
 Sketch constraint status is recorded per part in `docs/build_logs/*.json` (all sketches fully constrained, solver 0).
 

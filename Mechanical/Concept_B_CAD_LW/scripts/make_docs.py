@@ -21,7 +21,7 @@ L = ["# Concept B CAD - engineering inspection (geometric, preliminary)", "",
      f"| Battery to XT30 | {f['battery_to_xt30']} | contact between placeholder envelopes; lead routing unresolved |",
      f"| AIO to top plate | {f['aio_to_top_plate']} | seated on the FC posts by design |",
      f"| XT30 to bottom plate | {f['xt30_to_bottom_plate']} | |", f"| Capacitor to top plate / to AIO | {f['capacitor_to_top_plate']} / {f['capacitor_to_aio']} | PLACEHOLDER capacitor |",
-     f"| Tray to ground | {f['tray_to_ground_clearance_mm']} | skid underside is the ground plane |", "",
+     f"| Tray to ground | {f['tray_to_ground_clearance_mm']} | strut foot underside is the ground plane |", "",
      "## 3. Propeller clearance", "",
      f"Prop disc (swept envelope, PLACEHOLDER) occupies z = {pc['FL']['disc_z'][0]} to {pc['FL']['disc_z'][1]} mm. Hatch to prop disc: plan clearance {hat['plan_distance_vertices_minus_radius_mm']} mm and minimum 3D distance {hat['min_3d_distance_mm']} mm. The hatch top (22.1 mm; sensor pad 24.1 mm) lies below the disc, so the hatch does not enter the prop plane. Prop-to-prop plan clearance is about 16.9 mm. The earlier master had about 3.75 mm in plan and a vertical overlap; this is better in the vertical sense only. Thrust-induced flow, prop flex, vibration and the real prop geometry are not assessed.", "",
      "## 4. Alignment", "",
@@ -46,7 +46,7 @@ L += ["- Blocked in the assembled state: " + ", ".join(f"{n} ({fl} mm, {bk})" fo
       "- A CG below the rotor plane is not claimed as a stability benefit; the tilt dynamics have not been analysed.", "",
       f"## 9. Envelope", "", f"x {env['x']} mm, y {env['y']} mm, z {env['z']} mm (ground to prop plane).", "",
       "## 10. Part classification", "",
-      "Ready for a fit-check print (PLA, geometry/clearance check only; no load, no flight): CB01, CB02, CB03, CB05, CB06, CB09, CB08.",
+      "Ready for a fit-check print (PLA, geometry/clearance check only; no load, no flight): CB01, CB02, CB03, CB05, CB06, CB08 (removed in the LW variant), CB09.",
       "Needs engineering before anything beyond a fit check: CB04 Arm (clamped PLA joint, creep, thin 1.6 mm features around the groove), CB07 Strut (flange cantilevers beyond the plate edge and doubles as the arm clamp), CB03 Hatch (thin walls, sensor and antenna only provisions), CB09 Tray (strap routing, 0.3 mm tolerance stack).", ""]
 open(ROOT + "/docs/INSPECTION.md", "w").write("\n".join(L))
 

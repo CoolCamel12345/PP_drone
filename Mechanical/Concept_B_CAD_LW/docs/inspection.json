@@ -1,6 +1,6 @@
 {
  "interference": [],
- "interference_seconds": 9.6,
+ "interference_seconds": 9.8,
  "holes": [
   {
    "fastener": "Screw_M3x6_tray_0",
@@ -1448,6 +1448,18 @@
      }
     },
     {
+     "part": "Strap_0",
+     "min_3d_distance_mm": 39.259,
+     "plan_distance_vertices_minus_radius_mm": 2.917,
+     "vertical": null
+    },
+    {
+     "part": "Strap_1",
+     "min_3d_distance_mm": 45.18,
+     "plan_distance_vertices_minus_radius_mm": 22.549,
+     "vertical": null
+    },
+    {
      "part": "XT30_Lead",
      "min_3d_distance_mm": 55.916,
      "plan_distance_vertices_minus_radius_mm": 41.533,
@@ -1677,6 +1689,18 @@
       "lowest_point_over_footprint_z": -28.5,
       "gap_below_disc_mm": 40.65
      }
+    },
+    {
+     "part": "Strap_0",
+     "min_3d_distance_mm": 39.259,
+     "plan_distance_vertices_minus_radius_mm": 2.917,
+     "vertical": null
+    },
+    {
+     "part": "Strap_1",
+     "min_3d_distance_mm": 45.18,
+     "plan_distance_vertices_minus_radius_mm": 22.549,
+     "vertical": null
     },
     {
      "part": "XT30_Lead",
@@ -1910,6 +1934,18 @@
      }
     },
     {
+     "part": "Strap_0",
+     "min_3d_distance_mm": 45.18,
+     "plan_distance_vertices_minus_radius_mm": 22.549,
+     "vertical": null
+    },
+    {
+     "part": "Strap_1",
+     "min_3d_distance_mm": 39.259,
+     "plan_distance_vertices_minus_radius_mm": 2.917,
+     "vertical": null
+    },
+    {
      "part": "XT30_Lead",
      "min_3d_distance_mm": 36.328,
      "plan_distance_vertices_minus_radius_mm": 6.986,
@@ -2139,6 +2175,18 @@
       "lowest_point_over_footprint_z": -28.5,
       "gap_below_disc_mm": 40.65
      }
+    },
+    {
+     "part": "Strap_0",
+     "min_3d_distance_mm": 45.18,
+     "plan_distance_vertices_minus_radius_mm": 22.549,
+     "vertical": null
+    },
+    {
+     "part": "Strap_1",
+     "min_3d_distance_mm": 39.259,
+     "plan_distance_vertices_minus_radius_mm": 2.917,
+     "vertical": null
     },
     {
      "part": "XT30_Lead",
@@ -2750,16 +2798,16 @@
   }
  ],
  "mass_cg": {
-  "total_g_excluding_fasteners_wires": 188.46,
+  "total_g_excluding_fasteners_wires": 190.46,
   "cg_mm": [
-   -0.72,
+   -0.71,
    0.0,
-   -1.07
+   -1.26
   ],
   "rotor_plane_z": 32.65,
-  "cg_below_rotor_plane_mm": 33.72,
-  "hypothetical_between_plates_battery_cg_z": 9.05,
-  "hypothetical_cg_below_rotor_plane_mm": 23.6,
+  "cg_below_rotor_plane_mm": 33.91,
+  "hypothetical_between_plates_battery_cg_z": 8.75,
+  "hypothetical_cg_below_rotor_plane_mm": 23.9,
   "rows": [
    {
     "name": "BottomPlate",
@@ -2844,6 +2892,30 @@
      -18.5
     ],
     "volume_mm3": 35840.0
+   },
+   {
+    "name": "Strap_0",
+    "kind": "purchased",
+    "mass_g": 1.0,
+    "basis": "ASSUMPTION 1 g per strap (not published)",
+    "com": [
+     12.0,
+     0.0,
+     -19.25
+    ],
+    "volume_mm3": 1737.0
+   },
+   {
+    "name": "Strap_1",
+    "kind": "purchased",
+    "mass_g": 1.0,
+    "basis": "ASSUMPTION 1 g per strap (not published)",
+    "com": [
+     -12.0,
+     0.0,
+     -19.25
+    ],
+    "volume_mm3": 1737.0
    },
    {
     "name": "XT30_Lead",

@@ -82,10 +82,10 @@ def holes(shp):
 
 data = {"parts": {}, "assembly": {}}
 PARTS = ["CB01_BottomPlate", "CB02_TopPlate", "CB03_Hatch", "CB04_Arm", "CB05_MotorCassette", "CB06_ArmClampPlate",
-         "CB07_LandingStrut", "CB08_Skid", "CB09_BatteryTray"]
+         "CB07_LandingStrut", "CB09_BatteryTray"]
 BODY = {"CB01_BottomPlate": "BottomPlate", "CB02_TopPlate": "TopPlate", "CB03_Hatch": "Hatch", "CB04_Arm": "Arm",
         "CB05_MotorCassette": "MotorCassette", "CB06_ArmClampPlate": "ArmClampPlate", "CB07_LandingStrut": "LandingStrut",
-        "CB08_Skid": "Skid", "CB09_BatteryTray": "BatteryTray"}
+        "CB09_BatteryTray": "BatteryTray"}
 for p in PARTS:
     d = FreeCAD.openDocument("%s/parts/%s.FCStd" % (R, p))
     b = d.getObject(BODY[p])

@@ -23,7 +23,7 @@ for nm, col_, r_ in (("graphite", (0.13, 0.135, 0.145), 0.42), ("black", (0.035,
     bb_.inputs["Base Color"].default_value = (*col_, 1); bb_.inputs["Roughness"].default_value = r_
 MAT = {"CB01": "graphite", "CB02": "graphite", "CB03": "black", "CB04": "black", "CB05": "gunmetal", "CB06": "gunmetal",
        "CB07": "graphite", "CB08": "black", "CB09": "graphite", "PH01": "anodized", "PH02": "prop_env", "PH03": "lipo",
-       "PH04": "pcb", "PH05": "black", "PH06": "gunmetal", "HW_M": "bronze"}
+       "PH04": "pcb", "PH05": "black", "PH06": "gunmetal", "PH07": "black", "HW_M": "bronze"}
 meshes = {}
 def load(part):
     if part in meshes:
