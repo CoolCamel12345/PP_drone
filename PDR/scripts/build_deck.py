@@ -1,12 +1,14 @@
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from deckkit import Deck
-import deck_a, deck_b, deck_c, deck_int
+import deck_a, deck_b, deck_c, deck_d, deck_int
 from deck_common import PDR
 d = Deck()
 deck_a.build(d)
+deck_d.build_primary(d)
 deck_c.build_mech(d)
 def _app(deck):
+    deck_d.build_cad_appendix(deck)
     deck_c.build_drawings_appendix(deck)
     try:
         deck_int.build_appendix(deck)

@@ -1,0 +1,33 @@
+{
+ "file": "PH05_XT30_Lead",
+ "errors": [],
+ "sketches": [
+  {
+   "sketch": "Sk_housing",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
+  },
+  {
+   "sketch": "Sk_wire",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 1,
+   "constraints": 3
+  }
+ ],
+ "solid": {
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 297.474,
+  "bbox": [
+   -5.1,
+   -2.5,
+   0.0,
+   13.1,
+   2.5,
+   5.0
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "file": "CB07_LandingStrut",
+ "errors": [],
+ "sketches": [
+  {
+   "sketch": "Sk_side_profile",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 8,
+   "constraints": 24
+  },
+  {
+   "sketch": "Sk_flange",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
+  },
+  {
+   "sketch": "Sk_flange_holes",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 2,
+   "constraints": 6
+  },
+  {
+   "sketch": "Sk_flange_nuttraps",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 12,
+   "constraints": 36
+  },
+  {
+   "sketch": "Sk_foot_hole",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 1,
+   "constraints": 3
+  },
+  {
+   "sketch": "Sk_foot_nuttrap",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 6,
+   "constraints": 18
+  }
+ ],
+ "solid": {
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 1721.428,
+  "bbox": [
+   -7.0,
+   -5.0,
+   -0.0,
+   16.25,
+   5.0,
+   32.4
+  ]
+ }
+}

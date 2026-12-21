@@ -1,0 +1,3300 @@
+[
+ {
+  "sheet": "CB-00",
+  "kind": "assembly",
+  "span_x": 169.89,
+  "span_y": 169.89,
+  "z_min": -39.4,
+  "z_max": 35.4,
+  "prop_plane_z": 32.65
+ },
+ {
+  "sheet": "CB-00",
+  "kind": "assembly",
+  "span_x": 169.89,
+  "span_y": 169.89,
+  "z_min": -39.4,
+  "z_max": 35.4,
+  "prop_plane_z": 32.65
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "overall",
+  "x_mm": 82.0,
+  "y_mm": 58.0,
+  "z_mm": 9.0,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 16,
+  "positions": [
+   [
+    -36.4,
+    -9.0,
+    0.0,
+    3.0
+   ],
+   [
+    -36.4,
+    9.0,
+    0.0,
+    3.0
+   ],
+   [
+    -28.0,
+    -9.0,
+    1.2,
+    9.0
+   ],
+   [
+    -28.0,
+    9.0,
+    1.2,
+    9.0
+   ],
+   [
+    -25.46,
+    -25.46,
+    0.0,
+    3.0
+   ],
+   [
+    -25.46,
+    25.46,
+    0.0,
+    3.0
+   ],
+   [
+    -20.51,
+    -20.51,
+    0.0,
+    3.0
+   ],
+   [
+    -20.51,
+    20.51,
+    0.0,
+    3.0
+   ],
+   [
+    20.51,
+    -20.51,
+    0.0,
+    3.0
+   ],
+   [
+    20.51,
+    20.51,
+    0.0,
+    3.0
+   ],
+   [
+    25.46,
+    -25.46,
+    0.0,
+    3.0
+   ],
+   [
+    25.46,
+    25.46,
+    0.0,
+    3.0
+   ],
+   [
+    28.0,
+    -9.0,
+    1.2,
+    9.0
+   ],
+   [
+    28.0,
+    9.0,
+    1.2,
+    9.0
+   ],
+   [
+    36.4,
+    -9.0,
+    0.0,
+    3.0
+   ],
+   [
+    36.4,
+    9.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "plate_L",
+  "value": 82.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE plate length (old master 64)"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "plate_W",
+  "value": 58.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE plate width (old master 64; spec 46)"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "plate_t",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "SPEC plate thickness"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "plate_chamf",
+  "value": 12.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "style/angular corner chamfer"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "boss_od",
+  "value": 7.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "plate spacer boss diameter"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "arm_t",
+  "value": 6.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "SPEC arm thickness = plate spacing (6 mm)"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "boss_x",
+  "value": 28.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "plate spacer boss x"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "boss_y",
+  "value": 9.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "plate spacer boss y"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "clamp_r1",
+  "value": 29.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE inner arm clamp bolt radius"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "clamp_r2",
+  "value": 36.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE outer arm clamp bolt radius"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "tray_post_x",
+  "value": 36.4,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED tray post x (just beyond battery end)"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "tray_post_y",
+  "value": 9.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "tray post y"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "m3_clear_d",
+  "value": 3.4,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION M3 clearance hole"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "lead_win_L",
+  "value": 14.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "battery-lead window length (x)"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "lead_win_W",
+  "value": 7.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "battery-lead window width (y)"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "pocket_depth_proud",
+  "value": 1.2,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "plate-underside nut pocket depth (nut stands proud)"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "m3_nut_af",
+  "value": 5.5,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "STANDARD ISO 4032 M3 across flats"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "nut_clear",
+  "value": 0.3,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION nut-pocket oversize across flats (printer tolerance not measured)"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "overall",
+  "x_mm": 82.0,
+  "y_mm": 58.0,
+  "z_mm": 9.0,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 16,
+  "positions": [
+   [
+    -36.4,
+    -9.0,
+    0.0,
+    3.0
+   ],
+   [
+    -36.4,
+    9.0,
+    0.0,
+    3.0
+   ],
+   [
+    -28.0,
+    -9.0,
+    1.2,
+    9.0
+   ],
+   [
+    -28.0,
+    9.0,
+    1.2,
+    9.0
+   ],
+   [
+    -25.46,
+    -25.46,
+    0.0,
+    3.0
+   ],
+   [
+    -25.46,
+    25.46,
+    0.0,
+    3.0
+   ],
+   [
+    -20.51,
+    -20.51,
+    0.0,
+    3.0
+   ],
+   [
+    -20.51,
+    20.51,
+    0.0,
+    3.0
+   ],
+   [
+    20.51,
+    -20.51,
+    0.0,
+    3.0
+   ],
+   [
+    20.51,
+    20.51,
+    0.0,
+    3.0
+   ],
+   [
+    25.46,
+    -25.46,
+    0.0,
+    3.0
+   ],
+   [
+    25.46,
+    25.46,
+    0.0,
+    3.0
+   ],
+   [
+    28.0,
+    -9.0,
+    1.2,
+    9.0
+   ],
+   [
+    28.0,
+    9.0,
+    1.2,
+    9.0
+   ],
+   [
+    36.4,
+    -9.0,
+    0.0,
+    3.0
+   ],
+   [
+    36.4,
+    9.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "plate_L",
+  "value": 82.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE plate length (old master 64)"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "plate_W",
+  "value": 58.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE plate width (old master 64; spec 46)"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "plate_t",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "SPEC plate thickness"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "plate_chamf",
+  "value": 12.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "style/angular corner chamfer"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "boss_od",
+  "value": 7.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "plate spacer boss diameter"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "arm_t",
+  "value": 6.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "SPEC arm thickness = plate spacing (6 mm)"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "boss_x",
+  "value": 28.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "plate spacer boss x"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "boss_y",
+  "value": 9.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "plate spacer boss y"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "clamp_r1",
+  "value": 29.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE inner arm clamp bolt radius"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "clamp_r2",
+  "value": 36.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE outer arm clamp bolt radius"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "tray_post_x",
+  "value": 36.4,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED tray post x (just beyond battery end)"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "tray_post_y",
+  "value": 9.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "tray post y"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "m3_clear_d",
+  "value": 3.4,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION M3 clearance hole"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "lead_win_L",
+  "value": 14.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "battery-lead window length (x)"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "lead_win_W",
+  "value": 7.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "battery-lead window width (y)"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "pocket_depth_proud",
+  "value": 1.2,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "plate-underside nut pocket depth (nut stands proud)"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "m3_nut_af",
+  "value": 5.5,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "STANDARD ISO 4032 M3 across flats"
+ },
+ {
+  "sheet": "CB-01",
+  "kind": "param",
+  "alias": "nut_clear",
+  "value": 0.3,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION nut-pocket oversize across flats (printer tolerance not measured)"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "overall",
+  "x_mm": 82.0,
+  "y_mm": 58.0,
+  "z_mm": 8.0,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 14,
+  "positions": [
+   [
+    -28.0,
+    -9.0,
+    0.0,
+    3.0
+   ],
+   [
+    -28.0,
+    9.0,
+    0.0,
+    3.0
+   ],
+   [
+    -25.46,
+    -25.46,
+    0.0,
+    3.0
+   ],
+   [
+    -25.46,
+    25.46,
+    0.0,
+    3.0
+   ],
+   [
+    -24.0,
+    0.0,
+    1.2,
+    3.0
+   ],
+   [
+    -20.51,
+    -20.51,
+    0.0,
+    3.0
+   ],
+   [
+    -20.51,
+    20.51,
+    0.0,
+    3.0
+   ],
+   [
+    20.51,
+    -20.51,
+    0.0,
+    3.0
+   ],
+   [
+    20.51,
+    20.51,
+    0.0,
+    3.0
+   ],
+   [
+    24.0,
+    0.0,
+    1.2,
+    3.0
+   ],
+   [
+    25.46,
+    -25.46,
+    0.0,
+    3.0
+   ],
+   [
+    25.46,
+    25.46,
+    0.0,
+    3.0
+   ],
+   [
+    28.0,
+    -9.0,
+    0.0,
+    3.0
+   ],
+   [
+    28.0,
+    9.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "hole_group",
+  "dia": 6.0,
+  "count": 4,
+  "positions": [
+   [
+    -36.4,
+    -9.0,
+    0.0,
+    3.0
+   ],
+   [
+    -36.4,
+    9.0,
+    0.0,
+    3.0
+   ],
+   [
+    36.4,
+    -9.0,
+    0.0,
+    3.0
+   ],
+   [
+    36.4,
+    9.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "hole_group",
+  "dia": 2.2,
+  "count": 4,
+  "positions": [
+   [
+    -13.0,
+    -13.0,
+    3.0,
+    6.4
+   ],
+   [
+    -13.0,
+    13.0,
+    3.0,
+    6.4
+   ],
+   [
+    13.0,
+    -13.0,
+    3.0,
+    6.4
+   ],
+   [
+    13.0,
+    13.0,
+    3.0,
+    6.4
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "plate_L",
+  "value": 82.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE plate length (old master 64)"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "plate_W",
+  "value": 58.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE plate width (old master 64; spec 46)"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "plate_t",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "SPEC plate thickness"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "fc_pattern",
+  "value": 26.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "PUBLISHED BETAFPV AIO 26x26 mm hole pattern"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "fc_post_d",
+  "value": 7.2,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "FC post diameter"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "fc_post_h",
+  "value": 5.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "FC post height (board underside clearance; underside components unverified)"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "fc_window",
+  "value": 18.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "top-plate cable window under FC"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "hatch_lug_x",
+  "value": 24.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "hatch M3 lug x position"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "tray_access_d",
+  "value": 6.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "top-plate tool-access holes above the 4 tray post screws"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "boss_x",
+  "value": 28.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "plate spacer boss x"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "boss_y",
+  "value": 9.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "plate spacer boss y"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "m2_clear_d",
+  "value": 2.2,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION M2 clearance hole"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "m2_nut_af",
+  "value": 4.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "STANDARD ISO 4032 M2 across flats"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "overall",
+  "x_mm": 82.0,
+  "y_mm": 58.0,
+  "z_mm": 8.0,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 14,
+  "positions": [
+   [
+    -28.0,
+    -9.0,
+    0.0,
+    3.0
+   ],
+   [
+    -28.0,
+    9.0,
+    0.0,
+    3.0
+   ],
+   [
+    -25.46,
+    -25.46,
+    0.0,
+    3.0
+   ],
+   [
+    -25.46,
+    25.46,
+    0.0,
+    3.0
+   ],
+   [
+    -24.0,
+    0.0,
+    1.2,
+    3.0
+   ],
+   [
+    -20.51,
+    -20.51,
+    0.0,
+    3.0
+   ],
+   [
+    -20.51,
+    20.51,
+    0.0,
+    3.0
+   ],
+   [
+    20.51,
+    -20.51,
+    0.0,
+    3.0
+   ],
+   [
+    20.51,
+    20.51,
+    0.0,
+    3.0
+   ],
+   [
+    24.0,
+    0.0,
+    1.2,
+    3.0
+   ],
+   [
+    25.46,
+    -25.46,
+    0.0,
+    3.0
+   ],
+   [
+    25.46,
+    25.46,
+    0.0,
+    3.0
+   ],
+   [
+    28.0,
+    -9.0,
+    0.0,
+    3.0
+   ],
+   [
+    28.0,
+    9.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "hole_group",
+  "dia": 6.0,
+  "count": 4,
+  "positions": [
+   [
+    -36.4,
+    -9.0,
+    0.0,
+    3.0
+   ],
+   [
+    -36.4,
+    9.0,
+    0.0,
+    3.0
+   ],
+   [
+    36.4,
+    -9.0,
+    0.0,
+    3.0
+   ],
+   [
+    36.4,
+    9.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "hole_group",
+  "dia": 2.2,
+  "count": 4,
+  "positions": [
+   [
+    -13.0,
+    -13.0,
+    3.0,
+    6.4
+   ],
+   [
+    -13.0,
+    13.0,
+    3.0,
+    6.4
+   ],
+   [
+    13.0,
+    -13.0,
+    3.0,
+    6.4
+   ],
+   [
+    13.0,
+    13.0,
+    3.0,
+    6.4
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "plate_L",
+  "value": 82.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE plate length (old master 64)"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "plate_W",
+  "value": 58.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE plate width (old master 64; spec 46)"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "plate_t",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "SPEC plate thickness"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "fc_pattern",
+  "value": 26.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "PUBLISHED BETAFPV AIO 26x26 mm hole pattern"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "fc_post_d",
+  "value": 7.2,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "FC post diameter"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "fc_post_h",
+  "value": 5.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "FC post height (board underside clearance; underside components unverified)"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "fc_window",
+  "value": 18.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "top-plate cable window under FC"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "hatch_lug_x",
+  "value": 24.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "hatch M3 lug x position"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "tray_access_d",
+  "value": 6.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "top-plate tool-access holes above the 4 tray post screws"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "boss_x",
+  "value": 28.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "plate spacer boss x"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "boss_y",
+  "value": 9.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "plate spacer boss y"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "m2_clear_d",
+  "value": 2.2,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION M2 clearance hole"
+ },
+ {
+  "sheet": "CB-02",
+  "kind": "param",
+  "alias": "m2_nut_af",
+  "value": 4.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "STANDARD ISO 4032 M2 across flats"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "overall",
+  "x_mm": 58.0,
+  "y_mm": 39.2,
+  "z_mm": 15.1,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "hole_group",
+  "dia": 1.8,
+  "count": 4,
+  "positions": [
+   [
+    -5.0,
+    -5.0,
+    12.1,
+    15.1
+   ],
+   [
+    -5.0,
+    5.0,
+    12.1,
+    15.1
+   ],
+   [
+    5.0,
+    -5.0,
+    12.1,
+    15.1
+   ],
+   [
+    5.0,
+    5.0,
+    12.1,
+    15.1
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 2,
+  "positions": [
+   [
+    -24.0,
+    0.0,
+    0.0,
+    3.0
+   ],
+   [
+    24.0,
+    0.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "hatch_half",
+  "value": 19.6,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED hatch outer half-width (old 18 collided with FC)"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "hatch_h",
+  "value": 13.1,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED hatch height"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "hatch_wall",
+  "value": 1.6,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "hatch wall thickness"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "hatch_chamf",
+  "value": 4.5,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE hatch corner chamfer (clears arm-clamp plates and screw heads)"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "hatch_cav_chamf",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "hatch cavity corner relief (independent of outer chamfer; wall at corner = (outer-limit - cavity-limit)/sqrt2 = 1.2 mm)"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "fc_clear",
+  "value": 2.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "clearance FC outline -> hatch inner wall (per side)"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "fc_outline",
+  "value": 32.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "PLACEHOLDER AIO outline not published"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "fc_stack_h",
+  "value": 6.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "PLACEHOLDER total AIO height above post seat (board + tallest part) not published"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "lug_t",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "hatch lug thickness"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "lug_w",
+  "value": 10.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "hatch lug width"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "hatch_lug_x",
+  "value": 24.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "hatch M3 lug x position"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "sens_pad",
+  "value": 20.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "PROVISION ONLY sensor pad (GPS/ToF/baro) size on hatch top"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "sens_pad_h",
+  "value": 2.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "PROVISION pad height"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "sens_pattern",
+  "value": 10.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "PLACEHOLDER sensor M2 pilot pattern (no sensor selected)"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "ant_d",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "PROVISION antenna wire exit through rear hatch wall (ELRS wire antenna)"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "overall",
+  "x_mm": 58.0,
+  "y_mm": 39.2,
+  "z_mm": 15.1,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "hole_group",
+  "dia": 1.8,
+  "count": 4,
+  "positions": [
+   [
+    -5.0,
+    -5.0,
+    12.1,
+    15.1
+   ],
+   [
+    -5.0,
+    5.0,
+    12.1,
+    15.1
+   ],
+   [
+    5.0,
+    -5.0,
+    12.1,
+    15.1
+   ],
+   [
+    5.0,
+    5.0,
+    12.1,
+    15.1
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 2,
+  "positions": [
+   [
+    -24.0,
+    0.0,
+    0.0,
+    3.0
+   ],
+   [
+    24.0,
+    0.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "hatch_half",
+  "value": 19.6,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED hatch outer half-width (old 18 collided with FC)"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "hatch_h",
+  "value": 13.1,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED hatch height"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "hatch_wall",
+  "value": 1.6,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "hatch wall thickness"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "hatch_chamf",
+  "value": 4.5,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE hatch corner chamfer (clears arm-clamp plates and screw heads)"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "hatch_cav_chamf",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "hatch cavity corner relief (independent of outer chamfer; wall at corner = (outer-limit - cavity-limit)/sqrt2 = 1.2 mm)"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "fc_clear",
+  "value": 2.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "clearance FC outline -> hatch inner wall (per side)"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "fc_outline",
+  "value": 32.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "PLACEHOLDER AIO outline not published"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "fc_stack_h",
+  "value": 6.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "PLACEHOLDER total AIO height above post seat (board + tallest part) not published"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "lug_t",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "hatch lug thickness"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "lug_w",
+  "value": 10.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "hatch lug width"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "hatch_lug_x",
+  "value": 24.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "hatch M3 lug x position"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "sens_pad",
+  "value": 20.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "PROVISION ONLY sensor pad (GPS/ToF/baro) size on hatch top"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "sens_pad_h",
+  "value": 2.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "PROVISION pad height"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "sens_pattern",
+  "value": 10.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "PLACEHOLDER sensor M2 pilot pattern (no sensor selected)"
+ },
+ {
+  "sheet": "CB-03",
+  "kind": "param",
+  "alias": "ant_d",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "PROVISION antenna wire exit through rear hatch wall (ELRS wire antenna)"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "overall",
+  "x_mm": 69.044,
+  "y_mm": 15.0,
+  "z_mm": 6.0,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 4,
+  "positions": [
+   [
+    29.0,
+    0.0,
+    0.0,
+    6.0
+   ],
+   [
+    36.0,
+    0.0,
+    0.0,
+    6.0
+   ],
+   [
+    52.04,
+    0.0,
+    2.4,
+    6.0
+   ],
+   [
+    80.04,
+    0.0,
+    2.4,
+    6.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "arm_L",
+  "value": 69.0438,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED arm printed length"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "arm_r0",
+  "value": 16.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "arm root radius from chassis centre"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "arm_u_end",
+  "value": 85.0438,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED arm tip radius"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "arm_w",
+  "value": 15.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE arm width (spec 12) to fit wire groove"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "arm_t",
+  "value": 6.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "SPEC arm thickness = plate spacing (6 mm)"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "clamp_r1",
+  "value": 29.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE inner arm clamp bolt radius"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "clamp_r2",
+  "value": 36.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE outer arm clamp bolt radius"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "motor_r",
+  "value": 66.0438,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED motor radius from body centre (diagonal/2)"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "cass_bolt_sp",
+  "value": 28.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE cassette-to-arm M3 pitch along arm (old 19, which sat under the motor bell)"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "groove_w",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION motor-lead groove width (3 x 26AWG, bundle unmeasured)"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "groove_d",
+  "value": 2.6,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION groove depth"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "groove_y",
+  "value": 4.6,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED groove centre offset from arm axis"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "bore_d",
+  "value": 7.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "PLACEHOLDER motor underside/lead relief bore"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "tie_L",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION cable-tie slot length"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "tie_W",
+  "value": 1.8,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION cable-tie slot width"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "overall",
+  "x_mm": 69.044,
+  "y_mm": 15.0,
+  "z_mm": 6.0,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 4,
+  "positions": [
+   [
+    29.0,
+    0.0,
+    0.0,
+    6.0
+   ],
+   [
+    36.0,
+    0.0,
+    0.0,
+    6.0
+   ],
+   [
+    52.04,
+    0.0,
+    2.4,
+    6.0
+   ],
+   [
+    80.04,
+    0.0,
+    2.4,
+    6.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "arm_L",
+  "value": 69.0438,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED arm printed length"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "arm_r0",
+  "value": 16.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "arm root radius from chassis centre"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "arm_u_end",
+  "value": 85.0438,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED arm tip radius"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "arm_w",
+  "value": 15.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE arm width (spec 12) to fit wire groove"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "arm_t",
+  "value": 6.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "SPEC arm thickness = plate spacing (6 mm)"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "clamp_r1",
+  "value": 29.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE inner arm clamp bolt radius"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "clamp_r2",
+  "value": 36.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE outer arm clamp bolt radius"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "motor_r",
+  "value": 66.0438,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED motor radius from body centre (diagonal/2)"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "cass_bolt_sp",
+  "value": 28.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE cassette-to-arm M3 pitch along arm (old 19, which sat under the motor bell)"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "groove_w",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION motor-lead groove width (3 x 26AWG, bundle unmeasured)"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "groove_d",
+  "value": 2.6,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION groove depth"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "groove_y",
+  "value": 4.6,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED groove centre offset from arm axis"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "bore_d",
+  "value": 7.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "PLACEHOLDER motor underside/lead relief bore"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "tie_L",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION cable-tie slot length"
+ },
+ {
+  "sheet": "CB-04",
+  "kind": "param",
+  "alias": "tie_W",
+  "value": 1.8,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION cable-tie slot width"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "overall",
+  "x_mm": 36.0,
+  "y_mm": 18.0,
+  "z_mm": 5.0,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "hole_group",
+  "dia": 4.2,
+  "count": 4,
+  "positions": [
+   [
+    -4.5,
+    -4.5,
+    -1.5,
+    0.0
+   ],
+   [
+    -4.5,
+    4.5,
+    -1.5,
+    0.0
+   ],
+   [
+    4.5,
+    -4.5,
+    -1.5,
+    0.0
+   ],
+   [
+    4.5,
+    4.5,
+    -1.5,
+    -0.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "hole_group",
+  "dia": 2.2,
+  "count": 4,
+  "positions": [
+   [
+    -4.5,
+    -4.5,
+    1.5,
+    5.0
+   ],
+   [
+    -4.5,
+    4.5,
+    1.5,
+    5.0
+   ],
+   [
+    4.5,
+    -4.5,
+    1.5,
+    5.0
+   ],
+   [
+    4.5,
+    4.5,
+    1.5,
+    5.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 2,
+  "positions": [
+   [
+    -14.0,
+    0.0,
+    0.0,
+    3.0
+   ],
+   [
+    14.0,
+    0.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "hole_group",
+  "dia": 7.0,
+  "count": 1,
+  "positions": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "cass_L",
+  "value": 36.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE cassette length (old 26) so M3 bolts clear motor bell"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "cass_W",
+  "value": 18.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE cassette width (old 16)"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "cass_t",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "cassette base thickness"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "boss_d",
+  "value": 16.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE motor seat boss diameter (old 14 was notched by M2 holes)"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "boss_h",
+  "value": 2.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "motor seat boss height"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "bore_d",
+  "value": 7.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "PLACEHOLDER motor underside/lead relief bore"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "motor_pattern",
+  "value": 9.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "PUBLISHED 9x9 mm 4-hole M2 pattern"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "m2_clear_d",
+  "value": 2.2,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION M2 clearance hole"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "m2_cb_d",
+  "value": 4.2,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION counterbore for M2 head (underside of cassette)"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "m2_cb_depth",
+  "value": 1.5,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION counterbore depth"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "cass_bolt_sp",
+  "value": 28.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE cassette-to-arm M3 pitch along arm (old 19, which sat under the motor bell)"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "m3_clear_d",
+  "value": 3.4,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION M3 clearance hole"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "overall",
+  "x_mm": 36.0,
+  "y_mm": 18.0,
+  "z_mm": 5.0,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "hole_group",
+  "dia": 4.2,
+  "count": 4,
+  "positions": [
+   [
+    -4.5,
+    -4.5,
+    -1.5,
+    0.0
+   ],
+   [
+    -4.5,
+    4.5,
+    -1.5,
+    0.0
+   ],
+   [
+    4.5,
+    -4.5,
+    -1.5,
+    0.0
+   ],
+   [
+    4.5,
+    4.5,
+    -1.5,
+    -0.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "hole_group",
+  "dia": 2.2,
+  "count": 4,
+  "positions": [
+   [
+    -4.5,
+    -4.5,
+    1.5,
+    5.0
+   ],
+   [
+    -4.5,
+    4.5,
+    1.5,
+    5.0
+   ],
+   [
+    4.5,
+    -4.5,
+    1.5,
+    5.0
+   ],
+   [
+    4.5,
+    4.5,
+    1.5,
+    5.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 2,
+  "positions": [
+   [
+    -14.0,
+    0.0,
+    0.0,
+    3.0
+   ],
+   [
+    14.0,
+    0.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "hole_group",
+  "dia": 7.0,
+  "count": 1,
+  "positions": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "cass_L",
+  "value": 36.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE cassette length (old 26) so M3 bolts clear motor bell"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "cass_W",
+  "value": 18.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE cassette width (old 16)"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "cass_t",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "cassette base thickness"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "boss_d",
+  "value": 16.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE motor seat boss diameter (old 14 was notched by M2 holes)"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "boss_h",
+  "value": 2.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "motor seat boss height"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "bore_d",
+  "value": 7.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "PLACEHOLDER motor underside/lead relief bore"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "motor_pattern",
+  "value": 9.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "PUBLISHED 9x9 mm 4-hole M2 pattern"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "m2_clear_d",
+  "value": 2.2,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION M2 clearance hole"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "m2_cb_d",
+  "value": 4.2,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION counterbore for M2 head (underside of cassette)"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "m2_cb_depth",
+  "value": 1.5,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION counterbore depth"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "cass_bolt_sp",
+  "value": 28.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "CHANGE cassette-to-arm M3 pitch along arm (old 19, which sat under the motor bell)"
+ },
+ {
+  "sheet": "CB-05",
+  "kind": "param",
+  "alias": "m3_clear_d",
+  "value": 3.4,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION M3 clearance hole"
+ },
+ {
+  "sheet": "CB-06",
+  "kind": "overall",
+  "x_mm": 14.0,
+  "y_mm": 8.0,
+  "z_mm": 3.0,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-06",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 2,
+  "positions": [
+   [
+    -3.5,
+    0.0,
+    0.0,
+    3.0
+   ],
+   [
+    3.5,
+    0.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-06",
+  "kind": "param",
+  "alias": "clamp_plate_L",
+  "value": 14.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "arm clamp plate radial length"
+ },
+ {
+  "sheet": "CB-06",
+  "kind": "param",
+  "alias": "clamp_plate_W",
+  "value": 8.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "arm clamp plate tangential width"
+ },
+ {
+  "sheet": "CB-06",
+  "kind": "param",
+  "alias": "clamp_plate_t",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "arm clamp (reinforcement) plate thickness"
+ },
+ {
+  "sheet": "CB-06",
+  "kind": "param",
+  "alias": "clamp_pitch",
+  "value": 7.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED clamp-bolt pitch along the arm"
+ },
+ {
+  "sheet": "CB-06",
+  "kind": "param",
+  "alias": "m3_clear_d",
+  "value": 3.4,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION M3 clearance hole"
+ },
+ {
+  "sheet": "CB-06",
+  "kind": "overall",
+  "x_mm": 14.0,
+  "y_mm": 8.0,
+  "z_mm": 3.0,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-06",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 2,
+  "positions": [
+   [
+    -3.5,
+    0.0,
+    0.0,
+    3.0
+   ],
+   [
+    3.5,
+    0.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-06",
+  "kind": "param",
+  "alias": "clamp_plate_L",
+  "value": 14.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "arm clamp plate radial length"
+ },
+ {
+  "sheet": "CB-06",
+  "kind": "param",
+  "alias": "clamp_plate_W",
+  "value": 8.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "arm clamp plate tangential width"
+ },
+ {
+  "sheet": "CB-06",
+  "kind": "param",
+  "alias": "clamp_plate_t",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "arm clamp (reinforcement) plate thickness"
+ },
+ {
+  "sheet": "CB-06",
+  "kind": "param",
+  "alias": "clamp_pitch",
+  "value": 7.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED clamp-bolt pitch along the arm"
+ },
+ {
+  "sheet": "CB-06",
+  "kind": "param",
+  "alias": "m3_clear_d",
+  "value": 3.4,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION M3 clearance hole"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "overall",
+  "x_mm": 23.25,
+  "y_mm": 10.0,
+  "z_mm": 32.4,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 3,
+  "positions": [
+   [
+    -3.5,
+    0.0,
+    30.8,
+    32.4
+   ],
+   [
+    3.5,
+    0.0,
+    30.8,
+    32.4
+   ],
+   [
+    12.0,
+    0.0,
+    -4.5,
+    -2.4
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "strut_H",
+  "value": 32.4,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED strut height foot bottom -> flange top"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "flange_in",
+  "value": 7.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut flange extent inboard of the clamp-bolt pair centre"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "flange_out",
+  "value": 13.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut flange extent outboard of the clamp-bolt pair centre (carries the leg)"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "flange_W",
+  "value": 10.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut flange tangential width"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "flange_t",
+  "value": 3.6,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut flange thickness"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "strut_leg_t",
+  "value": 5.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut leg radial thickness"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "strut_leg_w",
+  "value": 8.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut leg tangential width"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "leg_top_x",
+  "value": 10.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut leg top centre, radial from clamp-pair centre"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "strut_run",
+  "value": 12.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "radial run clamp-pair centre -> foot centre"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "foot_L",
+  "value": 8.5,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut foot pad radial length"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "foot_t",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut foot pad thickness"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "clamp_pitch",
+  "value": 7.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED clamp-bolt pitch along the arm"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "overall",
+  "x_mm": 23.25,
+  "y_mm": 10.0,
+  "z_mm": 32.4,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 3,
+  "positions": [
+   [
+    -3.5,
+    0.0,
+    30.8,
+    32.4
+   ],
+   [
+    3.5,
+    0.0,
+    30.8,
+    32.4
+   ],
+   [
+    12.0,
+    0.0,
+    -4.5,
+    -2.4
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "strut_H",
+  "value": 32.4,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED strut height foot bottom -> flange top"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "flange_in",
+  "value": 7.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut flange extent inboard of the clamp-bolt pair centre"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "flange_out",
+  "value": 13.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut flange extent outboard of the clamp-bolt pair centre (carries the leg)"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "flange_W",
+  "value": 10.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut flange tangential width"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "flange_t",
+  "value": 3.6,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut flange thickness"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "strut_leg_t",
+  "value": 5.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut leg radial thickness"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "strut_leg_w",
+  "value": 8.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut leg tangential width"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "leg_top_x",
+  "value": 10.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut leg top centre, radial from clamp-pair centre"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "strut_run",
+  "value": 12.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "radial run clamp-pair centre -> foot centre"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "foot_L",
+  "value": 8.5,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut foot pad radial length"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "foot_t",
+  "value": 3.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strut foot pad thickness"
+ },
+ {
+  "sheet": "CB-07",
+  "kind": "param",
+  "alias": "clamp_pitch",
+  "value": 7.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED clamp-bolt pitch along the arm"
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "overall",
+  "x_mm": 84.0,
+  "y_mm": 12.0,
+  "z_mm": 4.0,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "hole_group",
+  "dia": 6.1,
+  "count": 2,
+  "positions": [
+   [
+    -31.47,
+    0.0,
+    -2.4,
+    0.0
+   ],
+   [
+    31.47,
+    0.0,
+    -2.4,
+    -0.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 2,
+  "positions": [
+   [
+    -31.47,
+    0.0,
+    2.4,
+    4.0
+   ],
+   [
+    31.47,
+    0.0,
+    2.4,
+    4.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "param",
+  "alias": "skid_L",
+  "value": 84.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "skid length"
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "param",
+  "alias": "skid_w",
+  "value": 12.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "skid width"
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "param",
+  "alias": "skid_t",
+  "value": 4.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "skid thickness"
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "param",
+  "alias": "skid_foot_x",
+  "value": 31.4663,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED skid screw x"
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "param",
+  "alias": "m3_head_d",
+  "value": 5.5,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION M3 pan head diameter"
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "param",
+  "alias": "m3_head_k",
+  "value": 2.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION M3 head height"
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "overall",
+  "x_mm": 84.0,
+  "y_mm": 12.0,
+  "z_mm": 4.0,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "hole_group",
+  "dia": 6.1,
+  "count": 2,
+  "positions": [
+   [
+    -31.47,
+    0.0,
+    -2.4,
+    0.0
+   ],
+   [
+    31.47,
+    0.0,
+    -2.4,
+    -0.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 2,
+  "positions": [
+   [
+    -31.47,
+    0.0,
+    2.4,
+    4.0
+   ],
+   [
+    31.47,
+    0.0,
+    2.4,
+    4.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "param",
+  "alias": "skid_L",
+  "value": 84.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "skid length"
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "param",
+  "alias": "skid_w",
+  "value": 12.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "skid width"
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "param",
+  "alias": "skid_t",
+  "value": 4.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "skid thickness"
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "param",
+  "alias": "skid_foot_x",
+  "value": 31.4663,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED skid screw x"
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "param",
+  "alias": "m3_head_d",
+  "value": 5.5,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION M3 pan head diameter"
+ },
+ {
+  "sheet": "CB-08",
+  "kind": "param",
+  "alias": "m3_head_k",
+  "value": 2.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION M3 head height"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "overall",
+  "x_mm": 80.6,
+  "y_mm": 41.2,
+  "z_mm": 28.4,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 4,
+  "positions": [
+   [
+    -36.4,
+    -9.0,
+    25.0,
+    26.0
+   ],
+   [
+    -36.4,
+    9.0,
+    25.0,
+    26.0
+   ],
+   [
+    36.4,
+    -9.0,
+    25.0,
+    26.0
+   ],
+   [
+    36.4,
+    9.0,
+    25.0,
+    26.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_in_L",
+  "value": 65.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_in_W",
+  "value": 29.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_wall",
+  "value": 1.6,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "tray wall thickness"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_floor_t",
+  "value": 2.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "tray floor thickness"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_wall_h",
+  "value": 10.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "tray wall height"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_H",
+  "value": 28.4,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED tray height incl. posts (plate underside -> floor underside)"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_post_x",
+  "value": 36.4,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED tray post x (just beyond battery end)"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_post_y",
+  "value": 9.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "tray post y"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_post_d",
+  "value": 7.8,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "tray post diameter (nut-trap wall >= 1 mm)"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "strap_w",
+  "value": 10.6,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "10 mm strap PUBLISHED (ANC-09) + 0.6 slot clearance"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "strap_slot_t",
+  "value": 2.5,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION strap slot width"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "strap_x",
+  "value": 12.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strap station x"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_lead_w",
+  "value": 8.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION battery lead notch width in tray end wall"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "battery_L",
+  "value": 64.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "CANDIDATE seller data RDQ 3S 650 mAh"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "battery_W",
+  "value": 28.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "CANDIDATE seller data"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "battery_H",
+  "value": 20.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "CANDIDATE seller data"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "overall",
+  "x_mm": 80.6,
+  "y_mm": 41.2,
+  "z_mm": 28.4,
+  "source": "BRep bounding box via HLR projection"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "hole_group",
+  "dia": 3.4,
+  "count": 4,
+  "positions": [
+   [
+    -36.4,
+    -9.0,
+    25.0,
+    26.0
+   ],
+   [
+    -36.4,
+    9.0,
+    25.0,
+    26.0
+   ],
+   [
+    36.4,
+    -9.0,
+    25.0,
+    26.0
+   ],
+   [
+    36.4,
+    9.0,
+    25.0,
+    26.0
+   ]
+  ]
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_in_L",
+  "value": 65.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_in_W",
+  "value": 29.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_wall",
+  "value": 1.6,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "tray wall thickness"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_floor_t",
+  "value": 2.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "tray floor thickness"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_wall_h",
+  "value": 10.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "tray wall height"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_H",
+  "value": 28.4,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED tray height incl. posts (plate underside -> floor underside)"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_post_x",
+  "value": 36.4,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "DERIVED tray post x (just beyond battery end)"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_post_y",
+  "value": 9.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "tray post y"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_post_d",
+  "value": 7.8,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "tray post diameter (nut-trap wall >= 1 mm)"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "strap_w",
+  "value": 10.6,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "10 mm strap PUBLISHED (ANC-09) + 0.6 slot clearance"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "strap_slot_t",
+  "value": 2.5,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION strap slot width"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "strap_x",
+  "value": 12.0,
+  "unit": "mm",
+  "status": "cyan",
+  "note": "strap station x"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "tray_lead_w",
+  "value": 8.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "ASSUMPTION battery lead notch width in tray end wall"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "battery_L",
+  "value": 64.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "CANDIDATE seller data RDQ 3S 650 mAh"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "battery_W",
+  "value": 28.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "CANDIDATE seller data"
+ },
+ {
+  "sheet": "CB-09",
+  "kind": "param",
+  "alias": "battery_H",
+  "value": 20.0,
+  "unit": "mm",
+  "status": "amber",
+  "note": "CANDIDATE seller data"
+ }
+]

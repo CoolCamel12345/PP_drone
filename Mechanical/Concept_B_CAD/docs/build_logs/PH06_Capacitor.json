@@ -1,0 +1,26 @@
+{
+ "file": "PH06_Capacitor",
+ "errors": [],
+ "sketches": [
+  {
+   "sketch": "Sk_can",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 1,
+   "constraints": 2
+  }
+ ],
+ "solid": {
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 218.207,
+  "bbox": [
+   -3.15,
+   -3.15,
+   0.0,
+   3.15,
+   3.15,
+   7.0
+  ]
+ }
+}

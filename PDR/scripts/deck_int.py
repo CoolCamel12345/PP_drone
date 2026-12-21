@@ -38,6 +38,7 @@ def build(deck):
     s = std(deck, "05  Electronics integration", "Integration map: each purchased component and the printed part it mates with", "mix",
             "Printed-part IDs follow the drawing sheets (B-01 BottomPlate, B-02 TopPlate, B-03 Hatch, B-04 Arm, B-05 MotorCassette, B-06 Skid). Pattern matches compare the FreeCAD model with published patterns only; they are not fit checks.")
     mark(deck, s, "intmap")
+    earlier(s)
     rows = [["Component", "Printed part", "Interface (printed side)", "Published (component side)", "Check", "Status"],
             ["Motor (MOT-01)", "B-05 MotorCassette", "4\u00d7 \u00d82.2 M2 on 9 \u00d7 9 mm, \u00d814 boss, \u00d87 bore", "9 \u00d7 9 mm M2, motor hole 2.0 mm", cell("Pattern matches", GREEN), cell("Access issues, slide {#motorint}", RED)],
             ["Propeller (PRP-01)", "none (on motor shaft)", "prop plane 20.4 mm above datum", "1.5 mm bore, 5.5 mm hub, 4 mm shaft protrusion", cell("Retention unpublished", RED), cell("Open", RED)],
@@ -82,6 +83,7 @@ def build(deck):
     s = std(deck, "05  Electronics integration", "Full assembly with purchased components, printed parts ghosted", "concept",
             "Render from the FreeCAD master geometry. Printed parts grey (ghosted where translucent); electronics cyan; propulsion amber; battery green.")
     mark(deck, s, "assembled")
+    earlier(s)
     s.image(os.path.join(INT, "04_full_assembly.png"), CM, 1.22, 8.0, 4.5, fit="contain")
     s.image(os.path.join(INT, "06_skid_interface.png"), 8.7, 1.22, 4.13, 2.32, fit="contain")
     s.image(os.path.join(INT, "07_hatch_lug_interface.png"), 8.7, 3.6, 4.13, 2.32, fit="contain")
@@ -91,6 +93,7 @@ def build(deck):
     s = std(deck, "05  Electronics integration", "Exploded view: each purchased component above the printed part it mates with", "concept",
             "Explosion offsets are illustrative, not assembly instructions. Interfaces and fasteners are those of the FreeCAD master.")
     mark(deck, s, "exploded2")
+    earlier(s)
     s.image(os.path.join(INT, "05_exploded_purchased_to_printed.png"), CM, 1.22, 8.6, 4.84, fit="contain")
     panel(s, 9.3, 1.3, 3.53, 5.65, "Mates, from the legend")
     bullets(s, 9.43, 1.62, 3.3, 5.3, ["1  Motor to cassette: 4\u00d7 M2 on 9 \u00d7 9 mm.", "2  Prop to motor shaft: 1.5 mm bore; retention unpublished.",
@@ -100,6 +103,7 @@ def build(deck):
     s = std(deck, "05  Electronics integration", "Plan-view overlay to scale: components imposed on the printed airframe", "concept",
             "Source: PDR/figures/diagrams/14_integration_overlays.png and 14d. Hole diameters are assumptions; AIO outline is a placeholder.")
     mark(deck, s, "overlay")
+    earlier(s)
     s.image(_fig("14_integration_overlays.png"), CM, 1.25, 8.3, 4.67, fit="contain")
     panel(s, 8.95, 1.3, 3.88, 4.6, "Numeric checks", tcolor=CYAN)
     bullets(s, 9.08, 1.6, 3.65, 4.2, ["FC posts 26.0 vs 26 published: match.", "Cassette M2 holes 9.0 vs 9 published: match.",
@@ -110,6 +114,7 @@ def build(deck):
     s = std(deck, "05  Electronics integration", "Interface verification: printed geometry against published component data", "est",
             "Computed by PDR/scripts/integration/integ_geom.py from the FreeCAD dump. MATCH compares patterns only.")
     mark(deck, s, "intverify")
+    earlier(s)
     s.image(_fig("14e_interface_table.png"), CM, 1.2, 12.33, 5.78, fit="contain")
     return deck
 

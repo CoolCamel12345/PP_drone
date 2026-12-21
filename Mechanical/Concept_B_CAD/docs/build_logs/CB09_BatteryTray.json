@@ -1,0 +1,75 @@
+{
+ "file": "CB09_BatteryTray",
+ "errors": [],
+ "sketches": [
+  {
+   "sketch": "Sk_floor",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
+  },
+  {
+   "sketch": "Sk_strap_ears",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 8,
+   "constraints": 24
+  },
+  {
+   "sketch": "Sk_posts",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
+  },
+  {
+   "sketch": "Sk_walls",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 8,
+   "constraints": 24
+  },
+  {
+   "sketch": "Sk_strap_slots",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 16,
+   "constraints": 48
+  },
+  {
+   "sketch": "Sk_lead_notch",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
+  },
+  {
+   "sketch": "Sk_post_holes",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
+  },
+  {
+   "sketch": "Sk_post_nuttraps",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 24,
+   "constraints": 72
+  }
+ ],
+ "solid": {
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 12425.706,
+  "bbox": [
+   -40.3,
+   -20.6,
+   0.0,
+   40.3,
+   20.6,
+   28.4
+  ]
+ }
+}

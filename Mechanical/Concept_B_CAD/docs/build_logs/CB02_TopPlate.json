@@ -1,0 +1,68 @@
+{
+ "file": "CB02_TopPlate",
+ "errors": [],
+ "sketches": [
+  {
+   "sketch": "Sk_outline",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 8,
+   "constraints": 24
+  },
+  {
+   "sketch": "Sk_holes",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 18,
+   "constraints": 54
+  },
+  {
+   "sketch": "Sk_cable_window",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
+  },
+  {
+   "sketch": "Sk_fc_posts",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
+  },
+  {
+   "sketch": "Sk_fc_holes",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
+  },
+  {
+   "sketch": "Sk_fc_nuttraps",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 24,
+   "constraints": 72
+  },
+  {
+   "sketch": "Sk_lug_nutpockets",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 12,
+   "constraints": 36
+  }
+ ],
+ "solid": {
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 12323.373,
+  "bbox": [
+   -41.0,
+   -29.0,
+   0.0,
+   41.0,
+   29.0,
+   8.0
+  ]
+ }
+}

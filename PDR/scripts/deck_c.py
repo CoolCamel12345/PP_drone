@@ -9,21 +9,24 @@ FIG = DIA
 
 def build_mech(deck):
     # --- design basis: the two models
-    s = std(deck, "03  Mechanical detail: printed parts", "Two Concept B models exist; FreeCAD is the proposed source of record", "mix",
+    s = std(deck, "03  Mechanical detail: printed parts", "Earlier Concept B geometries (both superseded)", "mix",
             "Figure 13 (PDR/figures/diagrams/13_layout_comparison.png) and supporting/mechanical/blender_vs_freecad_B.md. Choice of master is a design decision (R-14) and is not approved.")
     mark(deck, s, "layout")
+    s.chip(8.9, 0.25, "SUPERSEDED BY CONCEPT_B_CAD", AMBER)
     s.image(os.path.join(FIG, "13_layout_comparison.png"), CM, 1.25, 12.33, 5.75, fit="contain")
 
     # --- modularity
     s = std(deck, "03  Mechanical detail: printed parts", "Modularity: 6 unique printed parts make 13 instances", "concept",
             "Counts come from the FreeCAD model hole features and App::Link placements (rotation or translation only, no mirroring). Hole counts are not a bill of fasteners.")
     mark(deck, s, "modular")
+    earlier(s)
     s.image(os.path.join(FIG, "12_modularity.png"), CM, 1.25, 12.33, 5.75, fit="contain")
 
     # --- part schedule
     s = std(deck, "03  Mechanical detail: printed parts", "Printed-part schedule: every dimension in millimetres", "concept",
             "Source: PDR/mechanical/drawings/manifest.json (FreeCAD BRep). Mass = 1.24 g/cm3 x BRep volume, a 100%-infill upper bound, not slicer output. B-07 and B-08 are measured from the Blender mesh only.")
     mark(deck, s, "schedule")
+    earlier(s)
     rows = [["ID", "Part", "Qty", "Size X \u00d7 Y \u00d7 Z (mm)", "Mass bound each (g)", "Key interfaces", "Source"]]
     key = {"B-01": "8\u00d7 \u00d83.4 clamp, 4\u00d7 \u00d83.4 skid, 2 strap slots, 2 battery rails",
            "B-02": "8\u00d7 \u00d83.4 clamp, 4 FC posts (26 mm pattern, placeholder), hatch lugs",
@@ -47,6 +50,7 @@ def build_mech(deck):
     s = std(deck, "03  Mechanical detail: printed parts", "Drawing set: eight dimensioned sheets, third-angle projection", "concept",
             "Sheets are in the appendix. Dimension colours: cyan = specified or derived; amber = depends on a PLACEHOLDER, CANDIDATE or ASSUMPTION parameter.")
     mark(deck, s, "index")
+    earlier(s)
     tw, th = 2.95, 1.66
     for i, sh in enumerate(SHEETS):
         cx = CM + (i % 4) * (tw + 0.18)
@@ -65,6 +69,7 @@ def build_mech(deck):
     s = std(deck, "03  Mechanical detail: printed parts", "Interface findings from the drawing and overlay checks", "est",
             "Sources: drawing_verification.md, part_family_table.md, blender_vs_freecad_B.md. All hardware-dependent values are PLACEHOLDER or CANDIDATE.")
     mark(deck, s, "mechfind")
+    earlier(s)
     rows = [["#", "Finding", "Why it matters", "Action"],
             ["1", "Cassette bolt line (\u00b19.5 mm) lies inside the candidate \u00d819.9 mm motor footprint", "One end of each cassette bolt sits under the motor: access order unclear", "Confirm with real motor; bolts from below or motor off first"],
             ["2", "Four \u00d82.2 M2 holes on the 9 \u00d7 9 pattern reach radius 7.46 mm, beyond the 7 mm seat boss", "Boss edge is notched by 0.464 mm", "Enlarge boss or shift pattern after measuring the motor"],
@@ -82,5 +87,5 @@ def build_drawings_appendix(deck):
         s.notes = f"{sh['part_id']} {sh['title']}: {sh['confidence']}. Full A3 sheet in PP_Drone_B_Part_Drawings.pdf."
         s.image(os.path.join(ROOT, sh["png"]), 0, 0, W, H, fit="contain")
         mark(deck, s, "dwg_" + sh["part_id"].replace("-", ""))
-        s.text(W - 2.4, 7.27, 2.3, 0.15, f"Appendix B{i}   |   slide {len(deck.slides)}", size=7, color=MUTED, align="r")
+        s.text(W - 3.4, 7.27, 3.3, 0.15, f"Appendix B{i}  |  earlier FreeCAD master  |  slide {len(deck.slides)}", size=7, color=MUTED, align="r")
     return deck

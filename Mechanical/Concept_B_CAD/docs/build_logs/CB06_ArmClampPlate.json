@@ -1,0 +1,33 @@
+{
+ "file": "CB06_ArmClampPlate",
+ "errors": [],
+ "sketches": [
+  {
+   "sketch": "Sk_outline",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 8,
+   "constraints": 24
+  },
+  {
+   "sketch": "Sk_holes",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 2,
+   "constraints": 6
+  }
+ ],
+ "solid": {
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 268.025,
+  "bbox": [
+   -7.0,
+   -4.0,
+   0.0,
+   7.0,
+   4.0,
+   3.0
+  ]
+ }
+}

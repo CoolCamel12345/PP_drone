@@ -1,0 +1,61 @@
+{
+ "file": "CB04_Arm",
+ "errors": [],
+ "sketches": [
+  {
+   "sketch": "Sk_plan",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 6,
+   "constraints": 18
+  },
+  {
+   "sketch": "Sk_holes",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
+  },
+  {
+   "sketch": "Sk_cass_nuttraps",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 12,
+   "constraints": 36
+  },
+  {
+   "sketch": "Sk_wire_groove",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
+  },
+  {
+   "sketch": "Sk_lead_pocket",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 1,
+   "constraints": 3
+  },
+  {
+   "sketch": "Sk_tie_slot",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
+  }
+ ],
+ "solid": {
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 5263.759,
+  "bbox": [
+   16.0,
+   -7.5,
+   0.0,
+   85.044,
+   7.5,
+   6.0
+  ]
+ }
+}

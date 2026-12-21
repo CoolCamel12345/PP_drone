@@ -1,0 +1,54 @@
+{
+ "file": "CB01_BottomPlate",
+ "errors": [],
+ "sketches": [
+  {
+   "sketch": "Sk_outline",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 8,
+   "constraints": 24
+  },
+  {
+   "sketch": "Sk_spacer_bosses",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
+  },
+  {
+   "sketch": "Sk_clamp_holes",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 16,
+   "constraints": 48
+  },
+  {
+   "sketch": "Sk_lead_window",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
+  },
+  {
+   "sketch": "Sk_boss_nutpockets",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 24,
+   "constraints": 72
+  }
+ ],
+ "solid": {
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 13283.667,
+  "bbox": [
+   -41.0,
+   -29.0,
+   0.0,
+   41.0,
+   29.0,
+   9.0
+  ]
+ }
+}

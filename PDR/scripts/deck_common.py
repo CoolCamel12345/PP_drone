@@ -85,3 +85,8 @@ def mark(deck, s, key):
         deck.keys = {}
     deck.keys[key] = deck.slides.index(s) + 1
     return s
+
+
+def earlier(s, label="EARLIER FREECAD MASTER (SUPERSEDED)"):
+    s.chip(5.9, 0.25, label, AMBER)
+    return s

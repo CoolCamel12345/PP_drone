@@ -1,0 +1,945 @@
+{
+ "contacts": [
+  {
+   "a": "BottomPlate",
+   "b": "TopPlate",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "BottomPlate",
+   "b": "Capacitor",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "BottomPlate",
+   "b": "BatteryTray",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "BottomPlate",
+   "b": "Arm_FL",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "BottomPlate",
+   "b": "Strut_FL",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "BottomPlate",
+   "b": "Arm_FR",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "BottomPlate",
+   "b": "Strut_FR",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "BottomPlate",
+   "b": "Arm_RR",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "BottomPlate",
+   "b": "Strut_RR",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "BottomPlate",
+   "b": "Arm_RL",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "BottomPlate",
+   "b": "Strut_RL",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "TopPlate",
+   "b": "Hatch",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "TopPlate",
+   "b": "AIO_FC",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "TopPlate",
+   "b": "Arm_FL",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "TopPlate",
+   "b": "ClampPlate_FL",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "TopPlate",
+   "b": "Arm_FR",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "TopPlate",
+   "b": "ClampPlate_FR",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "TopPlate",
+   "b": "Arm_RR",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "TopPlate",
+   "b": "ClampPlate_RR",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "TopPlate",
+   "b": "Arm_RL",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "TopPlate",
+   "b": "ClampPlate_RL",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "Battery",
+   "b": "XT30_Lead",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "Arm_FL",
+   "b": "Cassette_FL",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "Cassette_FL",
+   "b": "Motor_FL",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "Motor_FL",
+   "b": "Prop_FL",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "Strut_FL",
+   "b": "Skid_L",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "Arm_FR",
+   "b": "Cassette_FR",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "Cassette_FR",
+   "b": "Motor_FR",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "Motor_FR",
+   "b": "Prop_FR",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "Strut_FR",
+   "b": "Skid_R",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "Arm_RR",
+   "b": "Cassette_RR",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "Cassette_RR",
+   "b": "Motor_RR",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "Motor_RR",
+   "b": "Prop_RR",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "Strut_RR",
+   "b": "Skid_R",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "Arm_RL",
+   "b": "Cassette_RL",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "Cassette_RL",
+   "b": "Motor_RL",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "Motor_RL",
+   "b": "Prop_RL",
+   "distance_mm": 0.0
+  },
+  {
+   "a": "Strut_RL",
+   "b": "Skid_L",
+   "distance_mm": 0.0
+  }
+ ],
+ "tight_clearances_under_1mm": [
+  {
+   "a": "BatteryTray",
+   "b": "Battery",
+   "distance_mm": 0.3
+  },
+  {
+   "a": "Hatch",
+   "b": "AIO_FC",
+   "distance_mm": 0.5
+  },
+  {
+   "a": "Hatch",
+   "b": "ClampPlate_FL",
+   "distance_mm": 0.963
+  },
+  {
+   "a": "Hatch",
+   "b": "ClampPlate_FR",
+   "distance_mm": 0.963
+  },
+  {
+   "a": "Hatch",
+   "b": "ClampPlate_RR",
+   "distance_mm": 0.963
+  },
+  {
+   "a": "Hatch",
+   "b": "ClampPlate_RL",
+   "distance_mm": 0.963
+  }
+ ],
+ "cable_paths": [
+  {
+   "path": "motor_lead_FL",
+   "tube_dia_mm": 2.5,
+   "length_mm": 77.9,
+   "published_lead_mm": 120,
+   "hits": [],
+   "clear": true
+  },
+  {
+   "path": "motor_lead_FR",
+   "tube_dia_mm": 2.5,
+   "length_mm": 77.9,
+   "published_lead_mm": 120,
+   "hits": [],
+   "clear": true
+  },
+  {
+   "path": "motor_lead_RR",
+   "tube_dia_mm": 2.5,
+   "length_mm": 77.9,
+   "published_lead_mm": 120,
+   "hits": [],
+   "clear": true
+  },
+  {
+   "path": "motor_lead_RL",
+   "tube_dia_mm": 2.5,
+   "length_mm": 77.9,
+   "published_lead_mm": 120,
+   "hits": [],
+   "clear": true
+  },
+  {
+   "path": "battery_lead_XT30_to_AIO_window",
+   "tube_dia_mm": 3.5,
+   "length_mm": 35.7,
+   "published_lead_mm": 70,
+   "hits": [],
+   "clear": true
+  }
+ ],
+ "disassembly_sequence": [
+  {
+   "step": 1,
+   "action": "unscrew",
+   "item": "Screw_M3x6_tray_0",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 1,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_tray_0"
+  },
+  {
+   "step": 2,
+   "action": "unscrew",
+   "item": "Screw_M3x6_tray_1",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 2,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_tray_1"
+  },
+  {
+   "step": 3,
+   "action": "unscrew",
+   "item": "Screw_M3x6_tray_2",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 3,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_tray_2"
+  },
+  {
+   "step": 4,
+   "action": "unscrew",
+   "item": "Screw_M3x6_tray_3",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 4,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_tray_3"
+  },
+  {
+   "step": 5,
+   "action": "unscrew",
+   "item": "Screw_M3x14_boss_0",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 5,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_boss_0"
+  },
+  {
+   "step": 6,
+   "action": "unscrew",
+   "item": "Screw_M3x14_boss_1",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 6,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_boss_1"
+  },
+  {
+   "step": 7,
+   "action": "unscrew",
+   "item": "Screw_M3x14_boss_2",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 7,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_boss_2"
+  },
+  {
+   "step": 8,
+   "action": "unscrew",
+   "item": "Screw_M3x14_boss_3",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 8,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_boss_3"
+  },
+  {
+   "step": 9,
+   "action": "unscrew",
+   "item": "Screw_M3x8_hatch_0",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 9,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_hatch_0"
+  },
+  {
+   "step": 10,
+   "action": "unscrew",
+   "item": "Screw_M3x8_hatch_1",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 10,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_hatch_1"
+  },
+  {
+   "step": 11,
+   "action": "unscrew",
+   "item": "Screw_M3x20_clamp_FL_0",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 11,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_clamp_FL_0"
+  },
+  {
+   "step": 12,
+   "action": "unscrew",
+   "item": "Screw_M3x20_clamp_FL_1",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 12,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_clamp_FL_1"
+  },
+  {
+   "step": 13,
+   "action": "unscrew",
+   "item": "Screw_M3x10_cass_FL_0",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 13,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_cass_FL_0"
+  },
+  {
+   "step": 14,
+   "action": "unscrew",
+   "item": "Screw_M3x10_cass_FL_1",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 14,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_cass_FL_1"
+  },
+  {
+   "step": 15,
+   "action": "unscrew",
+   "item": "Screw_M3x20_clamp_FR_0",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 15,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_clamp_FR_0"
+  },
+  {
+   "step": 16,
+   "action": "unscrew",
+   "item": "Screw_M3x20_clamp_FR_1",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 16,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_clamp_FR_1"
+  },
+  {
+   "step": 17,
+   "action": "unscrew",
+   "item": "Screw_M3x10_cass_FR_0",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 17,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_cass_FR_0"
+  },
+  {
+   "step": 18,
+   "action": "unscrew",
+   "item": "Screw_M3x10_cass_FR_1",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 18,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_cass_FR_1"
+  },
+  {
+   "step": 19,
+   "action": "unscrew",
+   "item": "Screw_M3x20_clamp_RR_0",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 19,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_clamp_RR_0"
+  },
+  {
+   "step": 20,
+   "action": "unscrew",
+   "item": "Screw_M3x20_clamp_RR_1",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 20,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_clamp_RR_1"
+  },
+  {
+   "step": 21,
+   "action": "unscrew",
+   "item": "Screw_M3x10_cass_RR_0",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 21,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_cass_RR_0"
+  },
+  {
+   "step": 22,
+   "action": "unscrew",
+   "item": "Screw_M3x10_cass_RR_1",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 22,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_cass_RR_1"
+  },
+  {
+   "step": 23,
+   "action": "unscrew",
+   "item": "Screw_M3x20_clamp_RL_0",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 23,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_clamp_RL_0"
+  },
+  {
+   "step": 24,
+   "action": "unscrew",
+   "item": "Screw_M3x20_clamp_RL_1",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 24,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_clamp_RL_1"
+  },
+  {
+   "step": 25,
+   "action": "unscrew",
+   "item": "Screw_M3x10_cass_RL_0",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 25,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_cass_RL_0"
+  },
+  {
+   "step": 26,
+   "action": "unscrew",
+   "item": "Screw_M3x10_cass_RL_1",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 26,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_cass_RL_1"
+  },
+  {
+   "step": 27,
+   "action": "unscrew",
+   "item": "Screw_M3x6_foot_FL",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 27,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_foot_FL"
+  },
+  {
+   "step": 28,
+   "action": "unscrew",
+   "item": "Screw_M3x6_foot_FR",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 28,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_foot_FR"
+  },
+  {
+   "step": 29,
+   "action": "unscrew",
+   "item": "Screw_M3x6_foot_RR",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 29,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_foot_RR"
+  },
+  {
+   "step": 30,
+   "action": "unscrew",
+   "item": "Screw_M3x6_foot_RL",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 30,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M3_foot_RL"
+  },
+  {
+   "step": 31,
+   "action": "remove",
+   "item": "Hatch",
+   "direction": "+z"
+  },
+  {
+   "step": 32,
+   "action": "unscrew",
+   "item": "Screw_M2x6_fc_0",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 32,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M2_fc_0"
+  },
+  {
+   "step": 33,
+   "action": "unscrew",
+   "item": "Screw_M2x6_fc_1",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 33,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M2_fc_1"
+  },
+  {
+   "step": 34,
+   "action": "unscrew",
+   "item": "Screw_M2x6_fc_2",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 34,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M2_fc_2"
+  },
+  {
+   "step": 35,
+   "action": "unscrew",
+   "item": "Screw_M2x6_fc_3",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 35,
+   "action": "  (captive nut falls free / lifts out of pocket)",
+   "item": "Nut_M2_fc_3"
+  },
+  {
+   "step": 36,
+   "action": "remove",
+   "item": "AIO_FC",
+   "direction": "+z"
+  },
+  {
+   "step": 37,
+   "action": "remove",
+   "item": "Capacitor",
+   "direction": "+z"
+  },
+  {
+   "step": 38,
+   "action": "remove",
+   "item": "BatteryTray",
+   "direction": "-z"
+  },
+  {
+   "step": 39,
+   "action": "remove",
+   "item": "Battery",
+   "direction": "-z"
+  },
+  {
+   "step": 40,
+   "action": "remove",
+   "item": "XT30_Lead",
+   "direction": "-z"
+  },
+  {
+   "step": 41,
+   "action": "remove",
+   "item": "Arm_FL",
+   "direction": "+y"
+  },
+  {
+   "step": 42,
+   "action": "unscrew",
+   "item": "Screw_M2x6_motor_FL_0",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 43,
+   "action": "unscrew",
+   "item": "Screw_M2x6_motor_FL_1",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 44,
+   "action": "unscrew",
+   "item": "Screw_M2x6_motor_FL_2",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 45,
+   "action": "unscrew",
+   "item": "Screw_M2x6_motor_FL_3",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 46,
+   "action": "remove",
+   "item": "BottomPlate",
+   "direction": "diag(-,+)"
+  },
+  {
+   "step": 47,
+   "action": "remove",
+   "item": "Cassette_FL",
+   "direction": "+x"
+  },
+  {
+   "step": 48,
+   "action": "remove",
+   "item": "Motor_FL",
+   "direction": "-z"
+  },
+  {
+   "step": 49,
+   "action": "remove",
+   "item": "Prop_FL",
+   "direction": "+z"
+  },
+  {
+   "step": 50,
+   "action": "remove",
+   "item": "ClampPlate_FL",
+   "direction": "+z"
+  },
+  {
+   "step": 51,
+   "action": "remove",
+   "item": "TopPlate",
+   "direction": "diag(+,+)"
+  },
+  {
+   "step": 52,
+   "action": "remove",
+   "item": "Strut_FL",
+   "direction": "+z"
+  },
+  {
+   "step": 53,
+   "action": "remove",
+   "item": "Arm_FR",
+   "direction": "+x"
+  },
+  {
+   "step": 54,
+   "action": "unscrew",
+   "item": "Screw_M2x6_motor_FR_0",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 55,
+   "action": "unscrew",
+   "item": "Screw_M2x6_motor_FR_1",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 56,
+   "action": "unscrew",
+   "item": "Screw_M2x6_motor_FR_2",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 57,
+   "action": "unscrew",
+   "item": "Screw_M2x6_motor_FR_3",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 58,
+   "action": "remove",
+   "item": "Cassette_FR",
+   "direction": "+x"
+  },
+  {
+   "step": 59,
+   "action": "remove",
+   "item": "Motor_FR",
+   "direction": "-z"
+  },
+  {
+   "step": 60,
+   "action": "remove",
+   "item": "Prop_FR",
+   "direction": "+z"
+  },
+  {
+   "step": 61,
+   "action": "remove",
+   "item": "ClampPlate_FR",
+   "direction": "+z"
+  },
+  {
+   "step": 62,
+   "action": "remove",
+   "item": "Strut_FR",
+   "direction": "+z"
+  },
+  {
+   "step": 63,
+   "action": "remove",
+   "item": "Arm_RR",
+   "direction": "+x"
+  },
+  {
+   "step": 64,
+   "action": "unscrew",
+   "item": "Screw_M2x6_motor_RR_0",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 65,
+   "action": "unscrew",
+   "item": "Screw_M2x6_motor_RR_1",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 66,
+   "action": "unscrew",
+   "item": "Screw_M2x6_motor_RR_2",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 67,
+   "action": "unscrew",
+   "item": "Screw_M2x6_motor_RR_3",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 68,
+   "action": "remove",
+   "item": "Cassette_RR",
+   "direction": "+x"
+  },
+  {
+   "step": 69,
+   "action": "remove",
+   "item": "Motor_RR",
+   "direction": "-z"
+  },
+  {
+   "step": 70,
+   "action": "remove",
+   "item": "Prop_RR",
+   "direction": "+z"
+  },
+  {
+   "step": 71,
+   "action": "remove",
+   "item": "ClampPlate_RR",
+   "direction": "+z"
+  },
+  {
+   "step": 72,
+   "action": "remove",
+   "item": "Strut_RR",
+   "direction": "+z"
+  },
+  {
+   "step": 73,
+   "action": "remove",
+   "item": "Arm_RL",
+   "direction": "+x"
+  },
+  {
+   "step": 74,
+   "action": "unscrew",
+   "item": "Screw_M2x6_motor_RL_0",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 75,
+   "action": "unscrew",
+   "item": "Screw_M2x6_motor_RL_1",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 76,
+   "action": "unscrew",
+   "item": "Screw_M2x6_motor_RL_2",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 77,
+   "action": "unscrew",
+   "item": "Screw_M2x6_motor_RL_3",
+   "tool_free_mm": 10.0
+  },
+  {
+   "step": 78,
+   "action": "remove",
+   "item": "Cassette_RL",
+   "direction": "+x"
+  },
+  {
+   "step": 79,
+   "action": "remove",
+   "item": "Motor_RL",
+   "direction": "-z"
+  },
+  {
+   "step": 80,
+   "action": "remove",
+   "item": "Prop_RL",
+   "direction": "+z"
+  },
+  {
+   "step": 81,
+   "action": "remove",
+   "item": "ClampPlate_RL",
+   "direction": "+z"
+  },
+  {
+   "step": 82,
+   "action": "remove",
+   "item": "Strut_RL",
+   "direction": "+z"
+  },
+  {
+   "step": 83,
+   "action": "remove",
+   "item": "Skid_L",
+   "direction": "+z"
+  },
+  {
+   "step": 84,
+   "action": "remove",
+   "item": "Skid_R",
+   "direction": "+z"
+  }
+ ],
+ "disassembly_complete": true
+}

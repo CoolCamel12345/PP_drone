@@ -191,7 +191,7 @@ def build(deck):
     # ------------------------------------------------------------ 13 concept B overview
     s = std(deck, "03  Mechanical design and geometry selection", "Concept B: modular two-plate chassis with replaceable arms", "concept",
             "Parameters from the Blender concept B model (PDR/renders/B/dim_meta.json, Mechanical/comparison/metrics_concept_B.json) and CONCEPT_SPEC.md. Hardware dimensions are placeholders from BOM.md.")
-    s.chip(6.7, 0.25, "BLENDER LAYOUT (see R-14)", AMBER)
+    s.chip(6.7, 0.25, "EARLIER BLENDER LAYOUT (SUPERSEDED)", AMBER)
     s.image(os.path.join(REN, "B", "hero_annotated.png"), CM, 1.28, 7.6, 4.2, fit="contain", crop=(0, 34, 1920, 1080))
     rows = [["Parameter", "Value (concept geometry)"],
             ["Layout", "X quad, 4 motors, 132 mm diagonal (\u00b146.7 mm)"],
@@ -212,7 +212,7 @@ def build(deck):
     # ------------------------------------------------------------ 14 exploded
     s = std(deck, "03  Mechanical design and geometry selection", "Exploded assembly with component identification", "concept",
             "Exploded offsets are presentation offsets, not an assembly sequence. Legend source: PDR/renders/B/legend.json.")
-    s.chip(6.7, 0.25, "BLENDER LAYOUT (see R-14)", AMBER)
+    s.chip(6.7, 0.25, "EARLIER BLENDER LAYOUT (SUPERSEDED)", AMBER)
     mark(deck, s, "exploded")
     s.image(os.path.join(REN, "B", "exploded_annotated.png"), CM, 1.25, 8.75, 5.7, fit="contain", crop=(0, 34, 1920, 1080))
     leg = json.load(open(os.path.join(REN, "B", "legend.json")))
@@ -241,7 +241,7 @@ def build(deck):
     # ------------------------------------------------------------ 16 dimensions
     s = std(deck, "03  Mechanical design and geometry selection", "Dimensioned views: only dimensions that are exact in the geometry", "concept",
             "Dimension lines were generated from the Blender camera projection (PDR/renders/B/dim_meta.json). Span includes the placeholder prop mesh (76.66 mm swept disc).")
-    s.chip(6.7, 0.25, "BLENDER LAYOUT (see R-14)", AMBER)
+    s.chip(6.7, 0.25, "EARLIER BLENDER LAYOUT (SUPERSEDED)", AMBER)
     s.image(os.path.join(REN, "B", "dim_top.png"), CM, 1.25, 6.1, 3.43, fit="contain")
     s.image(os.path.join(REN, "B", "dim_side.png"), 6.73, 1.25, 6.1, 3.43, fit="contain")
     rows = [["Dimension", "Value", "Basis", "Dimension", "Value", "Basis"],
@@ -255,7 +255,7 @@ def build(deck):
     cg = json.load(open(os.path.join(PDR, "supporting", "calculations", "cg_inertia_concept_B.json")))
     s = std(deck, "03  Mechanical design and geometry selection", "Centre of gravity, mass and inertia: preliminary estimate", "est",
             "Method: exact mesh volume and second moments for printed parts, point masses for placeholder hardware (PDR/supporting/calculations/cg_inertia_concept_B.md). Effective-fill factors are assumptions; no slicer data.")
-    s.chip(6.7, 0.25, "BLENDER LAYOUT (see R-14)", AMBER)
+    s.chip(6.7, 0.25, "EARLIER BLENDER LAYOUT (SUPERSEDED)", AMBER)
     s.image(os.path.join(REN, "B", "component_id.png"), CM, 1.25, 7.3, 4.1, fit="contain", crop=(0, 34, 1920, 1080))
     rows = [["Scenario", "Total mass", "CG x, z [mm]", "Ixx / Iyy / Izz [g mm\u00b2]"],
             ["25% effective fill", "142.5 g", "-0.5, -3.5", "137k / 139k / 204k"],

@@ -51,3 +51,9 @@ A physics-based simulation of the PP Drone quadcopter that becomes a digital twi
 2. Add sensor model, multi-rate controller, motor/ESC and battery-sag model; Monte-Carlo stability under parameter spread.
 3. Hardware: ask for FC, mass, motor, prop, battery, ESC, IMU; replace the 4S/1606 table with matched 3S/1404 data and re-derive gains with `analyze_linear_model`.
 4. Full-model Simulink 6-DOF cross-check. Blender integration is deferred until the simulation is right (project-lead instruction).
+
+
+## Next steps (2026-12-20)
+- Project lead: confirm Concept_B_CAD as the single Concept B master (R-14, proposed only); review design changes in Mechanical/Concept_B_CAD/docs/DESIGN_CHANGES.md.
+- Regenerate PDR part drawings and integration renders against Concept_B_CAD; resolve access issues (R-17) and thrust margin (R-19).
+- Fit-check prints: CB01, CB02, CB03, CB05, CB06, CB08, CB09. Needs engineering first: CB04 arm, CB07 strut.

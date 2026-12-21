@@ -40,7 +40,7 @@ PP Drone is an educational first-quadcopter project supporting a longer-term eVT
 |---|---|---|---|---|
 | Mechanical concept sprint: FreeCAD parametric models | freecad-cad-engineer (subagent) | Done 2026-12-20 | `Mechanical/design_notes/CONCEPT_SPEC.md` | FreeCAD masters, STEP/STL, validation; see `agents/freecad-cad-engineer.md` |
 | PDR mechanical expansion: part drawings (B-01 to B-08), modularity, electronics-integration renders and overlays | mechanical-drawings and component-integration (subagents) | Done 2026-12-20 | FreeCAD master read-only | `PDR/mechanical/`, `PDR/renders/integration/`, deck slides 20-24 and 31-38; findings R-17, R-18; Blender vs FreeCAD layout decision (R-14) open |
-| Concept B full FreeCAD assembly (Mechanical/Concept_B_CAD) | concept-b-cad-engineer (subagent) | In progress | Existing master and scripts (read-only) | See `agents/concept-b-cad-engineer.md` |
+| Concept B full FreeCAD assembly (Mechanical/Concept_B_CAD) | concept-b-cad-engineer (subagent) | Complete (geometric checks only; not approved) | Existing master and scripts (read-only) | See `agents/concept-b-cad-engineer.md` |
 | Preliminary Design Review package (deck, PDF, BOM workbook, supporting docs) | component-research, blender-render, simulation-analysis (subagents) | Done 2026-12-20; proposed for supervisor review | Mechanical, Simulation, repo audit | `PDR/` (see `PDR/README.md`); recommendation: ready to proceed with conditions; PDF from an independent renderer, PPTX not opened in PowerPoint/Keynote |
 | Lead integration review: configuration, state/log API, test coverage, docs | Codex (lead) | In progress | Component modules delivered | Coherent simulation package and documented limitations |
 | Run and inspect seven repeatable scenarios | Claude Code (lead) | Done 2026-12-20 | MATLAB R2026b batch | `reports/SCENARIO_FINDINGS.md`, `reports/scenarios/`; gain set v2 proposed as DD-011 |
@@ -83,3 +83,10 @@ Lead integration provides `default_config.m`, `default_scenario.m`, `run_demo.m`
 ## Approval Notes
 
 The physical hover requirement and staged controls sequence are approved, but the simulation is educational and unvalidated. Major model assumptions are surfaced in `Simulation/MATLAB/README.md` and `+ppdr/default_config.m`; lead decisions on assumptions are not claimed as project-lead approval. No physical test or flight authorization is implied.
+
+
+## PDR deck update (2026-12-20)
+- PDR deck is now 96 slides. New primary design `Mechanical/Concept_B_CAD` (23 part files, 118-solid assembly, STEP/STL, CB-00..CB-09 drawings) is integrated as slides 20-25 plus appendix sheets A1-A10. Earlier FreeCAD master and Blender layout slides are tagged superseded; drawings B-01..B-08 and integration renders still describe the earlier master and need regenerating.
+- New risk R-19 (mass 222.9 g excl. fasteners vs 137-178 g budget; scaled T/W about 1.36-1.75, low confidence). Access findings: M2 motor/FC screws blocked in assembled state; M3 hex 2.5 mm vs 1.5 mm in BOM.
+- Completed subagents: mechanical-drawings, component-integration, concept-b-cad-engineer. No active agents from this session.
+- Local commits unpushed; PPTX not yet opened in PowerPoint/Keynote.

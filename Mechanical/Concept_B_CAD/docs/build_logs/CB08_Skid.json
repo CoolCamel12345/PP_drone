@@ -1,0 +1,40 @@
+{
+ "file": "CB08_Skid",
+ "errors": [],
+ "sketches": [
+  {
+   "sketch": "Sk_plan",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 8,
+   "constraints": 24
+  },
+  {
+   "sketch": "Sk_holes",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 2,
+   "constraints": 6
+  },
+  {
+   "sketch": "Sk_cbores",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 2,
+   "constraints": 6
+  }
+ ],
+ "solid": {
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 3790.668,
+  "bbox": [
+   -42.0,
+   -6.0,
+   0.0,
+   42.0,
+   6.0,
+   4.0
+  ]
+ }
+}

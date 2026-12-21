@@ -2,7 +2,7 @@
 RISKS = [
     ("R-01", "Printed PLA joints (arm clamp, cassettes, plates) fail or creep under thrust, vibration or crash", 5, 3,
      "Coupon tests; hand calcs and FEA with defined load cases (MECH-005); proof/impact tests; printed crash spares", "Before flight"),
-    ("R-02", "Simulation does not represent the build: mass 350 g vs 137-178 g, inertia 0.0005 vs ~0.00014\u20130.00028 kg\u00b7m\u00b2, 4S/1606 propulsion table", 4, 5,
+    ("R-02", "Simulation does not represent the build: mass 350 g vs 137-223 g, inertia 0.0005 vs ~0.00014\u20130.00028 kg\u00b7m\u00b2, 4S/1606 propulsion table", 4, 5,
      "Re-parameterise from BOM/CAD and measured propulsion; re-derive gains; keep sim claims separate", "Before any tuning claim"),
     ("R-03", "Propeller retention / motor-prop compatibility (1.5 mm bore, 5.5 mm hub vs 4 mm shaft protrusion)", 5, 3,
      "Inspect delivered parts; maker confirmation; retention hardware; props-on restrained bench run", "Before first spin-up"),
@@ -36,4 +36,6 @@ RISKS = [
      "Redesign cassette/arm access (holes in arm or screws from above); confirm motor thread depth and screw length with the delivered motor; fit-check print", "Before cassette release"),
     ("R-18", "Battery bay: rail gap gives 1.0 mm per side (parameter states 3 mm), strap thickness and XT30/balance lead exit not designed", 3, 3,
      "Measure delivered pack; fix rail gap or parameter; design strap and lead route; fit-check print", "Before tray release"),
+    ("R-19", "Mass growth: Concept B CAD models 222.9 g (excl. fasteners, wires, solder, strap) vs the 137-178 g budget; scaled T/W falls to about 1.4-1.75 (low confidence)", 4, 4,
+     "Thrust-stand test on the exact pair; lightening pass with slicer mass; re-check CG; re-baseline simulation", "Before flight"),
 ]

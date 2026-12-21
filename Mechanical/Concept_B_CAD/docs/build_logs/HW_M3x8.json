@@ -1,0 +1,33 @@
+{
+ "file": "HW_M3x8",
+ "errors": [],
+ "sketches": [
+  {
+   "sketch": "Sk_head",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 1,
+   "constraints": 2
+  },
+  {
+   "sketch": "Sk_shank",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 1,
+   "constraints": 2
+  }
+ ],
+ "solid": {
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 104.065,
+  "bbox": [
+   -2.75,
+   -2.75,
+   -8.0,
+   2.75,
+   2.75,
+   2.0
+  ]
+ }
+}
