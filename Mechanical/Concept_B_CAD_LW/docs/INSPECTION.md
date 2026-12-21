@@ -17,7 +17,7 @@ Pairwise common-volume test over all 110 solids: **0 pairs** overlap by more tha
 | Battery to strut flange (strap gap) | 1.9 | strap thickness 1.5 mm is an ASSUMPTION; strap not modelled |
 | Battery to XT30 | 0.0 | contact between placeholder envelopes; lead routing unresolved |
 | AIO to top plate | 0.0 | seated on the FC posts by design |
-| XT30 to bottom plate | 1.1 | |
+| XT30 to bottom plate | 1.9 | |
 | Capacitor to top plate / to AIO | 1.85 / 6.4 | PLACEHOLDER capacitor |
 | Tray to ground | 6.0 | strut foot underside is the ground plane |
 
@@ -57,13 +57,13 @@ The automatic access analysis found a complete kinematic disassembly in 118 step
 
 ## 8. Mass and CG (preliminary, not a weight prediction)
 
-- Total modelled 190.54 g excluding fasteners, wires, solder, strap. Printed parts are volume x 1.24 g/cm^3 at 100% infill, an upper bound (not slicer output).
-- CG (x, y, z) = (-0.71, 0.0, -1.84) mm; rotor plane z = 28.15 mm, so the CG is 29.99 mm below it (between-plates battery estimate: 21.44 mm).
+- Total modelled 196.61 g excluding fasteners, wires, solder, strap. Printed parts are volume x 1.24 g/cm^3 at 100% infill, an upper bound (not slicer output).
+- CG (x, y, z) = (-0.69, 0.0, -2.57) mm; rotor plane z = 28.15 mm, so the CG is 30.72 mm below it (between-plates battery estimate: 22.19 mm).
 - A CG below the rotor plane is not claimed as a stability benefit; the tilt dynamics have not been analysed.
 
 ## 9. Envelope
 
-x [-84.95, 84.94] mm, y [-84.95, 84.95] mm, z [-36.0, 30.9] mm (ground to prop plane).
+x [-84.95, 84.94] mm, y [-84.95, 84.95] mm, z [-36.8, 30.9] mm (ground to prop plane).
 
 ## 10. Part classification
 

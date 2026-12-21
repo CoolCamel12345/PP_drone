@@ -6,8 +6,8 @@
  "joints": 109,
  "asm_invalid": [],
  "explode": {
-  "diag_factor0": 249.4,
-  "diag_factor1": 423.44,
+  "diag_factor0": 249.62,
+  "diag_factor1": 423.84,
   "toggles": true
  },
  "hide_show": {
@@ -20,10 +20,10 @@
    "bodies": 1,
    "solids": 1,
    "valid": true,
-   "volume_mm3": 6748.104,
+   "volume_mm3": 6815.855,
    "feature_errors": [],
    "sketches_fully_constrained": false,
-   "step_volume_mm3": 6748.104,
+   "step_volume_mm3": 6815.855,
    "step_vol_err_pct": 0.0,
    "step_ok": true,
    "stl": "stl/CB01_BottomPlate.stl",
@@ -65,16 +65,16 @@
    "bodies": 1,
    "solids": 1,
    "valid": true,
-   "volume_mm3": 4302.899,
+   "volume_mm3": 4380.097,
    "feature_errors": [],
    "sketches_fully_constrained": true,
-   "step_volume_mm3": 4302.899,
+   "step_volume_mm3": 4380.097,
    "step_vol_err_pct": 0.0,
    "step_ok": true,
    "stl": "stl/CB04_Arm.stl",
    "stl_watertight_solid": true,
-   "stl_facets": 1624,
-   "stl_vol_err_pct": 0.009
+   "stl_facets": 1616,
+   "stl_vol_err_pct": 0.008
   },
   "CB05_MotorCassette": {
    "bodies": 1,
@@ -110,10 +110,10 @@
    "bodies": 1,
    "solids": 1,
    "valid": true,
-   "volume_mm3": 2014.414,
+   "volume_mm3": 3123.887,
    "feature_errors": [],
    "sketches_fully_constrained": true,
-   "step_volume_mm3": 2014.414,
+   "step_volume_mm3": 3123.887,
    "step_vol_err_pct": 0.0,
    "step_ok": true,
    "stl": "stl/CB07_LandingStrut.stl",
@@ -125,16 +125,16 @@
    "bodies": 1,
    "solids": 1,
    "valid": true,
-   "volume_mm3": 6517.268,
+   "volume_mm3": 6596.889,
    "feature_errors": [],
    "sketches_fully_constrained": false,
-   "step_volume_mm3": 6517.268,
+   "step_volume_mm3": 6596.889,
    "step_vol_err_pct": 0.0,
    "step_ok": true,
    "stl": "stl/CB09_BatteryTray.stl",
    "stl_watertight_solid": true,
    "stl_facets": 12396,
-   "stl_vol_err_pct": 0.054
+   "stl_vol_err_pct": 0.056
   },
   "HW_M2_Nut": {
    "bodies": 1,
@@ -380,6 +380,6 @@
  "assembly_step": {
   "solids": 110,
   "valid": true,
-  "volume_mm3": 145650.1
+  "volume_mm3": 150544.2
  }
 }

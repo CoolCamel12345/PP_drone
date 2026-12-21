@@ -4,7 +4,7 @@
   "kind": "assembly",
   "span_x": 169.89,
   "span_y": 169.89,
-  "z_min": -36.0,
+  "z_min": -36.8,
   "z_max": 30.9,
   "prop_plane_z": 28.15
  },
@@ -13,7 +13,7 @@
   "kind": "assembly",
   "span_x": 169.89,
   "span_y": 169.89,
-  "z_min": -36.0,
+  "z_min": -36.8,
   "z_max": 30.9,
   "prop_plane_z": 28.15
  },
@@ -1656,7 +1656,7 @@
   "sheet": "CB-04",
   "kind": "param",
   "alias": "groove_w",
-  "value": 3.0,
+  "value": 2.6,
   "unit": "mm",
   "status": "amber",
   "note": "ASSUMPTION motor-lead groove width (3 x 26AWG, bundle unmeasured)"
@@ -1674,7 +1674,7 @@
   "sheet": "CB-04",
   "kind": "param",
   "alias": "groove_y",
-  "value": 4.6,
+  "value": 4.0,
   "unit": "mm",
   "status": "cyan",
   "note": "DERIVED groove centre offset from arm axis"
@@ -1845,7 +1845,7 @@
   "sheet": "CB-04",
   "kind": "param",
   "alias": "groove_w",
-  "value": 3.0,
+  "value": 2.6,
   "unit": "mm",
   "status": "amber",
   "note": "ASSUMPTION motor-lead groove width (3 x 26AWG, bundle unmeasured)"
@@ -1863,7 +1863,7 @@
   "sheet": "CB-04",
   "kind": "param",
   "alias": "groove_y",
-  "value": 4.6,
+  "value": 4.0,
   "unit": "mm",
   "status": "cyan",
   "note": "DERIVED groove centre offset from arm axis"
@@ -2346,7 +2346,7 @@
   "kind": "overall",
   "x_mm": 25.0,
   "y_mm": 10.0,
-  "z_mm": 33.6,
+  "z_mm": 34.4,
   "source": "BRep bounding box via HLR projection"
  },
  {
@@ -2359,13 +2359,13 @@
     -3.5,
     0.0,
     32.0,
-    33.6
+    34.4
    ],
    [
     3.5,
     0.0,
     32.0,
-    33.6
+    34.4
    ]
   ]
  },
@@ -2373,7 +2373,7 @@
   "sheet": "CB-07",
   "kind": "param",
   "alias": "strut_H",
-  "value": 33.6,
+  "value": 34.4,
   "unit": "mm",
   "status": "cyan",
   "note": "DERIVED strut height foot bottom -> flange top"
@@ -2391,7 +2391,7 @@
   "sheet": "CB-07",
   "kind": "param",
   "alias": "flange_out",
-  "value": 13.0,
+  "value": 16.5,
   "unit": "mm",
   "status": "cyan",
   "note": "strut flange extent outboard of the clamp-bolt pair centre (carries the leg)"
@@ -2409,7 +2409,7 @@
   "sheet": "CB-07",
   "kind": "param",
   "alias": "flange_t",
-  "value": 3.6,
+  "value": 4.4,
   "unit": "mm",
   "status": "cyan",
   "note": "strut flange thickness"
@@ -2418,7 +2418,7 @@
   "sheet": "CB-07",
   "kind": "param",
   "alias": "strut_leg_t",
-  "value": 5.0,
+  "value": 7.0,
   "unit": "mm",
   "status": "cyan",
   "note": "strut leg radial thickness"
@@ -2427,7 +2427,7 @@
   "sheet": "CB-07",
   "kind": "param",
   "alias": "strut_leg_w",
-  "value": 8.0,
+  "value": 10.0,
   "unit": "mm",
   "status": "cyan",
   "note": "strut leg tangential width"
@@ -2482,7 +2482,7 @@
   "kind": "overall",
   "x_mm": 25.0,
   "y_mm": 10.0,
-  "z_mm": 33.6,
+  "z_mm": 34.4,
   "source": "BRep bounding box via HLR projection"
  },
  {
@@ -2495,13 +2495,13 @@
     -3.5,
     0.0,
     32.0,
-    33.6
+    34.4
    ],
    [
     3.5,
     0.0,
     32.0,
-    33.6
+    34.4
    ]
   ]
  },
@@ -2509,7 +2509,7 @@
   "sheet": "CB-07",
   "kind": "param",
   "alias": "strut_H",
-  "value": 33.6,
+  "value": 34.4,
   "unit": "mm",
   "status": "cyan",
   "note": "DERIVED strut height foot bottom -> flange top"
@@ -2527,7 +2527,7 @@
   "sheet": "CB-07",
   "kind": "param",
   "alias": "flange_out",
-  "value": 13.0,
+  "value": 16.5,
   "unit": "mm",
   "status": "cyan",
   "note": "strut flange extent outboard of the clamp-bolt pair centre (carries the leg)"
@@ -2545,7 +2545,7 @@
   "sheet": "CB-07",
   "kind": "param",
   "alias": "flange_t",
-  "value": 3.6,
+  "value": 4.4,
   "unit": "mm",
   "status": "cyan",
   "note": "strut flange thickness"
@@ -2554,7 +2554,7 @@
   "sheet": "CB-07",
   "kind": "param",
   "alias": "strut_leg_t",
-  "value": 5.0,
+  "value": 7.0,
   "unit": "mm",
   "status": "cyan",
   "note": "strut leg radial thickness"
@@ -2563,7 +2563,7 @@
   "sheet": "CB-07",
   "kind": "param",
   "alias": "strut_leg_w",
-  "value": 8.0,
+  "value": 10.0,
   "unit": "mm",
   "status": "cyan",
   "note": "strut leg tangential width"
@@ -2618,7 +2618,7 @@
   "kind": "overall",
   "x_mm": 80.6,
   "y_mm": 40.4,
-  "z_mm": 27.6,
+  "z_mm": 28.4,
   "source": "BRep bounding box via HLR projection"
  },
  {
@@ -2630,25 +2630,25 @@
    [
     -36.4,
     -9.0,
-    -22.1,
+    -22.9,
     0.0
    ],
    [
     -36.4,
     9.0,
-    -22.1,
+    -22.9,
     0.0
    ],
    [
     36.4,
     -9.0,
-    -22.1,
+    -22.9,
     0.0
    ],
    [
     36.4,
     9.0,
-    -22.1,
+    -22.9,
     -0.0
    ]
   ]
@@ -2662,26 +2662,26 @@
    [
     -36.4,
     -9.0,
-    23.6,
-    25.2
+    24.4,
+    26.0
    ],
    [
     -36.4,
     9.0,
-    23.6,
-    25.2
+    24.4,
+    26.0
    ],
    [
     36.4,
     -9.0,
-    23.6,
-    25.2
+    24.4,
+    26.0
    ],
    [
     36.4,
     9.0,
-    23.6,
-    25.2
+    24.4,
+    26.0
    ]
   ]
  },
@@ -2734,7 +2734,7 @@
   "sheet": "CB-09",
   "kind": "param",
   "alias": "tray_H",
-  "value": 27.6,
+  "value": 28.4,
   "unit": "mm",
   "status": "cyan",
   "note": "DERIVED tray height incl. posts (plate underside -> floor underside)"
@@ -2834,7 +2834,7 @@
   "kind": "overall",
   "x_mm": 80.6,
   "y_mm": 40.4,
-  "z_mm": 27.6,
+  "z_mm": 28.4,
   "source": "BRep bounding box via HLR projection"
  },
  {
@@ -2846,25 +2846,25 @@
    [
     -36.4,
     -9.0,
-    -22.1,
+    -22.9,
     0.0
    ],
    [
     -36.4,
     9.0,
-    -22.1,
+    -22.9,
     0.0
    ],
    [
     36.4,
     -9.0,
-    -22.1,
+    -22.9,
     0.0
    ],
    [
     36.4,
     9.0,
-    -22.1,
+    -22.9,
     -0.0
    ]
   ]
@@ -2878,26 +2878,26 @@
    [
     -36.4,
     -9.0,
-    23.6,
-    25.2
+    24.4,
+    26.0
    ],
    [
     -36.4,
     9.0,
-    23.6,
-    25.2
+    24.4,
+    26.0
    ],
    [
     36.4,
     -9.0,
-    23.6,
-    25.2
+    24.4,
+    26.0
    ],
    [
     36.4,
     9.0,
-    23.6,
-    25.2
+    24.4,
+    26.0
    ]
   ]
  },
@@ -2950,7 +2950,7 @@
   "sheet": "CB-09",
   "kind": "param",
   "alias": "tray_H",
-  "value": 27.6,
+  "value": 28.4,
   "unit": "mm",
   "status": "cyan",
   "note": "DERIVED tray height incl. posts (plate underside -> floor underside)"

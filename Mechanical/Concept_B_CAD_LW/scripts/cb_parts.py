@@ -101,7 +101,7 @@ def add_rounded_hexes(sk, cells, hc=None):
 
 
 # ---- LW honeycomb v2: full lattice clipped to the plate (half / quarter cells at the border and round keep-outs) ----
-HC2_BOT = dict(af=6.0, rib=1.6, rim=1.2, rf=0.7, min_area=8.0)
+HC2_BOT = dict(af=6.0, rib=1.6, rim=1.6, rf=0.7, min_area=8.0)
 HC2_TRAY = dict(af=6.0, rib=1.6, rim=1.2, rf=0.7, min_area=8.0)
 HC2_TOP = dict(af=5.0, rib=1.4, rim=1.2, rf=0.6, min_area=6.0)
 

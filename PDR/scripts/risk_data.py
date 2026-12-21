@@ -36,7 +36,7 @@ RISKS = [
      "Fit motor M2 screws on the bench, then fasten the module with 2 M3; confirm motor thread depth and screw length with the delivered motor; fit-check print", "Before cassette release"),
     ("R-18", "Battery bay: strap thickness assumed (1.5 mm), XT30/balance lead exit and 0.3 mm floor gap unverified (strap now modelled as a placeholder)", 3, 3,
      "Measure delivered pack and strap; fit-check print", "Before tray release"),
-    ("R-19", "Mass: lightweight CAD models 190.5 g with published masses (printed 75.3 g at 100% infill; excl. fasteners, wires, solder); estimated T/W about 1.5-2.8, two thrust estimates disagree by up to 1.8x", 4, 4,
+    ("R-19", "Mass: lightweight CAD models 196.6 g with published masses (printed 81.4 g at 100% infill; excl. fasteners, wires, solder); estimated T/W about 1.5-2.8, two thrust estimates disagree by up to 1.8x", 4, 4,
      "Thrust-stand test on the exact pair; lightening pass with slicer mass; re-check CG; re-baseline simulation", "Before flight"),
     ("R-20", "Thin honeycomb ribs (1.4-1.6 mm), 1.2 mm borders, 2.4 mm plates and thin arm I-section in PLA: strength and creep unverified", 4, 3,
      "Screening analysis done (see structural slide); fit-check print and proof loading before flight", "Before flight"),

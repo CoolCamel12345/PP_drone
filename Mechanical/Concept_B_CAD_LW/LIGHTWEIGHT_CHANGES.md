@@ -38,3 +38,9 @@ Unverified: 1.2 mm border and 1.4 mm ribs are thin for PLA; clipped cells leave 
 
 Same clipped-lattice method as the plates: 6 mm hexagons, 1.6 mm ribs, 1.2 mm border inside the wall footprint, 0.7 mm corner fillets, 31 hole pieces, solid feet round the four posts. CB09 now 8.08 g. Printed total 109.66 -> 75.26 g (-34.4 g, -31%). Interference: 0 pairs.
 Correction: the earlier tray honeycomb (23 hexagons) was sketched on the wrong plane and cut nothing, so the earlier 9.42 g tray figure and the 90.9 g running total did not include it. The plate honeycombs were checked and do cut (volumes fell). Tray not yet checked: pack rests on 1.6 mm ribs over 1.2 mm floor; strap-ear zones are outside the honeycomb.
+
+## Update 2026-12-21 (structural-screening fixes and motor-fit update; project lead approved, judgement applied)
+- Strut: leg 7 x 10 mm, flange outboard 16.5 mm, flange 4.4 mm thick (+4.6 g total). Print on its side. Not FE-verified.
+- Bottom plate border 1.2 to 1.6 mm. Arm: groove 3.0 to 2.6 mm wide, offset 4.0 mm, I-channel starts at r = 57 mm.
+- Motor: 9 mm bolt circle (cassette slots also cover a 9 x 9 mm square), body 13.5 mm plus nub, base-side pin (unverified), M2 x 7 motor screws, FC screws stay M2 x 6.
+- Printed bound 81.4 g (100% infill); modelled total 196.6 g; zero interference pairs.

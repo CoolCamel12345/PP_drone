@@ -3,7 +3,7 @@
 Produced by `scripts/verify_all.py` in a fresh `freecadcmd` process after saving (`docs/verification.json`). This verifies file integrity and consistency of the model; it does not verify the design.
 
 - Assembly reopened: 220 links (118 assembled + 118 exploded), unresolved 0, links pointing outside the tree 0, joints 109, invalid objects 0.
-- Explode toggle: bounding diagonal 249.4 mm at factor 0 vs 423.44 mm at factor 1 (toggles = True).
+- Explode toggle: bounding diagonal 249.62 mm at factor 0 vs 423.84 mm at factor 1 (toggles = True).
 - Hide/show: {'object': 'BottomPlate', 'hidden_ok': True, 'shown_ok': True}.
 - Whole-assembly STEP: 110 solids, valid = True.
 
@@ -12,11 +12,11 @@ Produced by `scripts/verify_all.py` in a fresh `freecadcmd` process after saving
 | CB01_BottomPlate | 1 | True | 0.0 | True | 0.014 |
 | CB02_TopPlate | 1 | True | 0.0 | True | 0.009 |
 | CB03_Hatch | 1 | True | 0.0 | True | 0.002 |
-| CB04_Arm | 1 | True | 0.0 | True | 0.009 |
+| CB04_Arm | 1 | True | 0.0 | True | 0.008 |
 | CB05_MotorCassette | 1 | True | 0.0 | True | 0.029 |
 | CB06_ArmClampPlate | 1 | True | 0.0 | True | 0.034 |
 | CB07_LandingStrut | 1 | True | 0.0 | True | 0.002 |
-| CB09_BatteryTray | 1 | True | 0.0 | True | 0.054 |
+| CB09_BatteryTray | 1 | True | 0.0 | True | 0.056 |
 | HW_M2_Nut | 1 | True | 0.0 | True | 0.049 |
 | HW_M2x6 | 1 | True | 0.0 | True | 0.166 |
 | HW_M2x7 | 1 | True | 0.0 | True | 0.166 |

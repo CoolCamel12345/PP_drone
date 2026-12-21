@@ -18,11 +18,11 @@ def build_primary(deck, struct=None):
     s.image(os.path.join(CR, "ConceptB_CAD_01_hero_assembled.png"), CM, 1.25, 8.3, 4.67, fit="contain", crop=(0, 34, 1920, 1080))
     panel(s, 9.0, 1.3, 3.83, 4.62, "Key figures (millimetres)")
     rows = [["Motor spacing, adjacent / diagonal", "93.4 / 132.1"], ["Prop span (swept discs)", "169.9"], ["Plates L \u00d7 W \u00d7 t", "82 \u00d7 58 \u00d7 2.4"],
-            ["Arm L \u00d7 root W \u00d7 t", "69.04 \u00d7 15 \u00d7 6"], ["Envelope height", "71.4"], ["Printed mass bound (21 parts)", "75.3 g"], ["Modelled total, published masses", "190.5 g"]]
+            ["Arm L \u00d7 root W \u00d7 t", "69.04 \u00d7 15 \u00d7 6"], ["Envelope height", "71.4"], ["Printed mass bound (21 parts)", "81.4 g"], ["Modelled total, published masses", "196.6 g"]]
     s.table(9.12, 1.65, [2.3, 1.3], rows, size=9, header=False, pad=0.05)
     bullets(s, 9.12, 4.35, 3.6, 1.55, ["Built from the master parameter file; 8 printed part types, 21 printed instances.", "Honeycomb plates and tray, I-section arms, no skids.", dict(text="Purchased parts and strap are placeholder envelopes.", color=AMBER)], size=9, after=3)
     s.text(CM, 6.05, W - 2 * CM, 0.95, [dict(text="Chosen by the project lead on 2026-12-21 as the working design (Mechanical/Concept_B_CAD_LW). All changes against the first Concept B CAD are proposed, not approved. Not structurally analysed beyond the screening on slide {#cadstruct}; no print test; not manufacturing-ready.", color=TXT, after=3),
-                                    dict(text="Printed bound 75.3 g assumes 100% infill and is an upper bound; the 190.5 g total uses published masses for motors, battery, AIO and XT30 and 1 g per strap, and excludes fasteners, wires and solder.", color=AMBER)], size=9.5)
+                                    dict(text="Printed bound 81.4 g assumes 100% infill and is an upper bound; the 196.6 g total uses published masses for motors, battery, AIO and XT30 and 1 g per strap, and excludes fasteners, wires and solder.", color=AMBER)], size=9.5)
 
     s = std(deck, H3, "Exploded assembly: every part is its own component", "concept", SRC)
     mark(deck, s, "cadexp")
@@ -40,9 +40,10 @@ def build_primary(deck, struct=None):
             ["3", "Plates 3.0 to 2.4 mm with clipped honeycomb, 1.2 mm border, solid rings round bolts and clamp bands", "Bottom 16.5 to 8.4 g, top 15.3 to 9.1 g", "Ribs 1.4 to 1.6 mm; no stress analysis beyond screening"],
             ["4", "Battery tray: 1.2 mm floor and walls, clipped honeycomb floor, hollow posts", "15.4 to 8.1 g", "Pack rests on 1.6 mm ribs; strap zones solid"],
             ["5", "Strap modelled (placeholder, 1.5 mm assumed) through the existing slots", "Closes the unmodelled strap (R-18)", "Real strap thickness unknown"],
-            ["6", "Cosmetic three-blade prop models for viewing only", "Visual", "Not a fit or performance model"]]
-    s.table(CM, 1.3, [0.4, 4.6, 3.6, 3.73], rows, size=9, pad=0.055, maxh=4.5)
-    s.text(CM, 5.95, W - 2 * CM, 1.0, [dict(text="Net effect: printed bound 109.7 g to 75.3 g (-31%). The first Concept B CAD, the earlier FreeCAD master and the Blender layout are all superseded by this design and kept only for reference.", color=AMBER, after=3),
+            ["6", "Cosmetic three-blade prop models for viewing only", "Visual", "Not a fit or performance model"],
+            ["7", "Structural-screening fixes (applied on judgement): strut leg 7 \u00d7 10 mm, flange out to 16.5 mm and 4.4 mm thick (+4.6 g total), bottom-plate border 1.6 mm, arm groove 2.6 mm at 4.0 mm offset, I-channel from r = 57 mm", "Strut margin and thin-wall fixes from screening", "+6.1 g printed; strut to be printed on its side; not FE-verified"]]
+    s.table(CM, 1.3, [0.4, 4.6, 3.6, 3.73], rows, size=8.5, pad=0.05, maxh=4.6)
+    s.text(CM, 6.2, W - 2 * CM, 1.0, [dict(text="Net effect: printed bound 109.7 g to 81.4 g (-26%). The first Concept B CAD, the earlier FreeCAD master and the Blender layout are all superseded by this design and kept only for reference.", color=AMBER, after=3),
                                          dict(text="The strut flange still doubles as the arm clamp plate, so a strut load goes through the clamp bolts (to be checked on the structural slide).", color=MUTED)], size=10)
 
     s = std(deck, H3, "Printed-part schedule and print readiness", "concept", SRC + " Mass = 1.24 g/cm3 \u00d7 volume, 100% infill upper bound, not slicer output.")
@@ -83,7 +84,7 @@ def build_primary(deck, struct=None):
     rows = [["Mass case", "Mass (g)", "T/W, estimate (a) 302 gf total", "T/W, estimate (b) nominal 540 gf total"],
             ["Printed 25% infill + 6 g hardware", "139.5", "2.17", "3.87"],
             ["Printed 40% infill + 8 g hardware", "155.8", "1.94", "3.47"],
-            ["CAD, 100% infill, published masses", "190.5", "1.59", "2.83"],
+            ["CAD, 100% infill, published masses", "196.6", "1.54", "2.74"],
             ["100% infill, 8 g hardware", "201", "1.50", "2.69"],
             [cell("100% infill, CAD fasteners in steel", WHITE, True), cell("239.8", WHITE, True), cell("1.26", AMBER, True), cell("2.25", AMBER, True)]]
     s.table(CM, 1.4, [4.0, 1.4, 3.5, 3.43], rows, size=10.5, pad=0.08)
