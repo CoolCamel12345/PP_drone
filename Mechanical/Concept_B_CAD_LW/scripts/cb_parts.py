@@ -102,6 +102,7 @@ def add_rounded_hexes(sk, cells, hc=None):
 
 # ---- LW honeycomb v2: full lattice clipped to the plate (half / quarter cells at the border and round keep-outs) ----
 HC2_BOT = dict(af=6.0, rib=1.6, rim=1.2, rf=0.7, min_area=8.0)
+HC2_TRAY = dict(af=6.0, rib=1.6, rim=1.2, rf=0.7, min_area=8.0)
 HC2_TOP = dict(af=5.0, rib=1.4, rim=1.2, rf=0.6, min_area=6.0)
 
 
@@ -125,12 +126,12 @@ def _face_capsule(ax, ay, bx, by, r):
     return f.fuse(_face_circle(ax, ay, r)).fuse(_face_circle(bx, by, r))
 
 
-def honeycomb_faces(blocked, hc):
+def honeycomb_faces(blocked, hc, base=None):
     """Hole faces: flat-top hexagon lattice intersected with (octagon outline inset by rim) minus blocked faces, corners rounded."""
     import math, Part
     af, rib, rim, rf = hc["af"], hc["rib"], hc["rim"], hc["rf"]
     X, Y = 41.0 - rim, 29.0 - rim; D = 58.0 - rim * math.sqrt(2); a = D - X; b = D - Y
-    allowed = _face_poly([(X, -a), (X, a), (b, Y), (-b, Y), (-X, a), (-X, -a), (-b, -Y), (b, -Y)])
+    allowed = base if base is not None else _face_poly([(X, -a), (X, a), (b, Y), (-b, Y), (-X, a), (-X, -a), (-b, -Y), (b, -Y)])
     for f in blocked:
         allowed = allowed.cut(f)
     afc = af + rib; rc = afc / math.sqrt(3); dx = 1.5 * rc; Rh = af / math.sqrt(3)
@@ -449,22 +450,13 @@ def build_tray():
     for i, (x, y) in enumerate(four("tray_post_x", "tray_post_y")):
         add_hex(ctx, sk, "pn%d" % i, x, y, HEXAF("m3"), 30)
     pocket(ctx, b, sk, "Pocket_post_nut_traps", length="m3_nut_t")
-    # LW: honeycomb floor (open hexagonal cells, solid rim and ribs) and hollow posts
-    import math
-    af, rib = 5.0, 2.0
-    afc = af + rib; rc = afc / math.sqrt(3); dx = 1.5 * rc
-    xmax = 32.5 - rib - af / math.sqrt(3); ymax = 14.5 - rib - af / 2
-    cells = []
-    for k in range(-6, 7):
-        x = k * dx
-        if abs(x) > xmax + 1e-6: continue
-        off = afc / 2 if k % 2 else 0.0
-        for j in range(-3, 4):
-            y = off + j * afc
-            if abs(y) <= ymax + 1e-6: cells.append((round(x, 3), round(y, 3)))
-    sk = mk_sketch(ctx, b, "Sk_honeycomb_floor")
-    for i, (x, y) in enumerate(cells):
-        add_hex(ctx, sk, "hx%d" % i, x, y, "tray_hex_af", 0)
+    # LW honeycomb v2 floor: clipped lattice inside the wall footprint, solid rim, solid post feet and strap-ear zones
+    hl, hw = 32.5 - 1.2, 14.5 - 1.2          # inner cavity half-sizes less the border
+    base = _face_poly([(hl, -hw), (hl, hw), (-hl, hw), (-hl, -hw)])
+    blocked = [_face_circle(sx * 36.4, sy * 9.0, 5.1) for sx in (1, -1) for sy in (1, -1)]
+    faces = honeycomb_faces(blocked, HC2_TRAY, base)
+    sk = mk_sketch(ctx, b, "Sk_honeycomb_floor", z="tray_floor_t")
+    print("TRAY hole pieces", len(faces), "edges", add_face_edges(sk, faces))
     pocket(ctx, b, sk, "Pocket_honeycomb_floor_LW", length="tray_floor_t")
     sk = mk_sketch(ctx, b, "Sk_post_bores")
     add_circles(ctx, sk, "pb", four("tray_post_x", "tray_post_y"), "tray_post_d-2*tray_post_wall")

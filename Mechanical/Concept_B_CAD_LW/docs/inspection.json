@@ -1,6 +1,6 @@
 {
  "interference": [],
- "interference_seconds": 8.8,
+ "interference_seconds": 9.6,
  "holes": [
   {
    "fastener": "Screw_M3x6_tray_0",
@@ -2750,16 +2750,16 @@
   }
  ],
  "mass_cg": {
-  "total_g_excluding_fasteners_wires": 189.84,
+  "total_g_excluding_fasteners_wires": 188.46,
   "cg_mm": [
-   -0.71,
+   -0.72,
    0.0,
-   -1.27
+   -1.07
   ],
   "rotor_plane_z": 32.65,
-  "cg_below_rotor_plane_mm": 33.92,
-  "hypothetical_between_plates_battery_cg_z": 8.77,
-  "hypothetical_cg_below_rotor_plane_mm": 23.88,
+  "cg_below_rotor_plane_mm": 33.72,
+  "hypothetical_between_plates_battery_cg_z": 9.05,
+  "hypothetical_cg_below_rotor_plane_mm": 23.6,
   "rows": [
    {
     "name": "BottomPlate",
@@ -2779,7 +2779,7 @@
     "mass_g": 9.125,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     0.0,
+     -0.0,
      0.0,
      7.518
     ],
@@ -2824,14 +2824,14 @@
    {
     "name": "BatteryTray",
     "kind": "part",
-    "mass_g": 9.459,
+    "mass_g": 8.081,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     0.417,
+     0.488,
      0.0,
-     -22.681
+     -21.536
     ],
-    "volume_mm3": 7627.88
+    "volume_mm3": 6517.27
    },
    {
     "name": "Battery",
@@ -4058,7 +4058,7 @@
     "volume_mm3": 33.59
    }
   ],
-  "printed_total_upper_bound_g": 76.64
+  "printed_total_upper_bound_g": 75.26
  },
  "envelope": {
   "x": [
