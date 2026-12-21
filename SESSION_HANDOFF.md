@@ -57,3 +57,6 @@ A physics-based simulation of the PP Drone quadcopter that becomes a digital twi
 - Project lead: confirm Concept_B_CAD as the single Concept B master (R-14, proposed only); review design changes in Mechanical/Concept_B_CAD/docs/DESIGN_CHANGES.md.
 - Regenerate PDR part drawings and integration renders against Concept_B_CAD; resolve access issues (R-17) and thrust margin (R-19).
 - Fit-check prints: CB01, CB02, CB03, CB05, CB06, CB08, CB09. Needs engineering first: CB04 arm, CB07 strut.
+
+## Next steps after the lightweight variant
+- Regenerate renders, drawings, BOM and PDR slides for `Concept_B_CAD_LW`; stress/print checks on 1.2-1.6 mm ribs; fit-check print; re-baseline simulation mass (R-02, R-19). In FreeCAD, run `scripts/gui_finish_assembly.py` in the GUI after any headless rebuild (restores joint views, visibility, props).

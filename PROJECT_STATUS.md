@@ -90,3 +90,6 @@ The physical hover requirement and staged controls sequence are approved, but th
 - New risk R-19 (mass 222.9 g excl. fasteners vs 137-178 g budget; scaled T/W about 1.36-1.75, low confidence). Access findings: M2 motor/FC screws blocked in assembled state; M3 hex 2.5 mm vs 1.5 mm in BOM.
 - Completed subagents: mechanical-drawings, component-integration, concept-b-cad-engineer. No active agents from this session.
 - Local commits unpushed; PPTX not yet opened in PowerPoint/Keynote.
+
+## Lightweight variant (2026-12-20, proposed, not approved)
+- `Mechanical/Concept_B_CAD_LW/` (copy of Concept_B_CAD): no skids, tapered I-section arms, 2.4 mm honeycomb plates, honeycomb battery tray, cosmetic prop models. Printed mass upper bound 109.7 -> 75.3 g; 0 interference pairs. Drawings, renders, BOM and PDR deck NOT regenerated for it; no stress or print testing. See `LIGHTWEIGHT_CHANGES.md`.
