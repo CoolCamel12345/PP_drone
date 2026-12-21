@@ -1,6 +1,6 @@
 {
  "interference": [],
- "interference_seconds": 4.0,
+ "interference_seconds": 8.8,
  "holes": [
   {
    "fastener": "Screw_M3x6_tray_0",
@@ -2750,40 +2750,40 @@
   }
  ],
  "mass_cg": {
-  "total_g_excluding_fasteners_wires": 194.7,
+  "total_g_excluding_fasteners_wires": 189.84,
   "cg_mm": [
-   -0.68,
+   -0.71,
    0.0,
-   -1.17
+   -1.27
   ],
   "rotor_plane_z": 32.65,
-  "cg_below_rotor_plane_mm": 33.82,
-  "hypothetical_between_plates_battery_cg_z": 8.63,
-  "hypothetical_cg_below_rotor_plane_mm": 24.02,
+  "cg_below_rotor_plane_mm": 33.92,
+  "hypothetical_between_plates_battery_cg_z": 8.77,
+  "hypothetical_cg_below_rotor_plane_mm": 23.88,
   "rows": [
    {
     "name": "BottomPlate",
     "kind": "part",
-    "mass_g": 10.748,
+    "mass_g": 8.368,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     0.099,
+     -0.174,
      0.0,
-     -0.851
+     -0.752
     ],
-    "volume_mm3": 8667.61
+    "volume_mm3": 6748.1
    },
    {
     "name": "TopPlate",
     "kind": "part",
-    "mass_g": 11.609,
+    "mass_g": 9.125,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     -0.0,
      0.0,
-     7.45
+     0.0,
+     7.518
     ],
-    "volume_mm3": 9362.11
+    "volume_mm3": 7358.64
    },
    {
     "name": "Hatch",
@@ -4058,7 +4058,7 @@
     "volume_mm3": 33.59
    }
   ],
-  "printed_total_upper_bound_g": 81.5
+  "printed_total_upper_bound_g": 76.64
  },
  "envelope": {
   "x": [

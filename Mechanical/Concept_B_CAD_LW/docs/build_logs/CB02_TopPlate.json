@@ -55,14 +55,14 @@
    "sketch": "Sk_honeycomb",
    "solver": 0,
    "fully_constrained": false,
-   "geometry": 144,
+   "geometry": 784,
    "constraints": 0
   }
  ],
  "solid": {
   "valid": true,
   "solids": 1,
-  "volume_mm3": 9362.11,
+  "volume_mm3": 7358.635,
   "bbox": [
    -41.0,
    -29.0,

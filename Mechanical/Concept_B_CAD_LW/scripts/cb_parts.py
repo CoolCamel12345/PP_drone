@@ -100,6 +100,84 @@ def add_rounded_hexes(sk, cells, hc=None):
             sk.addGeometry(Part.LineSegment(a.EndPoint, b.StartPoint), False)
 
 
+# ---- LW honeycomb v2: full lattice clipped to the plate (half / quarter cells at the border and round keep-outs) ----
+HC2_BOT = dict(af=6.0, rib=1.6, rim=1.2, rf=0.7, min_area=8.0)
+HC2_TOP = dict(af=5.0, rib=1.4, rim=1.2, rf=0.6, min_area=6.0)
+
+
+def _face_poly(pts):
+    import Part
+    from FreeCAD import Vector as V
+    pts = [V(x, y, 0) for x, y in pts]
+    return Part.Face(Part.makePolygon(pts + [pts[0]]))
+
+
+def _face_circle(cx, cy, r):
+    import Part
+    from FreeCAD import Vector as V
+    return Part.Face(Part.Wire(Part.makeCircle(r, V(cx, cy, 0))))
+
+
+def _face_capsule(ax, ay, bx, by, r):
+    import math
+    dx, dy = bx - ax, by - ay; L = math.hypot(dx, dy); nx, ny = -dy / L * r, dx / L * r
+    f = _face_poly([(ax + nx, ay + ny), (bx + nx, by + ny), (bx - nx, by - ny), (ax - nx, ay - ny)])
+    return f.fuse(_face_circle(ax, ay, r)).fuse(_face_circle(bx, by, r))
+
+
+def honeycomb_faces(blocked, hc):
+    """Hole faces: flat-top hexagon lattice intersected with (octagon outline inset by rim) minus blocked faces, corners rounded."""
+    import math, Part
+    af, rib, rim, rf = hc["af"], hc["rib"], hc["rim"], hc["rf"]
+    X, Y = 41.0 - rim, 29.0 - rim; D = 58.0 - rim * math.sqrt(2); a = D - X; b = D - Y
+    allowed = _face_poly([(X, -a), (X, a), (b, Y), (-b, Y), (-X, a), (-X, -a), (-b, -Y), (b, -Y)])
+    for f in blocked:
+        allowed = allowed.cut(f)
+    afc = af + rib; rc = afc / math.sqrt(3); dx = 1.5 * rc; Rh = af / math.sqrt(3)
+    out = []
+    for k in range(-12, 13):
+        for j in range(-8, 9):
+            cx = k * dx; cy = j * afc + (afc / 2 if k % 2 else 0.0)
+            if abs(cx) > 44 or abs(cy) > 32: continue
+            hexf = _face_poly([(cx + Rh * math.cos(math.radians(60 * i)), cy + Rh * math.sin(math.radians(60 * i))) for i in range(6)])
+            piece = hexf.common(allowed)
+            for f in piece.Faces:
+                if f.Area < hc["min_area"]: continue
+                gf = []
+                try:
+                    inner = f.makeOffset2D(-rf, 0, False)
+                    for w in inner.Wires:
+                        fi = Part.Face(w)
+                        if fi.Area < 0.3: continue
+                        for w2 in fi.makeOffset2D(rf, 0, False).Wires:
+                            fo = Part.Face(w2)
+                            if fo.Area >= hc["min_area"] * 0.6: gf.append(fo)
+                except Exception:
+                    gf = []
+                out.extend(gf)
+    return out
+
+
+def add_face_edges(sk, faces):
+    import math, Part
+    from FreeCAD import Vector as V
+    n = 0
+    for f in faces:
+        for e in f.OuterWire.Edges:
+            c = e.Curve
+            if isinstance(c, Part.Line):
+                sk.addGeometry(Part.LineSegment(e.Vertexes[0].Point, e.Vertexes[-1].Point), False)
+            elif isinstance(c, Part.Circle):
+                p0, p1, pm = e.valueAt(e.FirstParameter), e.valueAt(e.LastParameter), e.valueAt((e.FirstParameter + e.LastParameter) / 2)
+                arc = Part.ArcOfCircle(V(p0.x, p0.y, 0), V(pm.x, pm.y, 0), V(p1.x, p1.y, 0))
+                sk.addGeometry(arc, False)
+            else:
+                pts = e.discretize(8)
+                for i in range(len(pts) - 1): sk.addGeometry(Part.LineSegment(V(pts[i].x, pts[i].y, 0), V(pts[i + 1].x, pts[i + 1].y, 0)), False)
+            n += 1
+    return n
+
+
 # ------------------------------------------------------------------ CB01 bottom plate
 def build_bottom_plate():
     ctx = newctx("CB01_BottomPlate")
@@ -122,14 +200,14 @@ def build_bottom_plate():
     for i, (x, y) in enumerate(four("boss_x", "boss_y")):
         add_hex(ctx, sk, "nut%d" % i, x, y, HEXAF("m3"), 30)
     pocket(ctx, b, sk, "Pocket_boss_nut_traps", length="pocket_depth_proud", reverse=True)
-    # LW honeycomb: solid ring round every bolt, solid diagonal clamp bands to the corners, solid lead window surround
-    circ = [(sx * 28.0, sy * 9.0, 4.5) for sx in (1, -1) for sy in (1, -1)] + [(sx * 36.4, sy * 9.0, 4.5) for sx in (1, -1) for sy in (1, -1)]
-    segs = [(sx * 25.0 * 0.70710678, sy * 25.0 * 0.70710678, sx * 42.0 * 0.70710678, sy * 42.0 * 0.70710678, 6.0) for sx in (1, -1) for sy in (1, -1)]
-    cells = honeycomb_cells(circles=circ, rects=[(-25.0, 0.0, 7.0, 3.5)], segs=segs)
+    # LW honeycomb v2: clipped lattice; solid rings round bolts, diagonal clamp/strut bands, lead-window surround
+    blocked = [_face_circle(sx * 28.0, sy * 9.0, 4.5) for sx in (1, -1) for sy in (1, -1)] + [_face_circle(sx * 36.4, sy * 9.0, 3.8) for sx in (1, -1) for sy in (1, -1)]
+    blocked += [_face_capsule(sx * 25 * 0.70710678, sy * 25 * 0.70710678, sx * 42 * 0.70710678, sy * 42 * 0.70710678, 5.5) for sx in (1, -1) for sy in (1, -1)]
+    blocked += [_face_poly([(-25 - 8.5, -5.0), (-25 + 8.5, -5.0), (-25 + 8.5, 5.0), (-25 - 8.5, 5.0)])]
+    faces = honeycomb_faces(blocked, HC2_BOT)
     sk = mk_sketch(ctx, b, "Sk_honeycomb", z="plate_t")
-    add_rounded_hexes(sk, cells)
+    print("BOT hole pieces", len(faces), "edges", add_face_edges(sk, faces))
     pocket(ctx, b, sk, "Pocket_honeycomb_LW", length="plate_t")
-    print('HONEYCOMB cells', len(cells))
     return ctx, b, "CB01_BottomPlate", {}
 
 
@@ -163,14 +241,16 @@ def build_top_plate():
     for i, x in enumerate(("hatch_lug_x", "-hatch_lug_x")):
         add_hex(ctx, sk, "ln%d" % i, x, 0, HEXAF("m3"), 30)
     pocket(ctx, b, sk, "Pocket_lug_nut_traps", length="pocket_depth_proud", reverse=True)
-    # LW honeycomb: solid ring round every bolt, lug and FC post, clamp bands, solid band under the hatch wall; cable window surround
-    circ = [(sx * 28.0, sy * 9.0, 4.0) for sx in (1, -1) for sy in (1, -1)] + [(sx * 36.4, sy * 9.0, 4.0) for sx in (1, -1) for sy in (1, -1)] \
-        + [(sx * 24.0, 0.0, 4.0) for sx in (1, -1)] + [(sx * 13.0, sy * 13.0, 4.5) for sx in (1, -1) for sy in (1, -1)]
-    segs = [(sx * 25.0 * 0.70710678, sy * 25.0 * 0.70710678, sx * 42.0 * 0.70710678, sy * 42.0 * 0.70710678, 5.5) for sx in (1, -1) for sy in (1, -1)]
-    cells = honeycomb_cells(circles=circ, rects=[(0.0, 0.0, 9.0, 9.0)], segs=segs, ring=(19.6, 2.2, 0.6), hc=HC_TOP)
-    print("TOP cells", len(cells))
+    # LW honeycomb v2: clipped lattice; solid rings round bolts/lugs/FC posts, clamp bands, hatch wall band, cable window surround
+    blocked = [_face_circle(sx * 28.0, sy * 9.0, 3.8) for sx in (1, -1) for sy in (1, -1)] + [_face_circle(sx * 36.4, sy * 9.0, 4.5) for sx in (1, -1) for sy in (1, -1)]
+    blocked += [_face_circle(sx * 24.0, 0.0, 4.5) for sx in (1, -1)] + [_face_circle(sx * 13.0, sy * 13.0, 4.5) for sx in (1, -1) for sy in (1, -1)]
+    blocked += [_face_capsule(sx * 25 * 0.70710678, sy * 25 * 0.70710678, sx * 42 * 0.70710678, sy * 42 * 0.70710678, 5.5) for sx in (1, -1) for sy in (1, -1)]
+    blocked += [_face_poly([(-10.5, -10.5), (10.5, -10.5), (10.5, 10.5), (-10.5, 10.5)])]
+    band = _face_poly([(-20.4, -20.4), (20.4, -20.4), (20.4, 20.4), (-20.4, 20.4)]).cut(_face_poly([(-17.2, -17.2), (17.2, -17.2), (17.2, 17.2), (-17.2, 17.2)]))
+    blocked += [band]
+    faces = honeycomb_faces(blocked, HC2_TOP)
     sk = mk_sketch(ctx, b, "Sk_honeycomb", z="plate_t")
-    add_rounded_hexes(sk, cells, HC_TOP)
+    print("TOP hole pieces", len(faces), "edges", add_face_edges(sk, faces))
     pocket(ctx, b, sk, "Pocket_honeycomb_LW", length="plate_t")
     return ctx, b, "CB02_TopPlate", {}
 
