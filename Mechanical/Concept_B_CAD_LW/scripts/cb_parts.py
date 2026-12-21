@@ -36,6 +36,70 @@ def four(x, y):
     return [(sgn(a) + "(" + x + ")", sgn(b) + "(" + y + ")") for a in (1, -1) for b in (1, -1)]
 
 
+
+# ---- LW honeycomb plates ------------------------------------------------------------------------
+HC_TOP = dict(af=5.0, rib=1.6, rim=2.5, rf=0.7)
+HC = dict(af=6.0, rib=1.8, rim=2.5, rf=0.8)     # hole across-flats, rib, outer border width, hole corner fillet radius (mm)
+PL = dict(L2=41.0, W2=29.0, ch=12.0)
+
+
+def _dseg(px, py, ax, ay, bx, by):
+    import math
+    dx, dy = bx - ax, by - ay
+    t = max(0.0, min(1.0, ((px - ax) * dx + (py - ay) * dy) / (dx * dx + dy * dy)))
+    return math.hypot(px - ax - t * dx, py - ay - t * dy)
+
+
+def honeycomb_cells(circles=(), rects=(), segs=(), ring=None, hc=None):
+    """Centres of flat-top hexagonal holes that stay clear of the outline border and of every keep-out.
+    circles (x, y, keepout_radius); rects (cx, cy, hx, hy); segs (ax, ay, bx, by, keepout_radius);
+    ring (half_size, inner_margin, outer_margin) keeps a solid band around a square footprint."""
+    import math
+    hc = hc or HC
+    af, rib, rim = hc["af"], hc["rib"], hc["rim"]
+    Rh = af / math.sqrt(3); afc = af + rib; rc = afc / math.sqrt(3); dx = 1.5 * rc; m = 0.0
+    out = []
+    for k in range(-9, 10):
+        x = k * dx
+        for j in range(-6, 7):
+            y = j * afc + (afc / 2 if k % 2 else 0.0)
+            if abs(x) > PL["L2"] - rim - Rh or abs(y) > PL["W2"] - rim - af / 2: continue
+            if abs(x) + abs(y) > PL["L2"] + PL["W2"] - PL["ch"] - (rim + Rh) * math.sqrt(2): continue
+            ok = True
+            for cx, cy, r in circles:
+                if math.hypot(x - cx, y - cy) < r + Rh + m: ok = False
+            for cx, cy, hx, hy in rects:
+                if abs(x - cx) < hx + Rh + m and abs(y - cy) < hy + Rh + m: ok = False
+            for ax, ay, bx, by, r in segs:
+                if _dseg(x, y, ax, ay, bx, by) < r + Rh + m: ok = False
+            if ring:
+                hh, mi, mo = ring; c = max(abs(x), abs(y))
+                if not (c + Rh + m <= hh - mi or c - Rh - m >= hh + mo): ok = False
+            if ok: out.append((round(x, 3), round(y, 3)))
+    return out
+
+
+def add_rounded_hexes(sk, cells, hc=None):
+    """Flat-top hexagonal holes with filleted corners (6 lines + 6 arcs each). Geometry only, no dimensional constraints."""
+    import math, Part
+    from FreeCAD import Vector as V
+    hc = hc or HC
+    Rh = hc["af"] / math.sqrt(3); rf = hc["rf"]
+    t = rf / math.sqrt(3)            # tangent length from the vertex (120 deg interior angle)
+    cd = rf / math.sin(math.radians(60))
+    for (cx, cy) in cells:
+        arcs, pts = [], []
+        for k in range(6):
+            ph = math.radians(60 * k)
+            c = V(cx + (Rh - cd) * math.cos(ph), cy + (Rh - cd) * math.sin(ph), 0)
+            arcs.append(Part.ArcOfCircle(Part.Circle(c, V(0, 0, 1), rf), ph - math.radians(30), ph + math.radians(30)))
+        for k in range(6):
+            sk.addGeometry(arcs[k], False)
+        for k in range(6):
+            a, b = arcs[k], arcs[(k + 1) % 6]
+            sk.addGeometry(Part.LineSegment(a.EndPoint, b.StartPoint), False)
+
+
 # ------------------------------------------------------------------ CB01 bottom plate
 def build_bottom_plate():
     ctx = newctx("CB01_BottomPlate")
@@ -58,6 +122,14 @@ def build_bottom_plate():
     for i, (x, y) in enumerate(four("boss_x", "boss_y")):
         add_hex(ctx, sk, "nut%d" % i, x, y, HEXAF("m3"), 30)
     pocket(ctx, b, sk, "Pocket_boss_nut_traps", length="pocket_depth_proud", reverse=True)
+    # LW honeycomb: solid ring round every bolt, solid diagonal clamp bands to the corners, solid lead window surround
+    circ = [(sx * 28.0, sy * 9.0, 4.5) for sx in (1, -1) for sy in (1, -1)] + [(sx * 36.4, sy * 9.0, 4.5) for sx in (1, -1) for sy in (1, -1)]
+    segs = [(sx * 25.0 * 0.70710678, sy * 25.0 * 0.70710678, sx * 42.0 * 0.70710678, sy * 42.0 * 0.70710678, 6.0) for sx in (1, -1) for sy in (1, -1)]
+    cells = honeycomb_cells(circles=circ, rects=[(-25.0, 0.0, 7.0, 3.5)], segs=segs)
+    sk = mk_sketch(ctx, b, "Sk_honeycomb", z="plate_t")
+    add_rounded_hexes(sk, cells)
+    pocket(ctx, b, sk, "Pocket_honeycomb_LW", length="plate_t")
+    print('HONEYCOMB cells', len(cells))
     return ctx, b, "CB01_BottomPlate", {}
 
 
@@ -91,6 +163,15 @@ def build_top_plate():
     for i, x in enumerate(("hatch_lug_x", "-hatch_lug_x")):
         add_hex(ctx, sk, "ln%d" % i, x, 0, HEXAF("m3"), 30)
     pocket(ctx, b, sk, "Pocket_lug_nut_traps", length="pocket_depth_proud", reverse=True)
+    # LW honeycomb: solid ring round every bolt, lug and FC post, clamp bands, solid band under the hatch wall; cable window surround
+    circ = [(sx * 28.0, sy * 9.0, 4.0) for sx in (1, -1) for sy in (1, -1)] + [(sx * 36.4, sy * 9.0, 4.0) for sx in (1, -1) for sy in (1, -1)] \
+        + [(sx * 24.0, 0.0, 4.0) for sx in (1, -1)] + [(sx * 13.0, sy * 13.0, 4.5) for sx in (1, -1) for sy in (1, -1)]
+    segs = [(sx * 25.0 * 0.70710678, sy * 25.0 * 0.70710678, sx * 42.0 * 0.70710678, sy * 42.0 * 0.70710678, 5.5) for sx in (1, -1) for sy in (1, -1)]
+    cells = honeycomb_cells(circles=circ, rects=[(0.0, 0.0, 9.0, 9.0)], segs=segs, ring=(19.6, 2.2, 0.6), hc=HC_TOP)
+    print("TOP cells", len(cells))
+    sk = mk_sketch(ctx, b, "Sk_honeycomb", z="plate_t")
+    add_rounded_hexes(sk, cells, HC_TOP)
+    pocket(ctx, b, sk, "Pocket_honeycomb_LW", length="plate_t")
     return ctx, b, "CB02_TopPlate", {}
 
 
@@ -283,7 +364,7 @@ def build_tray():
     pocket(ctx, b, sk, "Pocket_battery_lead_notch", length="tray_wall*2", mid=True)
     sk = mk_sketch(ctx, b, "Sk_post_holes", z="tray_H")
     add_circles(ctx, sk, "ph", four("tray_post_x", "tray_post_y"), "m3_clear_d")
-    pocket(ctx, b, sk, "Pocket_post_screw_holes", length="m3_nut_t+1")
+    pocket(ctx, b, sk, "Pocket_post_screw_holes", length="m3_nut_t+1.6")
     sk = mk_sketch(ctx, b, "Sk_post_nuttraps", z="tray_H")
     for i, (x, y) in enumerate(four("tray_post_x", "tray_post_y")):
         add_hex(ctx, sk, "pn%d" % i, x, y, HEXAF("m3"), 30)
@@ -307,7 +388,7 @@ def build_tray():
     pocket(ctx, b, sk, "Pocket_honeycomb_floor_LW", length="tray_floor_t")
     sk = mk_sketch(ctx, b, "Sk_post_bores")
     add_circles(ctx, sk, "pb", four("tray_post_x", "tray_post_y"), "tray_post_d-2*tray_post_wall")
-    pocket(ctx, b, sk, "Pocket_hollow_posts_LW", length="tray_H-m3_nut_t-1-1.5", reverse=True)
+    pocket(ctx, b, sk, "Pocket_hollow_posts_LW", length="tray_H-m3_nut_t-1.6-1.5", reverse=True)
     return ctx, b, "CB09_BatteryTray", {}
 
 

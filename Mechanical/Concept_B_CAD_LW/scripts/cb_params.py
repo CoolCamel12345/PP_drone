@@ -61,7 +61,7 @@ PARAMS = [
  ("motor_r", "motor_xy*sqrt(2)", "mm", "DERIVED motor radius from body centre (diagonal/2)"),
  ("motor_spacing", "2*motor_xy", "mm", "DERIVED adjacent motor-to-motor spacing"),
  ("motor_diag", "2*motor_r", "mm", "DERIVED motor-to-motor diagonal"),
- ("plate_t", 3.0, "mm", "SPEC plate thickness"),
+ ("plate_t", 2.4, "mm", "LW plate thickness (was 3.0)"),
  ("plate_L", 82.0, "mm", "CHANGE plate length (old master 64)"),
  ("plate_W", 58.0, "mm", "CHANGE plate width (old master 64; spec 46)"),
  ("plate_chamf", 12.0, "mm", "style/angular corner chamfer"),

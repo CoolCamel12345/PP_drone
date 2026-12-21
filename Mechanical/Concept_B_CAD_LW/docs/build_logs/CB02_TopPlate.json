@@ -50,19 +50,26 @@
    "fully_constrained": true,
    "geometry": 12,
    "constraints": 36
+  },
+  {
+   "sketch": "Sk_honeycomb",
+   "solver": 0,
+   "fully_constrained": false,
+   "geometry": 144,
+   "constraints": 0
   }
  ],
  "solid": {
   "valid": true,
   "solids": 1,
-  "volume_mm3": 12323.373,
+  "volume_mm3": 9362.11,
   "bbox": [
    -41.0,
    -29.0,
    0.0,
    41.0,
    29.0,
-   8.0
+   7.4
   ]
  }
 }
