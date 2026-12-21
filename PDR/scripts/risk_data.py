@@ -4,7 +4,7 @@ RISKS = [
      "Coupon tests; hand calcs and FEA with defined load cases (MECH-005); proof/impact tests; printed crash spares", "Before flight"),
     ("R-02", "Simulation does not represent the build: mass 350 g vs about 140-200 g, inertia 0.0005 vs about 0.00017-0.00044 kg\u00b7m\u00b2, 4S/1606 propulsion table (re-baseline study done 2026-12-21; default config not changed)", 4, 5,
      "Re-parameterise from BOM/CAD and measured propulsion; re-derive gains; keep sim claims separate", "Before any tuning claim"),
-    ("R-03", "Propeller retention / motor-prop compatibility (1.5 mm bore, 5.5 mm hub vs 4 mm shaft protrusion)", 5, 3,
+    ("R-03", "Propeller retention / motor-prop compatibility: motor manual says 4 x M2 screws on a 5 mm circle, no prop nut; Gemfan 3016 hub holes unconfirmed. CB05 uses a 9 x 9 mm square pattern but the manual shows a 9 mm circle; CAD motor height may be 4 mm too tall", 5, 3,
      "Inspect delivered parts; maker confirmation; retention hardware; props-on restrained bench run", "Before first spin-up"),
     ("R-04", "Thrust margin: screening T/W 1.7-2.8 (low confidence); no 3S / 3-inch data published", 4, 3,
      "Static thrust, current and temperature test on the exact pair; lighten frame if needed", "Before flight"),

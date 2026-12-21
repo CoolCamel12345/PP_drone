@@ -1,3 +1,5 @@
+> **Project lead approved the roughly 5 degree peak disturbance on 2026-12-21 (chat approval). Remaining items D1-D11 and the REQUIREMENTS.md / TEST_PLAN.md wording are still unapproved; those controlled documents have not been edited.**
+
 # PERF-003 "Small Disturbance" Definition: Research and PROPOSED Test Definition
 
 Date: 2026-12-21. Status: **PROPOSED, not approved.** Nothing here changes REQUIREMENTS.md or TEST_PLAN.md. Nothing here is aircraft evidence, a flight result, or a compliance claim. Requirement text being supported (approved 2026-12-20): *"Following a defined small disturbance, roll and pitch shall return to within +/-2 deg of level within 2 seconds, with no sustained oscillation or loss of control."* Disturbance magnitude and method are TBD in the approved text; this document proposes values for the project lead to accept, change or reject.

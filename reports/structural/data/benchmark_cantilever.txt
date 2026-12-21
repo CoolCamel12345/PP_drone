@@ -1,0 +1,12 @@
+2.0 already-abaqus 1607 768 vol 960.0 0.3406969489858683
+tip area 24.000000000000004
+ tip uz max -0.22004 beam -0.2222222222222222  max sxx 2.72842 beam 2.5
+ rigid tip uz -0.220015
+1.0 already-abaqus 8976 5094 vol 960.0 0.054597627378752546
+tip area 24.0
+ tip uz max -0.220688 beam -0.2222222222222222  max sxx 3.17579 beam 2.5
+ rigid tip uz -0.220659
+0.7 already-abaqus 23503 14431 vol 960.0 0.018883781122655065
+tip area 23.999999999999996
+ tip uz max -0.220891 beam -0.2222222222222222  max sxx 3.60055 beam 2.5
+ rigid tip uz -0.220861

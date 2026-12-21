@@ -93,3 +93,8 @@ The physical hover requirement and staged controls sequence are approved, but th
 
 ## Lightweight variant (2026-12-20, proposed, not approved)
 - `Mechanical/Concept_B_CAD_LW/` (copy of Concept_B_CAD): no skids, tapered I-section arms, 2.4 mm honeycomb plates, honeycomb battery tray, cosmetic prop models. Printed mass upper bound 109.7 -> 75.3 g; 0 interference pairs. Drawings, renders, BOM and PDR deck NOT regenerated for it; no stress or print testing. See `LIGHTWEIGHT_CHANGES.md`.
+
+## 2026-12-21 items 5-10 (proposed results, not approvals)
+- Completed agents: sim-propulsion-agent, structural-analysis-agent (reports/, reports/structural/). Deck: 96 slides, now describes the lightweight design (slides 20-26), drawings CB-00..CB-09 (no CB-08), risks R-20, R-21.
+- Project lead decisions (chat, 2026-12-21): lightweight variant is the working design; roughly 5 deg PERF-003 disturbance approved (REQUIREMENTS.md/TEST_PLAN.md NOT edited); no in-depth FEA (SolidWorks later); simulation updates deferred, see reports/sim_parameters_to_update_at_assembly.md; lightweight fasteners preferred (aluminium for loaded joints, nylon elsewhere, to confirm).
+- Open: strut v3 / plate border / arm groove tweaks (structural report) not applied; motor frame hole pattern (9 mm circle vs 9x9 square) and motor height must be checked against delivered motor before printing CB05; Gemfan 3016 hub holes unconfirmed; Amazon prices need a browser; thrust-stand test is the gate for T/W; cable-path test not re-run for LW.

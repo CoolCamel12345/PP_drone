@@ -1,0 +1,488 @@
+{
+ "constants": {
+  "SIG_XY": 51.0,
+  "SIG_Z": 25.5,
+  "SF": 2.0,
+  "SIG_SUST": 15.299999999999999,
+  "W_N": 2.0601,
+  "m_tot": 0.21,
+  "Tmax": 1.0,
+  "Th": 0.515025
+ },
+ "coef": {
+  "arm": {
+   "cz": 1.561078802821549,
+   "cy": 0.6470667246268011,
+   "cx": 0.5327406660712295,
+   "cmz_per_Nmm": 0.021970534616830205
+  },
+  "strut": {
+   "cfx": 2.0,
+   "cfy": 1.5147445150524241,
+   "cfz": 0.4732524732199702,
+   "zfx": 1.8,
+   "zfy": 1.37446,
+   "zfz": 0.364546
+  },
+  "strut_v2": {
+   "cfx": 1.1472896982468663,
+   "cfy": 1.2822716623116184,
+   "cfz": 0.4286558925982261,
+   "zfx": 1.1472,
+   "zfy": 1.14524,
+   "zfz": 0.404545
+  },
+  "bot": {
+   "bp1": 0.9693042438375562,
+   "bp2": 1.582459992611276,
+   "bp3": 0.38286952075045555
+  },
+  "top": {
+   "tp1": 0.8963714898959214,
+   "tp2": 1.1589990087278204,
+   "tp3": 0.394061976138273
+  },
+  "tray": {
+   "t1": 0.5350083989699805,
+   "t2": 0.7799289151873136,
+   "t3": 0.304606027392939,
+   "t4": 0.8288539951806553
+  },
+  "bolt_couple_N_per_N_tip": 4.791428571428573
+ },
+ "capacity": {
+  "arm_tip_load_N_at_yield": 32.66971526858273,
+  "arm_tip_load_N_with_SF": 16.334857634291364,
+  "bottom_plate_tray_g_SF": 37.204569267680405,
+  "tray_floor_g_SF": 67.40557148399911,
+  "tray_strap_g_SF": 52.075827212178616,
+  "tray_lat_y_g_SF": 49.00192755447115,
+  "tray_lat_x_g_SF": 133.33762228113397,
+  "strut_2leg_g_upright_SF": 9.788524815210899,
+  "strut_v3_2leg_g_upright_SF": 12.654606322146188,
+  "strut_v3_2leg_g_side_SF": 23.14102759654854,
+  "strut_2leg_g_side_SF": 16.803691323757956
+ },
+ "rows": [
+  {
+   "part": "CB04 arm",
+   "case": "landing 3 g (tip inertia 0.40 N, vertical)",
+   "load": 0.397305,
+   "sigma_MPa": 0.62,
+   "allow_MPa": 25.5,
+   "MoS": 40.11,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB04 arm",
+   "case": "landing 5 g (tip inertia 0.66 N, vertical)",
+   "load": 0.662175,
+   "sigma_MPa": 1.03,
+   "allow_MPa": 25.5,
+   "MoS": 23.67,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB04 arm",
+   "case": "hover (T=0.52 N, sustained)",
+   "load": 0.515025,
+   "sigma_MPa": 0.8,
+   "allow_MPa": 15.3,
+   "MoS": 18.03,
+   "check": "s1 vs sustained",
+   "note": ""
+  },
+  {
+   "part": "CB04 arm",
+   "case": "max thrust 1.0 N + torque reaction 10 N.mm",
+   "load": 1.0,
+   "sigma_MPa": 1.78,
+   "allow_MPa": 25.5,
+   "MoS": 13.32,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB04 arm",
+   "case": "bump 10 g all three axes (1.32 N each)",
+   "load": 1.32435,
+   "sigma_MPa": 3.63,
+   "allow_MPa": 25.5,
+   "MoS": 6.03,
+   "check": "s1 vs XY, peaks summed",
+   "note": ""
+  },
+  {
+   "part": "CB07 strut (as built)",
+   "case": "2-leg landing 3 g (Fv=3.1 N, H=0.5 Fv=1.5 N), printed upright: layer-normal stress",
+   "load": 3.0901499999999995,
+   "sigma_MPa": 3.91,
+   "allow_MPa": 12.8,
+   "MoS": 2.26,
+   "check": "szz vs Z",
+   "note": ""
+  },
+  {
+   "part": "CB07 strut (as built)",
+   "case": "2-leg landing 3 g, printed on its side: max principal",
+   "load": 3.0901499999999995,
+   "sigma_MPa": 4.55,
+   "allow_MPa": 25.5,
+   "MoS": 4.6,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB07 strut (as built)",
+   "case": "2-leg landing 5 g (Fv=5.2 N, H=0.5 Fv=2.6 N), printed upright: layer-normal stress",
+   "load": 5.15025,
+   "sigma_MPa": 6.51,
+   "allow_MPa": 12.8,
+   "MoS": 0.96,
+   "check": "szz vs Z",
+   "note": ""
+  },
+  {
+   "part": "CB07 strut (as built)",
+   "case": "2-leg landing 5 g, printed on its side: max principal",
+   "load": 5.15025,
+   "sigma_MPa": 7.59,
+   "allow_MPa": 25.5,
+   "MoS": 2.36,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB07 strut (as built)",
+   "case": "1-leg landing 3 g (Fv=6.2 N, H=0.5 Fv=3.1 N), printed upright: layer-normal stress",
+   "load": 6.180299999999999,
+   "sigma_MPa": 7.82,
+   "allow_MPa": 12.8,
+   "MoS": 0.63,
+   "check": "szz vs Z",
+   "note": ""
+  },
+  {
+   "part": "CB07 strut (as built)",
+   "case": "1-leg landing 3 g, printed on its side: max principal",
+   "load": 6.180299999999999,
+   "sigma_MPa": 9.11,
+   "allow_MPa": 25.5,
+   "MoS": 1.8,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB07 strut (as built)",
+   "case": "1-leg landing 5 g (Fv=10.3 N, H=0.5 Fv=5.2 N), printed upright: layer-normal stress",
+   "load": 10.3005,
+   "sigma_MPa": 13.03,
+   "allow_MPa": 12.8,
+   "MoS": -0.02,
+   "check": "szz vs Z",
+   "note": ""
+  },
+  {
+   "part": "CB07 strut (as built)",
+   "case": "1-leg landing 5 g, printed on its side: max principal",
+   "load": 10.3005,
+   "sigma_MPa": 15.18,
+   "allow_MPa": 25.5,
+   "MoS": 0.68,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB07 strut v3 (proposed 7x10 leg)",
+   "case": "2-leg landing 3 g (Fv=3.1 N, H=0.5 Fv=1.5 N), printed upright: layer-normal stress",
+   "load": 3.0901499999999995,
+   "sigma_MPa": 3.02,
+   "allow_MPa": 12.8,
+   "MoS": 3.22,
+   "check": "szz vs Z",
+   "note": ""
+  },
+  {
+   "part": "CB07 strut v3 (proposed 7x10 leg)",
+   "case": "2-leg landing 3 g, printed on its side: max principal",
+   "load": 3.0901499999999995,
+   "sigma_MPa": 3.31,
+   "allow_MPa": 25.5,
+   "MoS": 6.71,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB07 strut v3 (proposed 7x10 leg)",
+   "case": "2-leg landing 5 g (Fv=5.2 N, H=0.5 Fv=2.6 N), printed upright: layer-normal stress",
+   "load": 5.15025,
+   "sigma_MPa": 5.04,
+   "allow_MPa": 12.8,
+   "MoS": 1.53,
+   "check": "szz vs Z",
+   "note": ""
+  },
+  {
+   "part": "CB07 strut v3 (proposed 7x10 leg)",
+   "case": "2-leg landing 5 g, printed on its side: max principal",
+   "load": 5.15025,
+   "sigma_MPa": 5.51,
+   "allow_MPa": 25.5,
+   "MoS": 3.63,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB07 strut v3 (proposed 7x10 leg)",
+   "case": "1-leg landing 3 g (Fv=6.2 N, H=0.5 Fv=3.1 N), printed upright: layer-normal stress",
+   "load": 6.180299999999999,
+   "sigma_MPa": 6.05,
+   "allow_MPa": 12.8,
+   "MoS": 1.11,
+   "check": "szz vs Z",
+   "note": ""
+  },
+  {
+   "part": "CB07 strut v3 (proposed 7x10 leg)",
+   "case": "1-leg landing 3 g, printed on its side: max principal",
+   "load": 6.180299999999999,
+   "sigma_MPa": 6.61,
+   "allow_MPa": 25.5,
+   "MoS": 2.86,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB07 strut v3 (proposed 7x10 leg)",
+   "case": "1-leg landing 5 g (Fv=10.3 N, H=0.5 Fv=5.2 N), printed upright: layer-normal stress",
+   "load": 10.3005,
+   "sigma_MPa": 10.08,
+   "allow_MPa": 12.8,
+   "MoS": 0.27,
+   "check": "szz vs Z",
+   "note": ""
+  },
+  {
+   "part": "CB07 strut v3 (proposed 7x10 leg)",
+   "case": "1-leg landing 5 g, printed on its side: max principal",
+   "load": 10.3005,
+   "sigma_MPa": 11.02,
+   "allow_MPa": 25.5,
+   "MoS": 1.31,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB01 bottom plate",
+   "case": "3 g: tray load 2.1 N + arm couple (tip 0.91 N -> 4.4 N per bolt)",
+   "load": 2.1213144,
+   "sigma_MPa": 8.97,
+   "allow_MPa": 25.5,
+   "MoS": 1.84,
+   "check": "s1 vs XY, peaks summed",
+   "note": ""
+  },
+  {
+   "part": "CB01 bottom plate",
+   "case": "5 g: tray load 3.5 N + arm couple (tip 1.18 N -> 5.6 N per bolt)",
+   "load": 3.5355240000000006,
+   "sigma_MPa": 12.35,
+   "allow_MPa": 25.5,
+   "MoS": 1.06,
+   "check": "s1 vs XY, peaks summed",
+   "note": ""
+  },
+  {
+   "part": "CB01 bottom plate",
+   "case": "10 g: tray load 7.1 N + arm couple (tip 1.84 N -> 8.8 N per bolt)",
+   "load": 7.071048000000001,
+   "sigma_MPa": 20.8,
+   "allow_MPa": 25.5,
+   "MoS": 0.23,
+   "check": "s1 vs XY, peaks summed",
+   "note": ""
+  },
+  {
+   "part": "CB01 bottom plate",
+   "case": "max thrust 1.0 N per arm (couple 4.8 N/bolt)",
+   "load": 1.0,
+   "sigma_MPa": 8.27,
+   "allow_MPa": 25.5,
+   "MoS": 2.08,
+   "check": "s1 vs XY (hover tray load added)",
+   "note": ""
+  },
+  {
+   "part": "CB02 top plate",
+   "case": "3 g: hatch+FC 0.39 N + arm couple (4.4 N per bolt)",
+   "load": 0.391419,
+   "sigma_MPa": 5.42,
+   "allow_MPa": 25.5,
+   "MoS": 3.71,
+   "check": "s1 vs XY, peaks summed",
+   "note": ""
+  },
+  {
+   "part": "CB02 top plate",
+   "case": "5 g: hatch+FC 0.65 N + arm couple (5.6 N per bolt)",
+   "load": 0.6523650000000001,
+   "sigma_MPa": 7.12,
+   "allow_MPa": 25.5,
+   "MoS": 2.58,
+   "check": "s1 vs XY, peaks summed",
+   "note": ""
+  },
+  {
+   "part": "CB02 top plate",
+   "case": "10 g: hatch+FC 1.30 N + arm couple (8.8 N per bolt)",
+   "load": 1.3047300000000002,
+   "sigma_MPa": 11.38,
+   "allow_MPa": 25.5,
+   "MoS": 1.24,
+   "check": "s1 vs XY, peaks summed",
+   "note": ""
+  },
+  {
+   "part": "CB02 top plate",
+   "case": "max thrust 1.0 N per arm (couple 4.8 N/bolt)",
+   "load": 1.0,
+   "sigma_MPa": 5.55,
+   "allow_MPa": 25.5,
+   "MoS": 3.59,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB09 tray",
+   "case": "1 g floor load (0.7 N)",
+   "load": 0.7071048000000001,
+   "sigma_MPa": 0.38,
+   "allow_MPa": 15.3,
+   "MoS": 39.44,
+   "check": "s1 vs sustained",
+   "note": ""
+  },
+  {
+   "part": "CB09 tray",
+   "case": "3 g floor load (2.1 N)",
+   "load": 2.1213144,
+   "sigma_MPa": 1.13,
+   "allow_MPa": 25.5,
+   "MoS": 21.47,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB09 tray",
+   "case": "3 g strap-pop (1.9 N through ears)",
+   "load": 1.88352,
+   "sigma_MPa": 1.47,
+   "allow_MPa": 25.5,
+   "MoS": 16.36,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB09 tray",
+   "case": "3 g lateral, x (1.9 N on wall)",
+   "load": 1.88352,
+   "sigma_MPa": 0.57,
+   "allow_MPa": 25.5,
+   "MoS": 43.45,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB09 tray",
+   "case": "3 g lateral, y (1.9 N on wall)",
+   "load": 1.88352,
+   "sigma_MPa": 1.56,
+   "allow_MPa": 25.5,
+   "MoS": 15.33,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB09 tray",
+   "case": "5 g floor load (3.5 N)",
+   "load": 3.5355240000000006,
+   "sigma_MPa": 1.89,
+   "allow_MPa": 25.5,
+   "MoS": 12.48,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB09 tray",
+   "case": "5 g strap-pop (3.1 N through ears)",
+   "load": 3.1392,
+   "sigma_MPa": 2.45,
+   "allow_MPa": 25.5,
+   "MoS": 9.42,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB09 tray",
+   "case": "5 g lateral, x (3.1 N on wall)",
+   "load": 3.1392,
+   "sigma_MPa": 0.96,
+   "allow_MPa": 25.5,
+   "MoS": 25.67,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB09 tray",
+   "case": "5 g lateral, y (3.1 N on wall)",
+   "load": 3.1392,
+   "sigma_MPa": 2.6,
+   "allow_MPa": 25.5,
+   "MoS": 8.8,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB09 tray",
+   "case": "10 g floor load (7.1 N)",
+   "load": 7.071048000000001,
+   "sigma_MPa": 3.78,
+   "allow_MPa": 25.5,
+   "MoS": 5.74,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB09 tray",
+   "case": "10 g strap-pop (6.3 N through ears)",
+   "load": 6.2784,
+   "sigma_MPa": 4.9,
+   "allow_MPa": 25.5,
+   "MoS": 4.21,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB09 tray",
+   "case": "10 g lateral, x (6.3 N on wall)",
+   "load": 6.2784,
+   "sigma_MPa": 1.91,
+   "allow_MPa": 25.5,
+   "MoS": 12.33,
+   "check": "s1 vs XY",
+   "note": ""
+  },
+  {
+   "part": "CB09 tray",
+   "case": "10 g lateral, y (6.3 N on wall)",
+   "load": 6.2784,
+   "sigma_MPa": 5.2,
+   "allow_MPa": 25.5,
+   "MoS": 3.9,
+   "check": "s1 vs XY",
+   "note": ""
+  }
+ ]
+}

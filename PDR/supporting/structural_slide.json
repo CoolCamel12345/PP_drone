@@ -1,0 +1,47 @@
+{
+ "rows": [
+  [
+   "CB04 arm (hover / max thrust / 10 g bump)",
+   "Positive margin; tip capacity about 16 N with SF 2",
+   "18 / 13 / 6",
+   "Lead groove leaves 0.63 mm wall near r = 56: groove_y 4.6 to 4.0, width 3 to 2.6, start I-channel at r = 57"
+  ],
+  [
+   "CB07 strut, printed upright (3 g / 5 g two legs / single-leg 5 g)",
+   "Weakest part; layer-normal stress at leg root",
+   "2.3 / 0.96 / about 0",
+   "Print on its side (margin about doubles); leg 7 \u00d7 10 mm, flange out to 16.5 mm (+4.6 g total); fillet at leg root; thicker nut-pocket ceiling"
+  ],
+  [
+   "CB01 bottom plate (3 g / 5 g / 10 g)",
+   "Peak at arm-root bolt couple (conservative bound)",
+   "1.8 / 1.06 / 0.23",
+   "Raise long-edge border 1.2 to 1.6 mm; widen solid band near clamp pairs"
+  ],
+  [
+   "CB02 top plate (3 g / 5 g / 10 g)",
+   "Positive margin",
+   "3.7 / 2.6 / 1.2",
+   "None required"
+  ],
+  [
+   "CB09 battery tray (up to 10 g)",
+   "Hollow posts and 1.2 mm floor not limiting",
+   "3.9 or more",
+   "None required"
+  ],
+  [
+   "Arm bending mode vs hover",
+   "First mode 291-374 Hz; hover prop frequency about 289-354 Hz",
+   "flag",
+   "Possible resonance at hover: hover accelerometer test; controls side"
+  ],
+  [
+   "Clamp bolts on PLA",
+   "150 N preload is 10 MPa on a bare head (15 MPa sustained allowable)",
+   "limit",
+   "M3 washers under heads; hand-snug only"
+  ]
+ ],
+ "note": "Screening only: gmsh + CalculiX linear FE on the STEP files, PLA yield 51 MPa in-plane (Prusament datasheet; filament brand unknown), 25.5 MPa through layers, safety factor 2 included in margins. Arm and strut peaks are not mesh-converged (upper bounds). Soft touchdowns only; consider TPU foot pads. High-fidelity FEA to be done by the project lead in SolidWorks."
+}
