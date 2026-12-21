@@ -288,6 +288,26 @@ def build_tray():
     for i, (x, y) in enumerate(four("tray_post_x", "tray_post_y")):
         add_hex(ctx, sk, "pn%d" % i, x, y, HEXAF("m3"), 30)
     pocket(ctx, b, sk, "Pocket_post_nut_traps", length="m3_nut_t")
+    # LW: honeycomb floor (open hexagonal cells, solid rim and ribs) and hollow posts
+    import math
+    af, rib = 5.0, 2.0
+    afc = af + rib; rc = afc / math.sqrt(3); dx = 1.5 * rc
+    xmax = 32.5 - rib - af / math.sqrt(3); ymax = 14.5 - rib - af / 2
+    cells = []
+    for k in range(-6, 7):
+        x = k * dx
+        if abs(x) > xmax + 1e-6: continue
+        off = afc / 2 if k % 2 else 0.0
+        for j in range(-3, 4):
+            y = off + j * afc
+            if abs(y) <= ymax + 1e-6: cells.append((round(x, 3), round(y, 3)))
+    sk = mk_sketch(ctx, b, "Sk_honeycomb_floor")
+    for i, (x, y) in enumerate(cells):
+        add_hex(ctx, sk, "hx%d" % i, x, y, "tray_hex_af", 0)
+    pocket(ctx, b, sk, "Pocket_honeycomb_floor_LW", length="tray_floor_t")
+    sk = mk_sketch(ctx, b, "Sk_post_bores")
+    add_circles(ctx, sk, "pb", four("tray_post_x", "tray_post_y"), "tray_post_d-2*tray_post_wall")
+    pocket(ctx, b, sk, "Pocket_hollow_posts_LW", length="tray_H-m3_nut_t-1-1.5", reverse=True)
     return ctx, b, "CB09_BatteryTray", {}
 
 

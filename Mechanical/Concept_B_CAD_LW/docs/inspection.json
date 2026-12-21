@@ -1,6 +1,6 @@
 {
  "interference": [],
- "interference_seconds": 1.6,
+ "interference_seconds": 1.8,
  "holes": [
   {
    "fastener": "Screw_M3x6_tray_0",
@@ -1181,94 +1181,6 @@
      "z_to": 6.5
     }
    ]
-  },
-  {
-   "fastener": "Screw_M3x6_foot_FL",
-   "screw": "HW_M3x6",
-   "parent": "Skid_L",
-   "solid_on_axis": {},
-   "holes": [
-    {
-     "part": "Strut_FL",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 3.4,
-     "z_from": 4.0,
-     "z_to": 6.1
-    },
-    {
-     "part": "Skid_L",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 3.4,
-     "z_from": 0.0,
-     "z_to": 1.6
-    }
-   ]
-  },
-  {
-   "fastener": "Screw_M3x6_foot_FR",
-   "screw": "HW_M3x6",
-   "parent": "Skid_R",
-   "solid_on_axis": {},
-   "holes": [
-    {
-     "part": "Strut_FR",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 3.4,
-     "z_from": 4.0,
-     "z_to": 6.1
-    },
-    {
-     "part": "Skid_R",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 3.4,
-     "z_from": 0.0,
-     "z_to": 1.6
-    }
-   ]
-  },
-  {
-   "fastener": "Screw_M3x6_foot_RR",
-   "screw": "HW_M3x6",
-   "parent": "Skid_R",
-   "solid_on_axis": {},
-   "holes": [
-    {
-     "part": "Strut_RR",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 3.4,
-     "z_from": 4.0,
-     "z_to": 6.1
-    },
-    {
-     "part": "Skid_R",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 3.4,
-     "z_from": 0.0,
-     "z_to": 1.6
-    }
-   ]
-  },
-  {
-   "fastener": "Screw_M3x6_foot_RL",
-   "screw": "HW_M3x6",
-   "parent": "Skid_L",
-   "solid_on_axis": {},
-   "holes": [
-    {
-     "part": "Strut_RL",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 3.4,
-     "z_from": 4.0,
-     "z_to": 6.1
-    },
-    {
-     "part": "Skid_L",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 3.4,
-     "z_from": 0.0,
-     "z_to": 1.6
-    }
-   ]
   }
  ],
  "motor_alignment": [
@@ -1394,17 +1306,17 @@
     {
      "part": "BatteryTray",
      "min_3d_distance_mm": 35.15,
-     "plan_distance_vertices_minus_radius_mm": -5.152,
+     "plan_distance_vertices_minus_radius_mm": -4.63,
      "vertical": {
       "highest_point_under_footprint_z": -3.0,
-      "lowest_point_over_footprint_z": -31.4,
+      "lowest_point_over_footprint_z": -30.6,
       "gap_below_disc_mm": 35.15
      }
     },
     {
      "part": "Arm_FL",
      "min_3d_distance_mm": 23.9,
-     "plan_distance_vertices_minus_radius_mm": -34.745,
+     "plan_distance_vertices_minus_radius_mm": -37.045,
      "vertical": {
       "highest_point_under_footprint_z": 6.0,
       "lowest_point_over_footprint_z": 0.0,
@@ -1434,10 +1346,10 @@
     {
      "part": "Strut_FL",
      "min_3d_distance_mm": 35.15,
-     "plan_distance_vertices_minus_radius_mm": -20.95,
+     "plan_distance_vertices_minus_radius_mm": -22.699,
      "vertical": {
       "highest_point_under_footprint_z": -3.0,
-      "lowest_point_over_footprint_z": -35.4,
+      "lowest_point_over_footprint_z": -36.6,
       "gap_below_disc_mm": 35.15
      }
     },
@@ -1511,22 +1423,6 @@
      "part": "Strut_RL",
      "min_3d_distance_mm": 44.884,
      "plan_distance_vertices_minus_radius_mm": 27.911,
-     "vertical": null
-    },
-    {
-     "part": "Skid_L",
-     "min_3d_distance_mm": 65.732,
-     "plan_distance_vertices_minus_radius_mm": -26.222,
-     "vertical": {
-      "highest_point_under_footprint_z": -35.4,
-      "lowest_point_over_footprint_z": -39.4,
-      "gap_below_disc_mm": 67.55
-     }
-    },
-    {
-     "part": "Skid_R",
-     "min_3d_distance_mm": 75.773,
-     "plan_distance_vertices_minus_radius_mm": 34.331,
      "vertical": null
     },
     {
@@ -1641,10 +1537,10 @@
     {
      "part": "BatteryTray",
      "min_3d_distance_mm": 35.15,
-     "plan_distance_vertices_minus_radius_mm": -5.152,
+     "plan_distance_vertices_minus_radius_mm": -4.63,
      "vertical": {
       "highest_point_under_footprint_z": -3.0,
-      "lowest_point_over_footprint_z": -31.4,
+      "lowest_point_over_footprint_z": -30.6,
       "gap_below_disc_mm": 35.15
      }
     },
@@ -1675,7 +1571,7 @@
     {
      "part": "Arm_FR",
      "min_3d_distance_mm": 23.9,
-     "plan_distance_vertices_minus_radius_mm": -34.745,
+     "plan_distance_vertices_minus_radius_mm": -37.045,
      "vertical": {
       "highest_point_under_footprint_z": 6.0,
       "lowest_point_over_footprint_z": 0.0,
@@ -1705,10 +1601,10 @@
     {
      "part": "Strut_FR",
      "min_3d_distance_mm": 35.15,
-     "plan_distance_vertices_minus_radius_mm": -20.95,
+     "plan_distance_vertices_minus_radius_mm": -22.699,
      "vertical": {
       "highest_point_under_footprint_z": -3.0,
-      "lowest_point_over_footprint_z": -35.4,
+      "lowest_point_over_footprint_z": -36.6,
       "gap_below_disc_mm": 35.15
      }
     },
@@ -1759,22 +1655,6 @@
      "min_3d_distance_mm": 63.846,
      "plan_distance_vertices_minus_radius_mm": 53.299,
      "vertical": null
-    },
-    {
-     "part": "Skid_L",
-     "min_3d_distance_mm": 75.773,
-     "plan_distance_vertices_minus_radius_mm": 34.331,
-     "vertical": null
-    },
-    {
-     "part": "Skid_R",
-     "min_3d_distance_mm": 65.732,
-     "plan_distance_vertices_minus_radius_mm": -26.222,
-     "vertical": {
-      "highest_point_under_footprint_z": -35.4,
-      "lowest_point_over_footprint_z": -39.4,
-      "gap_below_disc_mm": 67.55
-     }
     },
     {
      "part": "AIO_FC",
@@ -1888,10 +1768,10 @@
     {
      "part": "BatteryTray",
      "min_3d_distance_mm": 35.15,
-     "plan_distance_vertices_minus_radius_mm": -5.152,
+     "plan_distance_vertices_minus_radius_mm": -4.63,
      "vertical": {
       "highest_point_under_footprint_z": -3.0,
-      "lowest_point_over_footprint_z": -31.4,
+      "lowest_point_over_footprint_z": -30.6,
       "gap_below_disc_mm": 35.15
      }
     },
@@ -1946,7 +1826,7 @@
     {
      "part": "Arm_RR",
      "min_3d_distance_mm": 23.9,
-     "plan_distance_vertices_minus_radius_mm": -34.745,
+     "plan_distance_vertices_minus_radius_mm": -37.045,
      "vertical": {
       "highest_point_under_footprint_z": 6.0,
       "lowest_point_over_footprint_z": 0.0,
@@ -1976,10 +1856,10 @@
     {
      "part": "Strut_RR",
      "min_3d_distance_mm": 35.15,
-     "plan_distance_vertices_minus_radius_mm": -20.95,
+     "plan_distance_vertices_minus_radius_mm": -22.699,
      "vertical": {
       "highest_point_under_footprint_z": -3.0,
-      "lowest_point_over_footprint_z": -35.4,
+      "lowest_point_over_footprint_z": -36.6,
       "gap_below_disc_mm": 35.15
      }
     },
@@ -2006,22 +1886,6 @@
      "min_3d_distance_mm": 44.884,
      "plan_distance_vertices_minus_radius_mm": 27.911,
      "vertical": null
-    },
-    {
-     "part": "Skid_L",
-     "min_3d_distance_mm": 75.773,
-     "plan_distance_vertices_minus_radius_mm": 34.331,
-     "vertical": null
-    },
-    {
-     "part": "Skid_R",
-     "min_3d_distance_mm": 65.732,
-     "plan_distance_vertices_minus_radius_mm": -26.222,
-     "vertical": {
-      "highest_point_under_footprint_z": -35.4,
-      "lowest_point_over_footprint_z": -39.4,
-      "gap_below_disc_mm": 67.55
-     }
     },
     {
      "part": "AIO_FC",
@@ -2135,10 +1999,10 @@
     {
      "part": "BatteryTray",
      "min_3d_distance_mm": 35.15,
-     "plan_distance_vertices_minus_radius_mm": -5.152,
+     "plan_distance_vertices_minus_radius_mm": -4.63,
      "vertical": {
       "highest_point_under_footprint_z": -3.0,
-      "lowest_point_over_footprint_z": -31.4,
+      "lowest_point_over_footprint_z": -30.6,
       "gap_below_disc_mm": 35.15
      }
     },
@@ -2217,7 +2081,7 @@
     {
      "part": "Arm_RL",
      "min_3d_distance_mm": 23.9,
-     "plan_distance_vertices_minus_radius_mm": -34.745,
+     "plan_distance_vertices_minus_radius_mm": -37.045,
      "vertical": {
       "highest_point_under_footprint_z": 6.0,
       "lowest_point_over_footprint_z": 0.0,
@@ -2247,28 +2111,12 @@
     {
      "part": "Strut_RL",
      "min_3d_distance_mm": 35.15,
-     "plan_distance_vertices_minus_radius_mm": -20.95,
+     "plan_distance_vertices_minus_radius_mm": -22.699,
      "vertical": {
       "highest_point_under_footprint_z": -3.0,
-      "lowest_point_over_footprint_z": -35.4,
+      "lowest_point_over_footprint_z": -36.6,
       "gap_below_disc_mm": 35.15
      }
-    },
-    {
-     "part": "Skid_L",
-     "min_3d_distance_mm": 65.732,
-     "plan_distance_vertices_minus_radius_mm": -26.222,
-     "vertical": {
-      "highest_point_under_footprint_z": -35.4,
-      "lowest_point_over_footprint_z": -39.4,
-      "gap_below_disc_mm": 67.55
-     }
-    },
-    {
-     "part": "Skid_R",
-     "min_3d_distance_mm": 75.773,
-     "plan_distance_vertices_minus_radius_mm": 34.331,
-     "vertical": null
     },
     {
      "part": "AIO_FC",
@@ -2385,7 +2233,7 @@
   "xt30_to_bottom_plate": 1.1,
   "capacitor_to_top_plate": 1.85,
   "capacitor_to_aio": 7.0,
-  "tray_to_ground_clearance_mm": 8.0,
+  "tray_to_ground_clearance_mm": 6.0,
   "battery_in_tray_axis_gaps": {
    "x_each_end": 0.5,
    "y_each_side": 0.5,
@@ -2899,63 +2747,19 @@
    "free_length_mm": 0.2,
    "first_blocker": "Arm_RL",
    "tool_radius_mm": 2.0
-  },
-  {
-   "fastener": "Screw_M3x6_foot_FL",
-   "tool_side_dir": [
-    0.0,
-    -0.0,
-    -1.0
-   ],
-   "free_length_mm": 40.0,
-   "first_blocker": null,
-   "tool_radius_mm": 2.0
-  },
-  {
-   "fastener": "Screw_M3x6_foot_FR",
-   "tool_side_dir": [
-    0.0,
-    -0.0,
-    -1.0
-   ],
-   "free_length_mm": 40.0,
-   "first_blocker": null,
-   "tool_radius_mm": 2.0
-  },
-  {
-   "fastener": "Screw_M3x6_foot_RR",
-   "tool_side_dir": [
-    0.0,
-    -0.0,
-    -1.0
-   ],
-   "free_length_mm": 40.0,
-   "first_blocker": null,
-   "tool_radius_mm": 2.0
-  },
-  {
-   "fastener": "Screw_M3x6_foot_RL",
-   "tool_side_dir": [
-    0.0,
-    -0.0,
-    -1.0
-   ],
-   "free_length_mm": 40.0,
-   "first_blocker": null,
-   "tool_radius_mm": 2.0
   }
  ],
  "mass_cg": {
-  "total_g_excluding_fasteners_wires": 222.86,
+  "total_g_excluding_fasteners_wires": 204.06,
   "cg_mm": [
-   -0.55,
+   -0.61,
    0.0,
-   -3.08
+   -1.22
   ],
   "rotor_plane_z": 32.65,
-  "cg_below_rotor_plane_mm": 35.73,
-  "hypothetical_between_plates_battery_cg_z": 5.64,
-  "hypothetical_cg_below_rotor_plane_mm": 27.01,
+  "cg_below_rotor_plane_mm": 33.87,
+  "hypothetical_between_plates_battery_cg_z": 8.3,
+  "hypothetical_cg_below_rotor_plane_mm": 24.35,
   "rows": [
    {
     "name": "BottomPlate",
@@ -3020,14 +2824,14 @@
    {
     "name": "BatteryTray",
     "kind": "part",
-    "mass_g": 15.408,
+    "mass_g": 9.417,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     0.343,
+     0.418,
      0.0,
-     -23.991
+     -23.342
     ],
-    "volume_mm3": 12425.71
+    "volume_mm3": 7594.71
    },
    {
     "name": "Battery",
@@ -3392,14 +3196,14 @@
    {
     "name": "Arm_FL",
     "kind": "part",
-    "mass_g": 6.527,
+    "mass_g": 5.312,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     35.643,
-     35.179,
-     2.869
+     32.78,
+     32.358,
+     2.882
     ],
-    "volume_mm3": 5263.76
+    "volume_mm3": 4284.1
    },
    {
     "name": "Cassette_FL",
@@ -3452,14 +3256,14 @@
    {
     "name": "Strut_FL",
     "kind": "part",
-    "mass_g": 2.135,
+    "mass_g": 2.498,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     29.126,
-     29.126,
-     -15.529
+     29.449,
+     29.449,
+     -18.386
     ],
-    "volume_mm3": 1721.43
+    "volume_mm3": 2014.41
    },
    {
     "name": "Screw_M3x20_clamp_FL_0",
@@ -3608,14 +3412,14 @@
    {
     "name": "Arm_FR",
     "kind": "part",
-    "mass_g": 6.527,
+    "mass_g": 5.312,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     35.179,
-     -35.643,
-     2.869
+     32.358,
+     -32.78,
+     2.882
     ],
-    "volume_mm3": 5263.76
+    "volume_mm3": 4284.1
    },
    {
     "name": "Cassette_FR",
@@ -3668,14 +3472,14 @@
    {
     "name": "Strut_FR",
     "kind": "part",
-    "mass_g": 2.135,
+    "mass_g": 2.498,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     29.126,
-     -29.126,
-     -15.529
+     29.449,
+     -29.449,
+     -18.386
     ],
-    "volume_mm3": 1721.43
+    "volume_mm3": 2014.41
    },
    {
     "name": "Screw_M3x20_clamp_FR_0",
@@ -3824,14 +3628,14 @@
    {
     "name": "Arm_RR",
     "kind": "part",
-    "mass_g": 6.527,
+    "mass_g": 5.312,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     -35.643,
-     -35.179,
-     2.869
+     -32.78,
+     -32.358,
+     2.882
     ],
-    "volume_mm3": 5263.76
+    "volume_mm3": 4284.1
    },
    {
     "name": "Cassette_RR",
@@ -3884,14 +3688,14 @@
    {
     "name": "Strut_RR",
     "kind": "part",
-    "mass_g": 2.135,
+    "mass_g": 2.498,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     -29.126,
-     -29.126,
-     -15.529
+     -29.449,
+     -29.449,
+     -18.386
     ],
-    "volume_mm3": 1721.43
+    "volume_mm3": 2014.41
    },
    {
     "name": "Screw_M3x20_clamp_RR_0",
@@ -4040,14 +3844,14 @@
    {
     "name": "Arm_RL",
     "kind": "part",
-    "mass_g": 6.527,
+    "mass_g": 5.312,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     -35.179,
-     35.643,
-     2.869
+     -32.358,
+     32.78,
+     2.882
     ],
-    "volume_mm3": 5263.76
+    "volume_mm3": 4284.1
    },
    {
     "name": "Cassette_RL",
@@ -4100,14 +3904,14 @@
    {
     "name": "Strut_RL",
     "kind": "part",
-    "mass_g": 2.135,
+    "mass_g": 2.498,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     -29.126,
-     29.126,
-     -15.529
+     -29.449,
+     29.449,
+     -18.386
     ],
-    "volume_mm3": 1721.43
+    "volume_mm3": 2014.41
    },
    {
     "name": "Screw_M3x20_clamp_RL_0",
@@ -4252,129 +4056,9 @@
      8.898
     ],
     "volume_mm3": 33.59
-   },
-   {
-    "name": "Skid_L",
-    "kind": "part",
-    "mass_g": 4.7,
-    "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
-    "com": [
-     0.0,
-     31.466,
-     -37.38
-    ],
-    "volume_mm3": 3790.67
-   },
-   {
-    "name": "Skid_R",
-    "kind": "part",
-    "mass_g": 4.7,
-    "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
-    "com": [
-     0.0,
-     -31.466,
-     -37.38
-    ],
-    "volume_mm3": 3790.67
-   },
-   {
-    "name": "Screw_M3x6_foot_FL",
-    "kind": "hardware",
-    "mass_g": 0.0,
-    "basis": "fastener mass not modelled",
-    "com": [
-     31.466,
-     31.466,
-     -36.114
-    ],
-    "volume_mm3": 89.93
-   },
-   {
-    "name": "Nut_M3_foot_FL",
-    "kind": "hardware",
-    "mass_g": 0.0,
-    "basis": "fastener mass not modelled",
-    "com": [
-     31.466,
-     31.466,
-     -34.2
-    ],
-    "volume_mm3": 45.91
-   },
-   {
-    "name": "Screw_M3x6_foot_FR",
-    "kind": "hardware",
-    "mass_g": 0.0,
-    "basis": "fastener mass not modelled",
-    "com": [
-     31.466,
-     -31.466,
-     -36.114
-    ],
-    "volume_mm3": 89.93
-   },
-   {
-    "name": "Nut_M3_foot_FR",
-    "kind": "hardware",
-    "mass_g": 0.0,
-    "basis": "fastener mass not modelled",
-    "com": [
-     31.466,
-     -31.466,
-     -34.2
-    ],
-    "volume_mm3": 45.91
-   },
-   {
-    "name": "Screw_M3x6_foot_RR",
-    "kind": "hardware",
-    "mass_g": 0.0,
-    "basis": "fastener mass not modelled",
-    "com": [
-     -31.466,
-     -31.466,
-     -36.114
-    ],
-    "volume_mm3": 89.93
-   },
-   {
-    "name": "Nut_M3_foot_RR",
-    "kind": "hardware",
-    "mass_g": 0.0,
-    "basis": "fastener mass not modelled",
-    "com": [
-     -31.466,
-     -31.466,
-     -34.2
-    ],
-    "volume_mm3": 45.91
-   },
-   {
-    "name": "Screw_M3x6_foot_RL",
-    "kind": "hardware",
-    "mass_g": 0.0,
-    "basis": "fastener mass not modelled",
-    "com": [
-     -31.466,
-     31.466,
-     -36.114
-    ],
-    "volume_mm3": 89.93
-   },
-   {
-    "name": "Nut_M3_foot_RL",
-    "kind": "hardware",
-    "mass_g": 0.0,
-    "basis": "fastener mass not modelled",
-    "com": [
-     -31.466,
-     31.466,
-     -34.2
-    ],
-    "volume_mm3": 45.91
    }
   ],
-  "printed_total_upper_bound_g": 109.66
+  "printed_total_upper_bound_g": 90.86
  },
  "envelope": {
   "x": [
@@ -4386,7 +4070,7 @@
    84.95
   ],
   "z": [
-   -39.4,
+   -36.6,
    35.4
   ]
  }

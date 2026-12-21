@@ -170,7 +170,7 @@ fit = dict(
     hatch_to_arm_clamp_screw_heads={n: dist("Hatch", n) for n in hw if n.startswith("Screw_M3x20")},
     xt30_to_bottom_plate=dist("XT30_Lead", "BottomPlate"),
     capacitor_to_top_plate=dist("Capacitor", "TopPlate"), capacitor_to_aio=dist("Capacitor", "AIO_FC"),
-    tray_to_ground_clearance_mm=round(S["BatteryTray"].BoundBox.ZMin - S["Skid_L"].BoundBox.ZMin, 3),
+    tray_to_ground_clearance_mm=round(S["BatteryTray"].BoundBox.ZMin - min(S["Strut_%s" % q].BoundBox.ZMin for q in ("FL","FR","RR","RL")), 3),
     battery_in_tray_axis_gaps=dict(
         x_each_end=round((env["tray_in_L"] - env["battery_L"]) / 2, 3), y_each_side=round((env["tray_in_W"] - env["battery_W"]) / 2, 3),
         z_battery_top_to_plate_underside=round(S["Battery"].BoundBox.ZMax * -1 - 3.0 + 0, 3)),

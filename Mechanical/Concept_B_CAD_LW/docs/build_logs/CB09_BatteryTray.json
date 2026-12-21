@@ -57,19 +57,33 @@
    "fully_constrained": true,
    "geometry": 24,
    "constraints": 72
+  },
+  {
+   "sketch": "Sk_honeycomb_floor",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 138,
+   "constraints": 414
+  },
+  {
+   "sketch": "Sk_post_bores",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 4,
+   "constraints": 12
   }
  ],
  "solid": {
   "valid": true,
   "solids": 1,
-  "volume_mm3": 12425.706,
+  "volume_mm3": 7594.708,
   "bbox": [
    -40.3,
-   -20.6,
+   -20.2,
    0.0,
    40.3,
-   20.6,
-   28.4
+   20.2,
+   27.6
   ]
  }
 }
