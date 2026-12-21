@@ -17,24 +17,24 @@
    "constraints": 2
   },
   {
-   "sketch": "Sk_bore_m2",
+   "sketch": "Sk_bore_m2_slots",
    "solver": 0,
    "fully_constrained": true,
-   "geometry": 7,
-   "constraints": 20
+   "geometry": 19,
+   "constraints": 56
   },
   {
-   "sketch": "Sk_m2_counterbores",
+   "sketch": "Sk_m2_counterbore_slots",
    "solver": 0,
    "fully_constrained": true,
-   "geometry": 4,
-   "constraints": 12
+   "geometry": 16,
+   "constraints": 48
   }
  ],
  "solid": {
   "valid": true,
   "solids": 1,
-  "volume_mm3": 1908.881,
+  "volume_mm3": 1906.046,
   "bbox": [
    -18.0,
    -9.0,

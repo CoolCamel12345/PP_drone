@@ -1,0 +1,6 @@
+base_mast.stl          triangles=  2316 non-2-manifold edges=0 volume=355.11 cm3 -> WATERTIGHT
+grille_front.stl       triangles=  3976 non-2-manifold edges=0 volume=14.54 cm3 -> WATERTIGHT
+grille_rear.stl        triangles=  4320 non-2-manifold edges=0 volume=13.37 cm3 -> WATERTIGHT
+guard_frame.stl        triangles=  3490 non-2-manifold edges=0 volume=100.77 cm3 -> WATERTIGHT
+motor_plate.stl        triangles=  1744 non-2-manifold edges=0 volume=13.25 cm3 -> WATERTIGHT
+tray.stl               triangles=   736 non-2-manifold edges=0 volume=19.10 cm3 -> WATERTIGHT

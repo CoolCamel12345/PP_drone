@@ -40,6 +40,6 @@ RISKS = [
      "Thrust-stand test on the exact pair; lightening pass with slicer mass; re-check CG; re-baseline simulation", "Before flight"),
     ("R-20", "Thin honeycomb ribs (1.4-1.6 mm), 1.2 mm borders, 2.4 mm plates and thin arm I-section in PLA: strength and creep unverified", 4, 3,
      "Screening analysis done (see structural slide); fit-check print and proof loading before flight", "Before flight"),
-    ("R-21", "Fastener mass: CAD fastener set is 6 g in nylon or 43 g in steel; PDR budgeted 6-10 g", 3, 4,
-     "Decide material and count; weigh real parts; consider M2 where loads allow", "Before BOM freeze"),
+    ("R-21", "Fastener mass: CAD fastener set is 6 g in nylon or 43 g in steel (about 15 g in aluminium, estimate); project lead chose aluminium for most fasteners and off-the-shelf nylon screws only (2026-12-21); PDR budgeted 6-10 g", 2, 3,
+     "Buy aluminium M3 screws and nuts, nylon only where standard kits are used; weigh real parts; washers under heads on PLA", "Before BOM freeze"),
 ]

@@ -336,6 +336,7 @@ def build_arm():
 
 # ------------------------------------------------------------------ CB05 cassette
 def build_cassette():
+    import math
     ctx = newctx("CB05_MotorCassette")
     b = make_body(ctx, "MotorCassette", "CB05_MotorCassette")
     sk = mk_sketch(ctx, b, "Sk_base")
@@ -344,15 +345,21 @@ def build_cassette():
     sk = mk_sketch(ctx, b, "Sk_boss", z="cass_t")
     add_circles(ctx, sk, "boss", [(0, 0)], "boss_d")
     pad(ctx, b, sk, "boss_h", "Pad_motor_seat_boss")
-    q = "motor_pattern/2"
-    sk = mk_sketch(ctx, b, "Sk_bore_m2", z="cass_t+boss_h")
+    def slot(r0, r1, w, ang):
+        c_, s_ = math.cos(math.radians(ang)), math.sin(math.radians(ang)); h = w / 2
+        pts = [(r0, -h), (r1, -h), (r1, h), (r0, h)]
+        return [(round(x * c_ - y * s_, 4), round(x * s_ + y * c_, 4)) for x, y in pts]
+    # LW: four radial slots on the 45 degree diagonals, r = 4.5 (9 mm bolt circle) to 6.364 (9 x 9 square corner): covers both patterns
+    sk = mk_sketch(ctx, b, "Sk_bore_m2_slots", z="cass_t+boss_h")
     add_circles(ctx, sk, "bore", [(0, 0)], "bore_d")
-    add_circles(ctx, sk, "m2", four(q, q), "m2_clear_d")
+    for i, ang in enumerate((45, 135, 225, 315)):
+        add_polygon(ctx, sk, "slot%d" % i, slot(3.4, 7.464, 2.2, ang))
     add_circles(ctx, sk, "m3", [("-cass_bolt_sp/2", 0), ("cass_bolt_sp/2", 0)], "m3_clear_d")
-    pocket(ctx, b, sk, "Pocket_bore_m2_m3_holes")
-    sk = mk_sketch(ctx, b, "Sk_m2_counterbores")
-    add_circles(ctx, sk, "cb", four(q, q), "m2_cb_d")
-    pocket(ctx, b, sk, "Pocket_m2_counterbores", length="m2_cb_depth", reverse=True)
+    pocket(ctx, b, sk, "Pocket_bore_m2_slots_m3_holes")
+    sk = mk_sketch(ctx, b, "Sk_m2_counterbore_slots")
+    for i, ang in enumerate((45, 135, 225, 315)):
+        add_polygon(ctx, sk, "cbs%d" % i, slot(2.4, 8.464, 4.2, ang))
+    pocket(ctx, b, sk, "Pocket_m2_counterbore_slots", length="m2_cb_depth", reverse=True)
     return ctx, b, "CB05_MotorCassette", {}
 
 
@@ -485,10 +492,13 @@ def build_motor():
     sk = mk_sketch(ctx, b, "Sk_body")
     add_circles(ctx, sk, "body", [(0, 0)], "motor_d")
     pad(ctx, b, sk, "motor_h", "Pad_body")
-    sk = mk_sketch(ctx, b, "Sk_shaft", z="motor_h")
-    add_circles(ctx, sk, "shaft", [(0, 0)], "motor_shaft_d")
-    pad(ctx, b, sk, "motor_shaft_h", "Pad_shaft")
-    q = "motor_pattern/2"
+    sk = mk_sketch(ctx, b, "Sk_nub", z="motor_h")
+    add_circles(ctx, sk, "nub", [(0, 0)], "motor_nub_d")
+    pad(ctx, b, sk, "motor_nub_h", "Pad_bell_nub")
+    sk = mk_sketch(ctx, b, "Sk_pin")
+    add_circles(ctx, sk, "pin", [(0, 0)], "motor_shaft_d")
+    pad(ctx, b, sk, "motor_shaft_h", "Pad_pin_base_side_UNVERIFIED", reverse=True)
+    q = "motor_pattern/2*0.70710678"
     sk = mk_sketch(ctx, b, "Sk_m2_threads")
     add_circles(ctx, sk, "th", four(q, q), "motor_m2_d")
     pocket(ctx, b, sk, "Pocket_m2_threaded_holes_PLACEHOLDER_DEPTH", length="motor_thread_depth", reverse=True)
@@ -596,7 +606,8 @@ HARDWARE = {
     "HW_M3x10": lambda: build_screw("m3", "len_m3_cass", "HW_M3x10"),
     "HW_M3x14": lambda: build_screw("m3", "len_m3_boss", "HW_M3x14"),
     "HW_M3x20": lambda: build_screw("m3", "len_m3_clamp", "HW_M3x20"),
-    "HW_M2x6": lambda: build_screw("m2", "len_m2", "HW_M2x6"),
+    "HW_M2x7": lambda: build_screw("m2", "len_m2", "HW_M2x7"),
+    "HW_M2x6": lambda: build_screw("m2", "len_m2_fc", "HW_M2x6"),
     "HW_M3_Nut": lambda: build_nut("m3", "HW_M3_Nut"),
     "HW_M2_Nut": lambda: build_nut("m2", "HW_M2_Nut"),
 }

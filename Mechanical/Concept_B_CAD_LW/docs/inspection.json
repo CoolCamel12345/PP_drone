@@ -1,6 +1,6 @@
 {
  "interference": [],
- "interference_seconds": 9.8,
+ "interference_seconds": 10.4,
  "holes": [
   {
    "fastener": "Screw_M3x6_tray_0",
@@ -441,90 +441,62 @@
    ]
   },
   {
-   "fastener": "Screw_M2x6_motor_FL_0",
-   "screw": "HW_M2x6",
+   "fastener": "Screw_M2x7_motor_FL_0",
+   "screw": "HW_M2x7",
    "parent": "Cassette_FL",
    "solid_on_axis": {},
    "holes": [
-    {
-     "part": "Cassette_FL",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 4.2,
-     "z_from": -1.5,
-     "z_to": 0.0
-    },
     {
      "part": "Motor_FL",
      "offset_mm": 0.0,
      "hole_dia_mm": 2.0,
      "z_from": 3.5,
-     "z_to": 6.5
+     "z_to": 7.5
     }
    ]
   },
   {
-   "fastener": "Screw_M2x6_motor_FL_1",
-   "screw": "HW_M2x6",
+   "fastener": "Screw_M2x7_motor_FL_1",
+   "screw": "HW_M2x7",
    "parent": "Cassette_FL",
    "solid_on_axis": {},
    "holes": [
-    {
-     "part": "Cassette_FL",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 4.2,
-     "z_from": -1.5,
-     "z_to": 0.0
-    },
     {
      "part": "Motor_FL",
      "offset_mm": 0.0,
      "hole_dia_mm": 2.0,
      "z_from": 3.5,
-     "z_to": 6.5
+     "z_to": 7.5
     }
    ]
   },
   {
-   "fastener": "Screw_M2x6_motor_FL_2",
-   "screw": "HW_M2x6",
+   "fastener": "Screw_M2x7_motor_FL_2",
+   "screw": "HW_M2x7",
    "parent": "Cassette_FL",
    "solid_on_axis": {},
    "holes": [
-    {
-     "part": "Cassette_FL",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 4.2,
-     "z_from": -1.5,
-     "z_to": 0.0
-    },
     {
      "part": "Motor_FL",
      "offset_mm": 0.0,
      "hole_dia_mm": 2.0,
      "z_from": 3.5,
-     "z_to": 6.5
+     "z_to": 7.5
     }
    ]
   },
   {
-   "fastener": "Screw_M2x6_motor_FL_3",
-   "screw": "HW_M2x6",
+   "fastener": "Screw_M2x7_motor_FL_3",
+   "screw": "HW_M2x7",
    "parent": "Cassette_FL",
    "solid_on_axis": {},
    "holes": [
-    {
-     "part": "Cassette_FL",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 4.2,
-     "z_from": -1.5,
-     "z_to": 0.0
-    },
     {
      "part": "Motor_FL",
      "offset_mm": 0.0,
      "hole_dia_mm": 2.0,
      "z_from": 3.5,
-     "z_to": 6.5
+     "z_to": 7.5
     }
    ]
   },
@@ -659,90 +631,62 @@
    ]
   },
   {
-   "fastener": "Screw_M2x6_motor_FR_0",
-   "screw": "HW_M2x6",
+   "fastener": "Screw_M2x7_motor_FR_0",
+   "screw": "HW_M2x7",
    "parent": "Cassette_FR",
    "solid_on_axis": {},
    "holes": [
-    {
-     "part": "Cassette_FR",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 4.2,
-     "z_from": -1.5,
-     "z_to": -0.0
-    },
     {
      "part": "Motor_FR",
      "offset_mm": 0.0,
      "hole_dia_mm": 2.0,
      "z_from": 3.5,
-     "z_to": 6.5
+     "z_to": 7.5
     }
    ]
   },
   {
-   "fastener": "Screw_M2x6_motor_FR_1",
-   "screw": "HW_M2x6",
+   "fastener": "Screw_M2x7_motor_FR_1",
+   "screw": "HW_M2x7",
    "parent": "Cassette_FR",
    "solid_on_axis": {},
    "holes": [
-    {
-     "part": "Cassette_FR",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 4.2,
-     "z_from": -1.5,
-     "z_to": -0.0
-    },
     {
      "part": "Motor_FR",
      "offset_mm": 0.0,
      "hole_dia_mm": 2.0,
      "z_from": 3.5,
-     "z_to": 6.5
+     "z_to": 7.5
     }
    ]
   },
   {
-   "fastener": "Screw_M2x6_motor_FR_2",
-   "screw": "HW_M2x6",
+   "fastener": "Screw_M2x7_motor_FR_2",
+   "screw": "HW_M2x7",
    "parent": "Cassette_FR",
    "solid_on_axis": {},
    "holes": [
-    {
-     "part": "Cassette_FR",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 4.2,
-     "z_from": -1.5,
-     "z_to": -0.0
-    },
     {
      "part": "Motor_FR",
      "offset_mm": 0.0,
      "hole_dia_mm": 2.0,
      "z_from": 3.5,
-     "z_to": 6.5
+     "z_to": 7.5
     }
    ]
   },
   {
-   "fastener": "Screw_M2x6_motor_FR_3",
-   "screw": "HW_M2x6",
+   "fastener": "Screw_M2x7_motor_FR_3",
+   "screw": "HW_M2x7",
    "parent": "Cassette_FR",
    "solid_on_axis": {},
    "holes": [
-    {
-     "part": "Cassette_FR",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 4.2,
-     "z_from": -1.5,
-     "z_to": -0.0
-    },
     {
      "part": "Motor_FR",
      "offset_mm": 0.0,
      "hole_dia_mm": 2.0,
      "z_from": 3.5,
-     "z_to": 6.5
+     "z_to": 7.5
     }
    ]
   },
@@ -877,90 +821,62 @@
    ]
   },
   {
-   "fastener": "Screw_M2x6_motor_RR_0",
-   "screw": "HW_M2x6",
+   "fastener": "Screw_M2x7_motor_RR_0",
+   "screw": "HW_M2x7",
    "parent": "Cassette_RR",
    "solid_on_axis": {},
    "holes": [
-    {
-     "part": "Cassette_RR",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 4.2,
-     "z_from": -1.5,
-     "z_to": 0.0
-    },
     {
      "part": "Motor_RR",
      "offset_mm": 0.0,
      "hole_dia_mm": 2.0,
      "z_from": 3.5,
-     "z_to": 6.5
+     "z_to": 7.5
     }
    ]
   },
   {
-   "fastener": "Screw_M2x6_motor_RR_1",
-   "screw": "HW_M2x6",
+   "fastener": "Screw_M2x7_motor_RR_1",
+   "screw": "HW_M2x7",
    "parent": "Cassette_RR",
    "solid_on_axis": {},
    "holes": [
-    {
-     "part": "Cassette_RR",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 4.2,
-     "z_from": -1.5,
-     "z_to": 0.0
-    },
     {
      "part": "Motor_RR",
      "offset_mm": 0.0,
      "hole_dia_mm": 2.0,
      "z_from": 3.5,
-     "z_to": 6.5
+     "z_to": 7.5
     }
    ]
   },
   {
-   "fastener": "Screw_M2x6_motor_RR_2",
-   "screw": "HW_M2x6",
+   "fastener": "Screw_M2x7_motor_RR_2",
+   "screw": "HW_M2x7",
    "parent": "Cassette_RR",
    "solid_on_axis": {},
    "holes": [
-    {
-     "part": "Cassette_RR",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 4.2,
-     "z_from": -1.5,
-     "z_to": 0.0
-    },
     {
      "part": "Motor_RR",
      "offset_mm": 0.0,
      "hole_dia_mm": 2.0,
      "z_from": 3.5,
-     "z_to": 6.5
+     "z_to": 7.5
     }
    ]
   },
   {
-   "fastener": "Screw_M2x6_motor_RR_3",
-   "screw": "HW_M2x6",
+   "fastener": "Screw_M2x7_motor_RR_3",
+   "screw": "HW_M2x7",
    "parent": "Cassette_RR",
    "solid_on_axis": {},
    "holes": [
-    {
-     "part": "Cassette_RR",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 4.2,
-     "z_from": -1.5,
-     "z_to": 0.0
-    },
     {
      "part": "Motor_RR",
      "offset_mm": 0.0,
      "hole_dia_mm": 2.0,
      "z_from": 3.5,
-     "z_to": 6.5
+     "z_to": 7.5
     }
    ]
   },
@@ -1095,90 +1011,62 @@
    ]
   },
   {
-   "fastener": "Screw_M2x6_motor_RL_0",
-   "screw": "HW_M2x6",
+   "fastener": "Screw_M2x7_motor_RL_0",
+   "screw": "HW_M2x7",
    "parent": "Cassette_RL",
    "solid_on_axis": {},
    "holes": [
-    {
-     "part": "Cassette_RL",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 4.2,
-     "z_from": -1.5,
-     "z_to": 0.0
-    },
     {
      "part": "Motor_RL",
      "offset_mm": 0.0,
      "hole_dia_mm": 2.0,
      "z_from": 3.5,
-     "z_to": 6.5
+     "z_to": 7.5
     }
    ]
   },
   {
-   "fastener": "Screw_M2x6_motor_RL_1",
-   "screw": "HW_M2x6",
+   "fastener": "Screw_M2x7_motor_RL_1",
+   "screw": "HW_M2x7",
    "parent": "Cassette_RL",
    "solid_on_axis": {},
    "holes": [
-    {
-     "part": "Cassette_RL",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 4.2,
-     "z_from": -1.5,
-     "z_to": 0.0
-    },
     {
      "part": "Motor_RL",
      "offset_mm": 0.0,
      "hole_dia_mm": 2.0,
      "z_from": 3.5,
-     "z_to": 6.5
+     "z_to": 7.5
     }
    ]
   },
   {
-   "fastener": "Screw_M2x6_motor_RL_2",
-   "screw": "HW_M2x6",
+   "fastener": "Screw_M2x7_motor_RL_2",
+   "screw": "HW_M2x7",
    "parent": "Cassette_RL",
    "solid_on_axis": {},
    "holes": [
-    {
-     "part": "Cassette_RL",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 4.2,
-     "z_from": -1.5,
-     "z_to": 0.0
-    },
     {
      "part": "Motor_RL",
      "offset_mm": 0.0,
      "hole_dia_mm": 2.0,
      "z_from": 3.5,
-     "z_to": 6.5
+     "z_to": 7.5
     }
    ]
   },
   {
-   "fastener": "Screw_M2x6_motor_RL_3",
-   "screw": "HW_M2x6",
+   "fastener": "Screw_M2x7_motor_RL_3",
+   "screw": "HW_M2x7",
    "parent": "Cassette_RL",
    "solid_on_axis": {},
    "holes": [
-    {
-     "part": "Cassette_RL",
-     "offset_mm": 0.0,
-     "hole_dia_mm": 4.2,
-     "z_from": -1.5,
-     "z_to": 0.0
-    },
     {
      "part": "Motor_RL",
      "offset_mm": 0.0,
      "hole_dia_mm": 2.0,
      "z_from": 3.5,
-     "z_to": 6.5
+     "z_to": 7.5
     }
    ]
   }
@@ -1203,7 +1091,7 @@
    "xy_offset_mm": 0.0,
    "prop_axis_offset_mm": 0.0,
    "cassette_axis_offset_mm": 0.0,
-   "prop_hub_bottom_z": 29.9
+   "prop_hub_bottom_z": 25.4
   },
   {
    "motor": "FR",
@@ -1224,7 +1112,7 @@
    "xy_offset_mm": 0.0,
    "prop_axis_offset_mm": 0.0,
    "cassette_axis_offset_mm": 0.0,
-   "prop_hub_bottom_z": 29.9
+   "prop_hub_bottom_z": 25.4
   },
   {
    "motor": "RR",
@@ -1245,7 +1133,7 @@
    "xy_offset_mm": 0.0,
    "prop_axis_offset_mm": 0.0,
    "cassette_axis_offset_mm": 0.0,
-   "prop_hub_bottom_z": 29.9
+   "prop_hub_bottom_z": 25.4
   },
   {
    "motor": "RL",
@@ -1266,202 +1154,202 @@
    "xy_offset_mm": 0.0,
    "prop_axis_offset_mm": 0.0,
    "cassette_axis_offset_mm": 0.0,
-   "prop_hub_bottom_z": 29.9
+   "prop_hub_bottom_z": 25.4
   }
  ],
  "prop_clearance": [
   {
    "prop": "FL",
    "disc_z": [
-    32.15,
-    33.15
+    27.65,
+    28.65
    ],
    "items": [
     {
      "part": "BottomPlate",
-     "min_3d_distance_mm": 26.152,
+     "min_3d_distance_mm": 21.653,
      "plan_distance_vertices_minus_radius_mm": -13.213,
      "vertical": {
       "highest_point_under_footprint_z": 0.0,
       "lowest_point_over_footprint_z": -2.4,
-      "gap_below_disc_mm": 32.15
+      "gap_below_disc_mm": 27.65
      }
     },
     {
      "part": "TopPlate",
-     "min_3d_distance_mm": 19.631,
+     "min_3d_distance_mm": 15.39,
      "plan_distance_vertices_minus_radius_mm": -13.213,
      "vertical": {
       "highest_point_under_footprint_z": 8.4,
       "lowest_point_over_footprint_z": 6.0,
-      "gap_below_disc_mm": 23.75
+      "gap_below_disc_mm": 19.25
      }
     },
     {
      "part": "Hatch",
-     "min_3d_distance_mm": 11.138,
+     "min_3d_distance_mm": 6.962,
      "plan_distance_vertices_minus_radius_mm": 3.263,
      "vertical": null
     },
     {
      "part": "BatteryTray",
-     "min_3d_distance_mm": 34.55,
+     "min_3d_distance_mm": 30.05,
      "plan_distance_vertices_minus_radius_mm": -4.63,
      "vertical": {
       "highest_point_under_footprint_z": -2.4,
       "lowest_point_over_footprint_z": -30.0,
-      "gap_below_disc_mm": 34.55
+      "gap_below_disc_mm": 30.05
      }
     },
     {
      "part": "Arm_FL",
-     "min_3d_distance_mm": 23.9,
+     "min_3d_distance_mm": 19.4,
      "plan_distance_vertices_minus_radius_mm": -37.045,
      "vertical": {
       "highest_point_under_footprint_z": 6.0,
       "lowest_point_over_footprint_z": 0.0,
-      "gap_below_disc_mm": 26.15
+      "gap_below_disc_mm": 21.65
      }
     },
     {
      "part": "Cassette_FL",
-     "min_3d_distance_mm": 18.9,
-     "plan_distance_vertices_minus_radius_mm": -34.745,
+     "min_3d_distance_mm": 14.4,
+     "plan_distance_vertices_minus_radius_mm": -35.245,
      "vertical": {
       "highest_point_under_footprint_z": 11.0,
       "lowest_point_over_footprint_z": 6.0,
-      "gap_below_disc_mm": 21.15
+      "gap_below_disc_mm": 16.65
      }
     },
     {
      "part": "ClampPlate_FL",
-     "min_3d_distance_mm": 20.75,
+     "min_3d_distance_mm": 16.25,
      "plan_distance_vertices_minus_radius_mm": -11.701,
      "vertical": {
       "highest_point_under_footprint_z": 11.4,
       "lowest_point_over_footprint_z": 8.4,
-      "gap_below_disc_mm": 20.75
+      "gap_below_disc_mm": 16.25
      }
     },
     {
      "part": "Strut_FL",
-     "min_3d_distance_mm": 34.55,
+     "min_3d_distance_mm": 30.05,
      "plan_distance_vertices_minus_radius_mm": -22.699,
      "vertical": {
       "highest_point_under_footprint_z": -2.4,
       "lowest_point_over_footprint_z": -36.0,
-      "gap_below_disc_mm": 34.55
+      "gap_below_disc_mm": 30.05
      }
     },
     {
      "part": "Arm_FR",
-     "min_3d_distance_mm": 34.462,
+     "min_3d_distance_mm": 31.186,
      "plan_distance_vertices_minus_radius_mm": 22.446,
      "vertical": null
     },
     {
      "part": "Cassette_FR",
-     "min_3d_distance_mm": 44.755,
+     "min_3d_distance_mm": 42.601,
      "plan_distance_vertices_minus_radius_mm": 38.302,
      "vertical": null
     },
     {
      "part": "ClampPlate_FR",
-     "min_3d_distance_mm": 36.001,
+     "min_3d_distance_mm": 33.609,
      "plan_distance_vertices_minus_radius_mm": 29.419,
      "vertical": null
     },
     {
      "part": "Strut_FR",
-     "min_3d_distance_mm": 44.415,
+     "min_3d_distance_mm": 41.012,
      "plan_distance_vertices_minus_radius_mm": 27.911,
      "vertical": null
     },
     {
      "part": "Arm_RR",
-     "min_3d_distance_mm": 51.011,
+     "min_3d_distance_mm": 48.857,
      "plan_distance_vertices_minus_radius_mm": 43.799,
      "vertical": null
     },
     {
      "part": "Cassette_RR",
-     "min_3d_distance_mm": 79.297,
+     "min_3d_distance_mm": 78.102,
      "plan_distance_vertices_minus_radius_mm": 75.843,
      "vertical": null
     },
     {
      "part": "ClampPlate_RR",
-     "min_3d_distance_mm": 57.195,
+     "min_3d_distance_mm": 55.721,
      "plan_distance_vertices_minus_radius_mm": 53.299,
      "vertical": null
     },
     {
      "part": "Strut_RR",
-     "min_3d_distance_mm": 63.517,
+     "min_3d_distance_mm": 61.186,
      "plan_distance_vertices_minus_radius_mm": 53.299,
      "vertical": null
     },
     {
      "part": "Arm_RL",
-     "min_3d_distance_mm": 34.462,
+     "min_3d_distance_mm": 31.186,
      "plan_distance_vertices_minus_radius_mm": 22.446,
      "vertical": null
     },
     {
      "part": "Cassette_RL",
-     "min_3d_distance_mm": 44.755,
+     "min_3d_distance_mm": 42.601,
      "plan_distance_vertices_minus_radius_mm": 38.302,
      "vertical": null
     },
     {
      "part": "ClampPlate_RL",
-     "min_3d_distance_mm": 36.001,
+     "min_3d_distance_mm": 33.609,
      "plan_distance_vertices_minus_radius_mm": 29.419,
      "vertical": null
     },
     {
      "part": "Strut_RL",
-     "min_3d_distance_mm": 44.415,
+     "min_3d_distance_mm": 41.012,
      "plan_distance_vertices_minus_radius_mm": 27.911,
      "vertical": null
     },
     {
      "part": "AIO_FC",
-     "min_3d_distance_mm": 18.636,
+     "min_3d_distance_mm": 14.602,
      "plan_distance_vertices_minus_radius_mm": 7.293,
      "vertical": null
     },
     {
      "part": "Capacitor",
-     "min_3d_distance_mm": 37.292,
+     "min_3d_distance_mm": 34.418,
      "plan_distance_vertices_minus_radius_mm": 27.547,
      "vertical": null
     },
     {
      "part": "Battery",
-     "min_3d_distance_mm": 40.65,
+     "min_3d_distance_mm": 36.15,
      "plan_distance_vertices_minus_radius_mm": -2.393,
      "vertical": {
       "highest_point_under_footprint_z": -8.5,
       "lowest_point_over_footprint_z": -28.5,
-      "gap_below_disc_mm": 40.65
+      "gap_below_disc_mm": 36.15
      }
     },
     {
      "part": "Strap_0",
-     "min_3d_distance_mm": 39.259,
+     "min_3d_distance_mm": 34.773,
      "plan_distance_vertices_minus_radius_mm": 2.917,
      "vertical": null
     },
     {
      "part": "Strap_1",
-     "min_3d_distance_mm": 45.18,
+     "min_3d_distance_mm": 41.341,
      "plan_distance_vertices_minus_radius_mm": 22.549,
      "vertical": null
     },
     {
      "part": "XT30_Lead",
-     "min_3d_distance_mm": 55.916,
+     "min_3d_distance_mm": 53.039,
      "plan_distance_vertices_minus_radius_mm": 41.533,
      "vertical": null
     },
@@ -1470,14 +1358,14 @@
      "min_3d_distance_mm": 0.0,
      "plan_distance_vertices_minus_radius_mm": -37.495,
      "vertical": {
-      "highest_point_under_footprint_z": 33.4,
-      "lowest_point_over_footprint_z": 11.0,
-      "gap_below_disc_mm": -1.25
+      "highest_point_under_footprint_z": 25.4,
+      "lowest_point_over_footprint_z": 7.0,
+      "gap_below_disc_mm": 2.25
      }
     },
     {
      "part": "Motor_FR",
-     "min_3d_distance_mm": 45.289,
+     "min_3d_distance_mm": 45.315,
      "plan_distance_vertices_minus_radius_mm": 45.215,
      "vertical": null
     },
@@ -1489,7 +1377,7 @@
     },
     {
      "part": "Motor_RR",
-     "min_3d_distance_mm": 83.938,
+     "min_3d_distance_mm": 83.952,
      "plan_distance_vertices_minus_radius_mm": 84.039,
      "vertical": null
     },
@@ -1501,7 +1389,7 @@
     },
     {
      "part": "Motor_RL",
-     "min_3d_distance_mm": 45.289,
+     "min_3d_distance_mm": 45.315,
      "plan_distance_vertices_minus_radius_mm": 45.215,
      "vertical": null
     },
@@ -1516,201 +1404,201 @@
   {
    "prop": "FR",
    "disc_z": [
-    32.15,
-    33.15
+    27.65,
+    28.65
    ],
    "items": [
     {
      "part": "BottomPlate",
-     "min_3d_distance_mm": 26.152,
+     "min_3d_distance_mm": 21.653,
      "plan_distance_vertices_minus_radius_mm": -13.213,
      "vertical": {
       "highest_point_under_footprint_z": 0.0,
       "lowest_point_over_footprint_z": -2.4,
-      "gap_below_disc_mm": 32.15
+      "gap_below_disc_mm": 27.65
      }
     },
     {
      "part": "TopPlate",
-     "min_3d_distance_mm": 19.631,
+     "min_3d_distance_mm": 15.39,
      "plan_distance_vertices_minus_radius_mm": -13.213,
      "vertical": {
       "highest_point_under_footprint_z": 8.4,
       "lowest_point_over_footprint_z": 6.0,
-      "gap_below_disc_mm": 23.75
+      "gap_below_disc_mm": 19.25
      }
     },
     {
      "part": "Hatch",
-     "min_3d_distance_mm": 11.138,
+     "min_3d_distance_mm": 6.962,
      "plan_distance_vertices_minus_radius_mm": 3.263,
      "vertical": null
     },
     {
      "part": "BatteryTray",
-     "min_3d_distance_mm": 34.55,
+     "min_3d_distance_mm": 30.05,
      "plan_distance_vertices_minus_radius_mm": -4.63,
      "vertical": {
       "highest_point_under_footprint_z": -2.4,
       "lowest_point_over_footprint_z": -30.0,
-      "gap_below_disc_mm": 34.55
+      "gap_below_disc_mm": 30.05
      }
     },
     {
      "part": "Arm_FL",
-     "min_3d_distance_mm": 34.462,
+     "min_3d_distance_mm": 31.186,
      "plan_distance_vertices_minus_radius_mm": 22.446,
      "vertical": null
     },
     {
      "part": "Cassette_FL",
-     "min_3d_distance_mm": 44.755,
+     "min_3d_distance_mm": 42.601,
      "plan_distance_vertices_minus_radius_mm": 38.302,
      "vertical": null
     },
     {
      "part": "ClampPlate_FL",
-     "min_3d_distance_mm": 36.001,
+     "min_3d_distance_mm": 33.609,
      "plan_distance_vertices_minus_radius_mm": 29.419,
      "vertical": null
     },
     {
      "part": "Strut_FL",
-     "min_3d_distance_mm": 44.415,
+     "min_3d_distance_mm": 41.012,
      "plan_distance_vertices_minus_radius_mm": 27.911,
      "vertical": null
     },
     {
      "part": "Arm_FR",
-     "min_3d_distance_mm": 23.9,
+     "min_3d_distance_mm": 19.4,
      "plan_distance_vertices_minus_radius_mm": -37.045,
      "vertical": {
       "highest_point_under_footprint_z": 6.0,
       "lowest_point_over_footprint_z": 0.0,
-      "gap_below_disc_mm": 26.15
+      "gap_below_disc_mm": 21.65
      }
     },
     {
      "part": "Cassette_FR",
-     "min_3d_distance_mm": 18.9,
-     "plan_distance_vertices_minus_radius_mm": -34.745,
+     "min_3d_distance_mm": 14.4,
+     "plan_distance_vertices_minus_radius_mm": -35.245,
      "vertical": {
       "highest_point_under_footprint_z": 11.0,
       "lowest_point_over_footprint_z": 6.0,
-      "gap_below_disc_mm": 21.15
+      "gap_below_disc_mm": 16.65
      }
     },
     {
      "part": "ClampPlate_FR",
-     "min_3d_distance_mm": 20.75,
+     "min_3d_distance_mm": 16.25,
      "plan_distance_vertices_minus_radius_mm": -11.701,
      "vertical": {
       "highest_point_under_footprint_z": 11.4,
       "lowest_point_over_footprint_z": 8.4,
-      "gap_below_disc_mm": 20.75
+      "gap_below_disc_mm": 16.25
      }
     },
     {
      "part": "Strut_FR",
-     "min_3d_distance_mm": 34.55,
+     "min_3d_distance_mm": 30.05,
      "plan_distance_vertices_minus_radius_mm": -22.699,
      "vertical": {
       "highest_point_under_footprint_z": -2.4,
       "lowest_point_over_footprint_z": -36.0,
-      "gap_below_disc_mm": 34.55
+      "gap_below_disc_mm": 30.05
      }
     },
     {
      "part": "Arm_RR",
-     "min_3d_distance_mm": 34.462,
+     "min_3d_distance_mm": 31.186,
      "plan_distance_vertices_minus_radius_mm": 22.446,
      "vertical": null
     },
     {
      "part": "Cassette_RR",
-     "min_3d_distance_mm": 44.755,
+     "min_3d_distance_mm": 42.601,
      "plan_distance_vertices_minus_radius_mm": 38.302,
      "vertical": null
     },
     {
      "part": "ClampPlate_RR",
-     "min_3d_distance_mm": 36.001,
+     "min_3d_distance_mm": 33.609,
      "plan_distance_vertices_minus_radius_mm": 29.419,
      "vertical": null
     },
     {
      "part": "Strut_RR",
-     "min_3d_distance_mm": 44.415,
+     "min_3d_distance_mm": 41.012,
      "plan_distance_vertices_minus_radius_mm": 27.911,
      "vertical": null
     },
     {
      "part": "Arm_RL",
-     "min_3d_distance_mm": 51.011,
+     "min_3d_distance_mm": 48.857,
      "plan_distance_vertices_minus_radius_mm": 43.799,
      "vertical": null
     },
     {
      "part": "Cassette_RL",
-     "min_3d_distance_mm": 79.297,
+     "min_3d_distance_mm": 78.102,
      "plan_distance_vertices_minus_radius_mm": 75.843,
      "vertical": null
     },
     {
      "part": "ClampPlate_RL",
-     "min_3d_distance_mm": 57.195,
+     "min_3d_distance_mm": 55.721,
      "plan_distance_vertices_minus_radius_mm": 53.299,
      "vertical": null
     },
     {
      "part": "Strut_RL",
-     "min_3d_distance_mm": 63.517,
+     "min_3d_distance_mm": 61.186,
      "plan_distance_vertices_minus_radius_mm": 53.299,
      "vertical": null
     },
     {
      "part": "AIO_FC",
-     "min_3d_distance_mm": 18.636,
+     "min_3d_distance_mm": 14.602,
      "plan_distance_vertices_minus_radius_mm": 7.293,
      "vertical": null
     },
     {
      "part": "Capacitor",
-     "min_3d_distance_mm": 37.292,
+     "min_3d_distance_mm": 34.418,
      "plan_distance_vertices_minus_radius_mm": 27.547,
      "vertical": null
     },
     {
      "part": "Battery",
-     "min_3d_distance_mm": 40.65,
+     "min_3d_distance_mm": 36.15,
      "plan_distance_vertices_minus_radius_mm": -2.393,
      "vertical": {
       "highest_point_under_footprint_z": -8.5,
       "lowest_point_over_footprint_z": -28.5,
-      "gap_below_disc_mm": 40.65
+      "gap_below_disc_mm": 36.15
      }
     },
     {
      "part": "Strap_0",
-     "min_3d_distance_mm": 39.259,
+     "min_3d_distance_mm": 34.773,
      "plan_distance_vertices_minus_radius_mm": 2.917,
      "vertical": null
     },
     {
      "part": "Strap_1",
-     "min_3d_distance_mm": 45.18,
+     "min_3d_distance_mm": 41.341,
      "plan_distance_vertices_minus_radius_mm": 22.549,
      "vertical": null
     },
     {
      "part": "XT30_Lead",
-     "min_3d_distance_mm": 55.916,
+     "min_3d_distance_mm": 53.039,
      "plan_distance_vertices_minus_radius_mm": 41.543,
      "vertical": null
     },
     {
      "part": "Motor_FL",
-     "min_3d_distance_mm": 45.289,
+     "min_3d_distance_mm": 45.315,
      "plan_distance_vertices_minus_radius_mm": 45.215,
      "vertical": null
     },
@@ -1725,14 +1613,14 @@
      "min_3d_distance_mm": 0.0,
      "plan_distance_vertices_minus_radius_mm": -37.495,
      "vertical": {
-      "highest_point_under_footprint_z": 33.4,
-      "lowest_point_over_footprint_z": 11.0,
-      "gap_below_disc_mm": -1.25
+      "highest_point_under_footprint_z": 25.4,
+      "lowest_point_over_footprint_z": 7.0,
+      "gap_below_disc_mm": 2.25
      }
     },
     {
      "part": "Motor_RR",
-     "min_3d_distance_mm": 45.289,
+     "min_3d_distance_mm": 45.315,
      "plan_distance_vertices_minus_radius_mm": 45.215,
      "vertical": null
     },
@@ -1744,7 +1632,7 @@
     },
     {
      "part": "Motor_RL",
-     "min_3d_distance_mm": 83.938,
+     "min_3d_distance_mm": 83.952,
      "plan_distance_vertices_minus_radius_mm": 84.039,
      "vertical": null
     },
@@ -1759,201 +1647,201 @@
   {
    "prop": "RR",
    "disc_z": [
-    32.15,
-    33.15
+    27.65,
+    28.65
    ],
    "items": [
     {
      "part": "BottomPlate",
-     "min_3d_distance_mm": 26.152,
+     "min_3d_distance_mm": 21.653,
      "plan_distance_vertices_minus_radius_mm": -13.213,
      "vertical": {
       "highest_point_under_footprint_z": 0.0,
       "lowest_point_over_footprint_z": -2.4,
-      "gap_below_disc_mm": 32.15
+      "gap_below_disc_mm": 27.65
      }
     },
     {
      "part": "TopPlate",
-     "min_3d_distance_mm": 19.631,
+     "min_3d_distance_mm": 15.39,
      "plan_distance_vertices_minus_radius_mm": -13.213,
      "vertical": {
       "highest_point_under_footprint_z": 8.4,
       "lowest_point_over_footprint_z": 6.0,
-      "gap_below_disc_mm": 23.75
+      "gap_below_disc_mm": 19.25
      }
     },
     {
      "part": "Hatch",
-     "min_3d_distance_mm": 11.138,
+     "min_3d_distance_mm": 6.962,
      "plan_distance_vertices_minus_radius_mm": 3.263,
      "vertical": null
     },
     {
      "part": "BatteryTray",
-     "min_3d_distance_mm": 34.55,
+     "min_3d_distance_mm": 30.05,
      "plan_distance_vertices_minus_radius_mm": -4.63,
      "vertical": {
       "highest_point_under_footprint_z": -2.4,
       "lowest_point_over_footprint_z": -30.0,
-      "gap_below_disc_mm": 34.55
+      "gap_below_disc_mm": 30.05
      }
     },
     {
      "part": "Arm_FL",
-     "min_3d_distance_mm": 51.011,
+     "min_3d_distance_mm": 48.857,
      "plan_distance_vertices_minus_radius_mm": 43.799,
      "vertical": null
     },
     {
      "part": "Cassette_FL",
-     "min_3d_distance_mm": 79.297,
+     "min_3d_distance_mm": 78.102,
      "plan_distance_vertices_minus_radius_mm": 75.843,
      "vertical": null
     },
     {
      "part": "ClampPlate_FL",
-     "min_3d_distance_mm": 57.195,
+     "min_3d_distance_mm": 55.721,
      "plan_distance_vertices_minus_radius_mm": 53.299,
      "vertical": null
     },
     {
      "part": "Strut_FL",
-     "min_3d_distance_mm": 63.517,
+     "min_3d_distance_mm": 61.186,
      "plan_distance_vertices_minus_radius_mm": 53.299,
      "vertical": null
     },
     {
      "part": "Arm_FR",
-     "min_3d_distance_mm": 34.462,
+     "min_3d_distance_mm": 31.186,
      "plan_distance_vertices_minus_radius_mm": 22.446,
      "vertical": null
     },
     {
      "part": "Cassette_FR",
-     "min_3d_distance_mm": 44.755,
+     "min_3d_distance_mm": 42.601,
      "plan_distance_vertices_minus_radius_mm": 38.302,
      "vertical": null
     },
     {
      "part": "ClampPlate_FR",
-     "min_3d_distance_mm": 36.001,
+     "min_3d_distance_mm": 33.609,
      "plan_distance_vertices_minus_radius_mm": 29.419,
      "vertical": null
     },
     {
      "part": "Strut_FR",
-     "min_3d_distance_mm": 44.415,
+     "min_3d_distance_mm": 41.012,
      "plan_distance_vertices_minus_radius_mm": 27.911,
      "vertical": null
     },
     {
      "part": "Arm_RR",
-     "min_3d_distance_mm": 23.9,
+     "min_3d_distance_mm": 19.4,
      "plan_distance_vertices_minus_radius_mm": -37.045,
      "vertical": {
       "highest_point_under_footprint_z": 6.0,
       "lowest_point_over_footprint_z": 0.0,
-      "gap_below_disc_mm": 26.15
+      "gap_below_disc_mm": 21.65
      }
     },
     {
      "part": "Cassette_RR",
-     "min_3d_distance_mm": 18.9,
-     "plan_distance_vertices_minus_radius_mm": -34.745,
+     "min_3d_distance_mm": 14.4,
+     "plan_distance_vertices_minus_radius_mm": -35.245,
      "vertical": {
       "highest_point_under_footprint_z": 11.0,
       "lowest_point_over_footprint_z": 6.0,
-      "gap_below_disc_mm": 21.15
+      "gap_below_disc_mm": 16.65
      }
     },
     {
      "part": "ClampPlate_RR",
-     "min_3d_distance_mm": 20.75,
+     "min_3d_distance_mm": 16.25,
      "plan_distance_vertices_minus_radius_mm": -11.701,
      "vertical": {
       "highest_point_under_footprint_z": 11.4,
       "lowest_point_over_footprint_z": 8.4,
-      "gap_below_disc_mm": 20.75
+      "gap_below_disc_mm": 16.25
      }
     },
     {
      "part": "Strut_RR",
-     "min_3d_distance_mm": 34.55,
+     "min_3d_distance_mm": 30.05,
      "plan_distance_vertices_minus_radius_mm": -22.699,
      "vertical": {
       "highest_point_under_footprint_z": -2.4,
       "lowest_point_over_footprint_z": -36.0,
-      "gap_below_disc_mm": 34.55
+      "gap_below_disc_mm": 30.05
      }
     },
     {
      "part": "Arm_RL",
-     "min_3d_distance_mm": 34.462,
+     "min_3d_distance_mm": 31.186,
      "plan_distance_vertices_minus_radius_mm": 22.446,
      "vertical": null
     },
     {
      "part": "Cassette_RL",
-     "min_3d_distance_mm": 44.755,
+     "min_3d_distance_mm": 42.601,
      "plan_distance_vertices_minus_radius_mm": 38.302,
      "vertical": null
     },
     {
      "part": "ClampPlate_RL",
-     "min_3d_distance_mm": 36.001,
+     "min_3d_distance_mm": 33.609,
      "plan_distance_vertices_minus_radius_mm": 29.419,
      "vertical": null
     },
     {
      "part": "Strut_RL",
-     "min_3d_distance_mm": 44.415,
+     "min_3d_distance_mm": 41.012,
      "plan_distance_vertices_minus_radius_mm": 27.911,
      "vertical": null
     },
     {
      "part": "AIO_FC",
-     "min_3d_distance_mm": 18.636,
+     "min_3d_distance_mm": 14.602,
      "plan_distance_vertices_minus_radius_mm": 7.293,
      "vertical": null
     },
     {
      "part": "Capacitor",
-     "min_3d_distance_mm": 33.338,
+     "min_3d_distance_mm": 30.088,
      "plan_distance_vertices_minus_radius_mm": 21.884,
      "vertical": null
     },
     {
      "part": "Battery",
-     "min_3d_distance_mm": 40.65,
+     "min_3d_distance_mm": 36.15,
      "plan_distance_vertices_minus_radius_mm": -2.393,
      "vertical": {
       "highest_point_under_footprint_z": -8.5,
       "lowest_point_over_footprint_z": -28.5,
-      "gap_below_disc_mm": 40.65
+      "gap_below_disc_mm": 36.15
      }
     },
     {
      "part": "Strap_0",
-     "min_3d_distance_mm": 45.18,
+     "min_3d_distance_mm": 41.341,
      "plan_distance_vertices_minus_radius_mm": 22.549,
      "vertical": null
     },
     {
      "part": "Strap_1",
-     "min_3d_distance_mm": 39.259,
+     "min_3d_distance_mm": 34.773,
      "plan_distance_vertices_minus_radius_mm": 2.917,
      "vertical": null
     },
     {
      "part": "XT30_Lead",
-     "min_3d_distance_mm": 36.328,
+     "min_3d_distance_mm": 31.924,
      "plan_distance_vertices_minus_radius_mm": 6.986,
      "vertical": null
     },
     {
      "part": "Motor_FL",
-     "min_3d_distance_mm": 83.938,
+     "min_3d_distance_mm": 83.952,
      "plan_distance_vertices_minus_radius_mm": 84.039,
      "vertical": null
     },
@@ -1965,7 +1853,7 @@
     },
     {
      "part": "Motor_FR",
-     "min_3d_distance_mm": 45.289,
+     "min_3d_distance_mm": 45.315,
      "plan_distance_vertices_minus_radius_mm": 45.215,
      "vertical": null
     },
@@ -1980,14 +1868,14 @@
      "min_3d_distance_mm": 0.0,
      "plan_distance_vertices_minus_radius_mm": -37.495,
      "vertical": {
-      "highest_point_under_footprint_z": 33.4,
-      "lowest_point_over_footprint_z": 11.0,
-      "gap_below_disc_mm": -1.25
+      "highest_point_under_footprint_z": 25.4,
+      "lowest_point_over_footprint_z": 7.0,
+      "gap_below_disc_mm": 2.25
      }
     },
     {
      "part": "Motor_RL",
-     "min_3d_distance_mm": 45.289,
+     "min_3d_distance_mm": 45.315,
      "plan_distance_vertices_minus_radius_mm": 45.215,
      "vertical": null
     },
@@ -2002,201 +1890,201 @@
   {
    "prop": "RL",
    "disc_z": [
-    32.15,
-    33.15
+    27.65,
+    28.65
    ],
    "items": [
     {
      "part": "BottomPlate",
-     "min_3d_distance_mm": 26.152,
+     "min_3d_distance_mm": 21.653,
      "plan_distance_vertices_minus_radius_mm": -13.213,
      "vertical": {
       "highest_point_under_footprint_z": 0.0,
       "lowest_point_over_footprint_z": -2.4,
-      "gap_below_disc_mm": 32.15
+      "gap_below_disc_mm": 27.65
      }
     },
     {
      "part": "TopPlate",
-     "min_3d_distance_mm": 19.631,
+     "min_3d_distance_mm": 15.39,
      "plan_distance_vertices_minus_radius_mm": -13.213,
      "vertical": {
       "highest_point_under_footprint_z": 8.4,
       "lowest_point_over_footprint_z": 6.0,
-      "gap_below_disc_mm": 23.75
+      "gap_below_disc_mm": 19.25
      }
     },
     {
      "part": "Hatch",
-     "min_3d_distance_mm": 11.138,
+     "min_3d_distance_mm": 6.962,
      "plan_distance_vertices_minus_radius_mm": 3.263,
      "vertical": null
     },
     {
      "part": "BatteryTray",
-     "min_3d_distance_mm": 34.55,
+     "min_3d_distance_mm": 30.05,
      "plan_distance_vertices_minus_radius_mm": -4.63,
      "vertical": {
       "highest_point_under_footprint_z": -2.4,
       "lowest_point_over_footprint_z": -30.0,
-      "gap_below_disc_mm": 34.55
+      "gap_below_disc_mm": 30.05
      }
     },
     {
      "part": "Arm_FL",
-     "min_3d_distance_mm": 34.462,
+     "min_3d_distance_mm": 31.186,
      "plan_distance_vertices_minus_radius_mm": 22.446,
      "vertical": null
     },
     {
      "part": "Cassette_FL",
-     "min_3d_distance_mm": 44.755,
+     "min_3d_distance_mm": 42.601,
      "plan_distance_vertices_minus_radius_mm": 38.302,
      "vertical": null
     },
     {
      "part": "ClampPlate_FL",
-     "min_3d_distance_mm": 36.001,
+     "min_3d_distance_mm": 33.609,
      "plan_distance_vertices_minus_radius_mm": 29.419,
      "vertical": null
     },
     {
      "part": "Strut_FL",
-     "min_3d_distance_mm": 44.415,
+     "min_3d_distance_mm": 41.012,
      "plan_distance_vertices_minus_radius_mm": 27.911,
      "vertical": null
     },
     {
      "part": "Arm_FR",
-     "min_3d_distance_mm": 51.011,
+     "min_3d_distance_mm": 48.857,
      "plan_distance_vertices_minus_radius_mm": 43.799,
      "vertical": null
     },
     {
      "part": "Cassette_FR",
-     "min_3d_distance_mm": 79.297,
+     "min_3d_distance_mm": 78.102,
      "plan_distance_vertices_minus_radius_mm": 75.843,
      "vertical": null
     },
     {
      "part": "ClampPlate_FR",
-     "min_3d_distance_mm": 57.195,
+     "min_3d_distance_mm": 55.721,
      "plan_distance_vertices_minus_radius_mm": 53.299,
      "vertical": null
     },
     {
      "part": "Strut_FR",
-     "min_3d_distance_mm": 63.517,
+     "min_3d_distance_mm": 61.186,
      "plan_distance_vertices_minus_radius_mm": 53.299,
      "vertical": null
     },
     {
      "part": "Arm_RR",
-     "min_3d_distance_mm": 34.462,
+     "min_3d_distance_mm": 31.186,
      "plan_distance_vertices_minus_radius_mm": 22.446,
      "vertical": null
     },
     {
      "part": "Cassette_RR",
-     "min_3d_distance_mm": 44.755,
+     "min_3d_distance_mm": 42.601,
      "plan_distance_vertices_minus_radius_mm": 38.302,
      "vertical": null
     },
     {
      "part": "ClampPlate_RR",
-     "min_3d_distance_mm": 36.001,
+     "min_3d_distance_mm": 33.609,
      "plan_distance_vertices_minus_radius_mm": 29.419,
      "vertical": null
     },
     {
      "part": "Strut_RR",
-     "min_3d_distance_mm": 44.415,
+     "min_3d_distance_mm": 41.012,
      "plan_distance_vertices_minus_radius_mm": 27.911,
      "vertical": null
     },
     {
      "part": "Arm_RL",
-     "min_3d_distance_mm": 23.9,
+     "min_3d_distance_mm": 19.4,
      "plan_distance_vertices_minus_radius_mm": -37.045,
      "vertical": {
       "highest_point_under_footprint_z": 6.0,
       "lowest_point_over_footprint_z": 0.0,
-      "gap_below_disc_mm": 26.15
+      "gap_below_disc_mm": 21.65
      }
     },
     {
      "part": "Cassette_RL",
-     "min_3d_distance_mm": 18.9,
-     "plan_distance_vertices_minus_radius_mm": -34.745,
+     "min_3d_distance_mm": 14.4,
+     "plan_distance_vertices_minus_radius_mm": -35.245,
      "vertical": {
       "highest_point_under_footprint_z": 11.0,
       "lowest_point_over_footprint_z": 6.0,
-      "gap_below_disc_mm": 21.15
+      "gap_below_disc_mm": 16.65
      }
     },
     {
      "part": "ClampPlate_RL",
-     "min_3d_distance_mm": 20.75,
+     "min_3d_distance_mm": 16.25,
      "plan_distance_vertices_minus_radius_mm": -11.701,
      "vertical": {
       "highest_point_under_footprint_z": 11.4,
       "lowest_point_over_footprint_z": 8.4,
-      "gap_below_disc_mm": 20.75
+      "gap_below_disc_mm": 16.25
      }
     },
     {
      "part": "Strut_RL",
-     "min_3d_distance_mm": 34.55,
+     "min_3d_distance_mm": 30.05,
      "plan_distance_vertices_minus_radius_mm": -22.699,
      "vertical": {
       "highest_point_under_footprint_z": -2.4,
       "lowest_point_over_footprint_z": -36.0,
-      "gap_below_disc_mm": 34.55
+      "gap_below_disc_mm": 30.05
      }
     },
     {
      "part": "AIO_FC",
-     "min_3d_distance_mm": 18.636,
+     "min_3d_distance_mm": 14.602,
      "plan_distance_vertices_minus_radius_mm": 7.293,
      "vertical": null
     },
     {
      "part": "Capacitor",
-     "min_3d_distance_mm": 33.338,
+     "min_3d_distance_mm": 30.088,
      "plan_distance_vertices_minus_radius_mm": 21.884,
      "vertical": null
     },
     {
      "part": "Battery",
-     "min_3d_distance_mm": 40.65,
+     "min_3d_distance_mm": 36.15,
      "plan_distance_vertices_minus_radius_mm": -2.393,
      "vertical": {
       "highest_point_under_footprint_z": -8.5,
       "lowest_point_over_footprint_z": -28.5,
-      "gap_below_disc_mm": 40.65
+      "gap_below_disc_mm": 36.15
      }
     },
     {
      "part": "Strap_0",
-     "min_3d_distance_mm": 45.18,
+     "min_3d_distance_mm": 41.341,
      "plan_distance_vertices_minus_radius_mm": 22.549,
      "vertical": null
     },
     {
      "part": "Strap_1",
-     "min_3d_distance_mm": 39.259,
+     "min_3d_distance_mm": 34.773,
      "plan_distance_vertices_minus_radius_mm": 2.917,
      "vertical": null
     },
     {
      "part": "XT30_Lead",
-     "min_3d_distance_mm": 36.328,
+     "min_3d_distance_mm": 31.924,
      "plan_distance_vertices_minus_radius_mm": 6.986,
      "vertical": null
     },
     {
      "part": "Motor_FL",
-     "min_3d_distance_mm": 45.289,
+     "min_3d_distance_mm": 45.315,
      "plan_distance_vertices_minus_radius_mm": 45.215,
      "vertical": null
     },
@@ -2208,7 +2096,7 @@
     },
     {
      "part": "Motor_FR",
-     "min_3d_distance_mm": 83.938,
+     "min_3d_distance_mm": 83.952,
      "plan_distance_vertices_minus_radius_mm": 84.039,
      "vertical": null
     },
@@ -2220,7 +2108,7 @@
     },
     {
      "part": "Motor_RR",
-     "min_3d_distance_mm": 45.289,
+     "min_3d_distance_mm": 45.315,
      "plan_distance_vertices_minus_radius_mm": 45.215,
      "vertical": null
     },
@@ -2235,9 +2123,9 @@
      "min_3d_distance_mm": 0.0,
      "plan_distance_vertices_minus_radius_mm": -37.495,
      "vertical": {
-      "highest_point_under_footprint_z": 33.4,
-      "lowest_point_over_footprint_z": 11.0,
-      "gap_below_disc_mm": -1.25
+      "highest_point_under_footprint_z": 25.4,
+      "lowest_point_over_footprint_z": 7.0,
+      "gap_below_disc_mm": 2.25
      }
     }
    ]
@@ -2297,7 +2185,7 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 30.15,
+   "free_length_mm": 25.64,
    "first_blocker": "Prop_FL",
    "tool_radius_mm": 2.0
   },
@@ -2308,7 +2196,7 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 30.15,
+   "free_length_mm": 25.64,
    "first_blocker": "Prop_FR",
    "tool_radius_mm": 2.0
   },
@@ -2319,7 +2207,7 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 30.15,
+   "free_length_mm": 25.64,
    "first_blocker": "Prop_RL",
    "tool_radius_mm": 2.0
   },
@@ -2330,7 +2218,7 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 30.15,
+   "free_length_mm": 25.64,
    "first_blocker": "Prop_RR",
    "tool_radius_mm": 2.0
   },
@@ -2451,7 +2339,7 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 18.75,
+   "free_length_mm": 14.25,
    "first_blocker": "Prop_FL",
    "tool_radius_mm": 2.0
   },
@@ -2462,7 +2350,7 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 18.75,
+   "free_length_mm": 14.25,
    "first_blocker": "Prop_FL",
    "tool_radius_mm": 2.0
   },
@@ -2473,7 +2361,7 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 21.14,
+   "free_length_mm": 16.64,
    "first_blocker": "Prop_FL",
    "tool_radius_mm": 2.0
   },
@@ -2484,12 +2372,12 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 21.14,
+   "free_length_mm": 16.64,
    "first_blocker": "Prop_FL",
    "tool_radius_mm": 2.0
   },
   {
-   "fastener": "Screw_M2x6_motor_FL_0",
+   "fastener": "Screw_M2x7_motor_FL_0",
    "tool_side_dir": [
     0.0,
     -0.0,
@@ -2500,7 +2388,7 @@
    "tool_radius_mm": 2.0
   },
   {
-   "fastener": "Screw_M2x6_motor_FL_1",
+   "fastener": "Screw_M2x7_motor_FL_1",
    "tool_side_dir": [
     0.0,
     -0.0,
@@ -2511,7 +2399,7 @@
    "tool_radius_mm": 2.0
   },
   {
-   "fastener": "Screw_M2x6_motor_FL_2",
+   "fastener": "Screw_M2x7_motor_FL_2",
    "tool_side_dir": [
     0.0,
     -0.0,
@@ -2522,7 +2410,7 @@
    "tool_radius_mm": 2.0
   },
   {
-   "fastener": "Screw_M2x6_motor_FL_3",
+   "fastener": "Screw_M2x7_motor_FL_3",
    "tool_side_dir": [
     0.0,
     -0.0,
@@ -2539,7 +2427,7 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 18.75,
+   "free_length_mm": 14.25,
    "first_blocker": "Prop_FR",
    "tool_radius_mm": 2.0
   },
@@ -2550,7 +2438,7 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 18.75,
+   "free_length_mm": 14.25,
    "first_blocker": "Prop_FR",
    "tool_radius_mm": 2.0
   },
@@ -2561,7 +2449,7 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 21.14,
+   "free_length_mm": 16.64,
    "first_blocker": "Prop_FR",
    "tool_radius_mm": 2.0
   },
@@ -2572,12 +2460,12 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 21.14,
+   "free_length_mm": 16.64,
    "first_blocker": "Prop_FR",
    "tool_radius_mm": 2.0
   },
   {
-   "fastener": "Screw_M2x6_motor_FR_0",
+   "fastener": "Screw_M2x7_motor_FR_0",
    "tool_side_dir": [
     -0.0,
     -0.0,
@@ -2588,7 +2476,7 @@
    "tool_radius_mm": 2.0
   },
   {
-   "fastener": "Screw_M2x6_motor_FR_1",
+   "fastener": "Screw_M2x7_motor_FR_1",
    "tool_side_dir": [
     -0.0,
     -0.0,
@@ -2599,7 +2487,7 @@
    "tool_radius_mm": 2.0
   },
   {
-   "fastener": "Screw_M2x6_motor_FR_2",
+   "fastener": "Screw_M2x7_motor_FR_2",
    "tool_side_dir": [
     -0.0,
     -0.0,
@@ -2610,7 +2498,7 @@
    "tool_radius_mm": 2.0
   },
   {
-   "fastener": "Screw_M2x6_motor_FR_3",
+   "fastener": "Screw_M2x7_motor_FR_3",
    "tool_side_dir": [
     -0.0,
     -0.0,
@@ -2627,7 +2515,7 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 18.75,
+   "free_length_mm": 14.25,
    "first_blocker": "Prop_RR",
    "tool_radius_mm": 2.0
   },
@@ -2638,7 +2526,7 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 18.75,
+   "free_length_mm": 14.25,
    "first_blocker": "Prop_RR",
    "tool_radius_mm": 2.0
   },
@@ -2649,7 +2537,7 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 21.14,
+   "free_length_mm": 16.64,
    "first_blocker": "Prop_RR",
    "tool_radius_mm": 2.0
   },
@@ -2660,12 +2548,12 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 21.14,
+   "free_length_mm": 16.64,
    "first_blocker": "Prop_RR",
    "tool_radius_mm": 2.0
   },
   {
-   "fastener": "Screw_M2x6_motor_RR_0",
+   "fastener": "Screw_M2x7_motor_RR_0",
    "tool_side_dir": [
     0.0,
     0.0,
@@ -2676,7 +2564,7 @@
    "tool_radius_mm": 2.0
   },
   {
-   "fastener": "Screw_M2x6_motor_RR_1",
+   "fastener": "Screw_M2x7_motor_RR_1",
    "tool_side_dir": [
     0.0,
     0.0,
@@ -2687,7 +2575,7 @@
    "tool_radius_mm": 2.0
   },
   {
-   "fastener": "Screw_M2x6_motor_RR_2",
+   "fastener": "Screw_M2x7_motor_RR_2",
    "tool_side_dir": [
     0.0,
     0.0,
@@ -2698,7 +2586,7 @@
    "tool_radius_mm": 2.0
   },
   {
-   "fastener": "Screw_M2x6_motor_RR_3",
+   "fastener": "Screw_M2x7_motor_RR_3",
    "tool_side_dir": [
     0.0,
     0.0,
@@ -2715,7 +2603,7 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 18.75,
+   "free_length_mm": 14.25,
    "first_blocker": "Prop_RL",
    "tool_radius_mm": 2.0
   },
@@ -2726,7 +2614,7 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 18.75,
+   "free_length_mm": 14.25,
    "first_blocker": "Prop_RL",
    "tool_radius_mm": 2.0
   },
@@ -2737,7 +2625,7 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 21.14,
+   "free_length_mm": 16.64,
    "first_blocker": "Prop_RL",
    "tool_radius_mm": 2.0
   },
@@ -2748,12 +2636,12 @@
     0.0,
     1.0
    ],
-   "free_length_mm": 21.14,
+   "free_length_mm": 16.64,
    "first_blocker": "Prop_RL",
    "tool_radius_mm": 2.0
   },
   {
-   "fastener": "Screw_M2x6_motor_RL_0",
+   "fastener": "Screw_M2x7_motor_RL_0",
    "tool_side_dir": [
     0.0,
     -0.0,
@@ -2764,7 +2652,7 @@
    "tool_radius_mm": 2.0
   },
   {
-   "fastener": "Screw_M2x6_motor_RL_1",
+   "fastener": "Screw_M2x7_motor_RL_1",
    "tool_side_dir": [
     0.0,
     -0.0,
@@ -2775,7 +2663,7 @@
    "tool_radius_mm": 2.0
   },
   {
-   "fastener": "Screw_M2x6_motor_RL_2",
+   "fastener": "Screw_M2x7_motor_RL_2",
    "tool_side_dir": [
     0.0,
     -0.0,
@@ -2786,7 +2674,7 @@
    "tool_radius_mm": 2.0
   },
   {
-   "fastener": "Screw_M2x6_motor_RL_3",
+   "fastener": "Screw_M2x7_motor_RL_3",
    "tool_side_dir": [
     0.0,
     -0.0,
@@ -2798,16 +2686,16 @@
   }
  ],
  "mass_cg": {
-  "total_g_excluding_fasteners_wires": 190.46,
+  "total_g_excluding_fasteners_wires": 190.54,
   "cg_mm": [
    -0.71,
    0.0,
-   -1.26
+   -1.84
   ],
-  "rotor_plane_z": 32.65,
-  "cg_below_rotor_plane_mm": 33.91,
-  "hypothetical_between_plates_battery_cg_z": 8.75,
-  "hypothetical_cg_below_rotor_plane_mm": 23.9,
+  "rotor_plane_z": 28.15,
+  "cg_below_rotor_plane_mm": 29.99,
+  "hypothetical_between_plates_battery_cg_z": 6.71,
+  "hypothetical_cg_below_rotor_plane_mm": 21.44,
   "rows": [
    {
     "name": "BottomPlate",
@@ -2827,7 +2715,7 @@
     "mass_g": 9.125,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     -0.0,
+     0.0,
      0.0,
      7.518
     ],
@@ -3268,26 +3156,26 @@
    {
     "name": "Arm_FL",
     "kind": "part",
-    "mass_g": 5.312,
+    "mass_g": 5.336,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     32.78,
-     32.358,
-     2.882
+     32.841,
+     32.42,
+     2.891
     ],
-    "volume_mm3": 4284.1
+    "volume_mm3": 4302.9
    },
    {
     "name": "Cassette_FL",
     "kind": "part",
-    "mass_g": 2.367,
+    "mass_g": 2.363,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
      46.7,
      46.7,
-     7.91
+     7.999
     ],
-    "volume_mm3": 1908.88
+    "volume_mm3": 1906.05
    },
    {
     "name": "Motor_FL",
@@ -3297,9 +3185,9 @@
     "com": [
      46.7,
      46.7,
-     20.265
+     17.797
     ],
-    "volume_mm3": 5692.24
+    "volume_mm3": 4158.48
    },
    {
     "name": "Prop_FL",
@@ -3309,7 +3197,7 @@
     "com": [
      46.7,
      46.7,
-     32.65
+     28.15
     ],
     "volume_mm3": 4871.7
    },
@@ -3434,76 +3322,76 @@
     "volume_mm3": 45.91
    },
    {
-    "name": "Screw_M2x6_motor_FL_0",
+    "name": "Screw_M2x7_motor_FL_0",
     "kind": "hardware",
     "mass_g": 0.0,
     "basis": "fastener mass not modelled",
     "com": [
      46.7,
-     53.064,
-     8.898
+     51.2,
+     9.334
     ],
-    "volume_mm3": 33.59
+    "volume_mm3": 36.73
    },
    {
-    "name": "Screw_M2x6_motor_FL_1",
+    "name": "Screw_M2x7_motor_FL_1",
     "kind": "hardware",
     "mass_g": 0.0,
     "basis": "fastener mass not modelled",
     "com": [
-     53.064,
+     51.2,
      46.7,
-     8.898
+     9.334
     ],
-    "volume_mm3": 33.59
+    "volume_mm3": 36.73
    },
    {
-    "name": "Screw_M2x6_motor_FL_2",
+    "name": "Screw_M2x7_motor_FL_2",
     "kind": "hardware",
     "mass_g": 0.0,
     "basis": "fastener mass not modelled",
     "com": [
-     40.336,
+     42.2,
      46.7,
-     8.898
+     9.334
     ],
-    "volume_mm3": 33.59
+    "volume_mm3": 36.73
    },
    {
-    "name": "Screw_M2x6_motor_FL_3",
+    "name": "Screw_M2x7_motor_FL_3",
     "kind": "hardware",
     "mass_g": 0.0,
     "basis": "fastener mass not modelled",
     "com": [
      46.7,
-     40.336,
-     8.898
+     42.2,
+     9.334
     ],
-    "volume_mm3": 33.59
+    "volume_mm3": 36.73
    },
    {
     "name": "Arm_FR",
     "kind": "part",
-    "mass_g": 5.312,
+    "mass_g": 5.336,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     32.358,
-     -32.78,
-     2.882
+     32.42,
+     -32.841,
+     2.891
     ],
-    "volume_mm3": 4284.1
+    "volume_mm3": 4302.9
    },
    {
     "name": "Cassette_FR",
     "kind": "part",
-    "mass_g": 2.367,
+    "mass_g": 2.363,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
      46.7,
      -46.7,
-     7.91
+     7.999
     ],
-    "volume_mm3": 1908.88
+    "volume_mm3": 1906.05
    },
    {
     "name": "Motor_FR",
@@ -3513,9 +3401,9 @@
     "com": [
      46.7,
      -46.7,
-     20.265
+     17.797
     ],
-    "volume_mm3": 5692.24
+    "volume_mm3": 4158.48
    },
    {
     "name": "Prop_FR",
@@ -3525,7 +3413,7 @@
     "com": [
      46.7,
      -46.7,
-     32.65
+     28.15
     ],
     "volume_mm3": 4871.7
    },
@@ -3650,76 +3538,76 @@
     "volume_mm3": 45.91
    },
    {
-    "name": "Screw_M2x6_motor_FR_0",
+    "name": "Screw_M2x7_motor_FR_0",
     "kind": "hardware",
     "mass_g": 0.0,
     "basis": "fastener mass not modelled",
     "com": [
-     53.064,
+     51.2,
      -46.7,
-     8.898
+     9.334
     ],
-    "volume_mm3": 33.59
+    "volume_mm3": 36.73
    },
    {
-    "name": "Screw_M2x6_motor_FR_1",
+    "name": "Screw_M2x7_motor_FR_1",
     "kind": "hardware",
     "mass_g": 0.0,
     "basis": "fastener mass not modelled",
     "com": [
      46.7,
-     -53.064,
-     8.898
+     -51.2,
+     9.334
     ],
-    "volume_mm3": 33.59
+    "volume_mm3": 36.73
    },
    {
-    "name": "Screw_M2x6_motor_FR_2",
+    "name": "Screw_M2x7_motor_FR_2",
     "kind": "hardware",
     "mass_g": 0.0,
     "basis": "fastener mass not modelled",
     "com": [
      46.7,
-     -40.336,
-     8.898
+     -42.2,
+     9.334
     ],
-    "volume_mm3": 33.59
+    "volume_mm3": 36.73
    },
    {
-    "name": "Screw_M2x6_motor_FR_3",
+    "name": "Screw_M2x7_motor_FR_3",
     "kind": "hardware",
     "mass_g": 0.0,
     "basis": "fastener mass not modelled",
     "com": [
-     40.336,
+     42.2,
      -46.7,
-     8.898
+     9.334
     ],
-    "volume_mm3": 33.59
+    "volume_mm3": 36.73
    },
    {
     "name": "Arm_RR",
     "kind": "part",
-    "mass_g": 5.312,
+    "mass_g": 5.336,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     -32.78,
-     -32.358,
-     2.882
+     -32.841,
+     -32.42,
+     2.891
     ],
-    "volume_mm3": 4284.1
+    "volume_mm3": 4302.9
    },
    {
     "name": "Cassette_RR",
     "kind": "part",
-    "mass_g": 2.367,
+    "mass_g": 2.363,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
      -46.7,
      -46.7,
-     7.91
+     7.999
     ],
-    "volume_mm3": 1908.88
+    "volume_mm3": 1906.05
    },
    {
     "name": "Motor_RR",
@@ -3729,9 +3617,9 @@
     "com": [
      -46.7,
      -46.7,
-     20.265
+     17.797
     ],
-    "volume_mm3": 5692.24
+    "volume_mm3": 4158.48
    },
    {
     "name": "Prop_RR",
@@ -3741,7 +3629,7 @@
     "com": [
      -46.7,
      -46.7,
-     32.65
+     28.15
     ],
     "volume_mm3": 4871.7
    },
@@ -3866,76 +3754,76 @@
     "volume_mm3": 45.91
    },
    {
-    "name": "Screw_M2x6_motor_RR_0",
+    "name": "Screw_M2x7_motor_RR_0",
     "kind": "hardware",
     "mass_g": 0.0,
     "basis": "fastener mass not modelled",
     "com": [
      -46.7,
-     -53.064,
-     8.898
+     -51.2,
+     9.334
     ],
-    "volume_mm3": 33.59
+    "volume_mm3": 36.73
    },
    {
-    "name": "Screw_M2x6_motor_RR_1",
+    "name": "Screw_M2x7_motor_RR_1",
     "kind": "hardware",
     "mass_g": 0.0,
     "basis": "fastener mass not modelled",
     "com": [
-     -53.064,
+     -51.2,
      -46.7,
-     8.898
+     9.334
     ],
-    "volume_mm3": 33.59
+    "volume_mm3": 36.73
    },
    {
-    "name": "Screw_M2x6_motor_RR_2",
+    "name": "Screw_M2x7_motor_RR_2",
     "kind": "hardware",
     "mass_g": 0.0,
     "basis": "fastener mass not modelled",
     "com": [
-     -40.336,
+     -42.2,
      -46.7,
-     8.898
+     9.334
     ],
-    "volume_mm3": 33.59
+    "volume_mm3": 36.73
    },
    {
-    "name": "Screw_M2x6_motor_RR_3",
+    "name": "Screw_M2x7_motor_RR_3",
     "kind": "hardware",
     "mass_g": 0.0,
     "basis": "fastener mass not modelled",
     "com": [
      -46.7,
-     -40.336,
-     8.898
+     -42.2,
+     9.334
     ],
-    "volume_mm3": 33.59
+    "volume_mm3": 36.73
    },
    {
     "name": "Arm_RL",
     "kind": "part",
-    "mass_g": 5.312,
+    "mass_g": 5.336,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
-     -32.358,
-     32.78,
-     2.882
+     -32.42,
+     32.841,
+     2.891
     ],
-    "volume_mm3": 4284.1
+    "volume_mm3": 4302.9
    },
    {
     "name": "Cassette_RL",
     "kind": "part",
-    "mass_g": 2.367,
+    "mass_g": 2.363,
     "basis": "volume x 1.24 g/cm3, 100% infill upper bound (not slicer output)",
     "com": [
      -46.7,
      46.7,
-     7.91
+     7.999
     ],
-    "volume_mm3": 1908.88
+    "volume_mm3": 1906.05
    },
    {
     "name": "Motor_RL",
@@ -3945,9 +3833,9 @@
     "com": [
      -46.7,
      46.7,
-     20.265
+     17.797
     ],
-    "volume_mm3": 5692.24
+    "volume_mm3": 4158.48
    },
    {
     "name": "Prop_RL",
@@ -3957,7 +3845,7 @@
     "com": [
      -46.7,
      46.7,
-     32.65
+     28.15
     ],
     "volume_mm3": 4871.7
    },
@@ -4082,55 +3970,55 @@
     "volume_mm3": 45.91
    },
    {
-    "name": "Screw_M2x6_motor_RL_0",
+    "name": "Screw_M2x7_motor_RL_0",
     "kind": "hardware",
     "mass_g": 0.0,
     "basis": "fastener mass not modelled",
     "com": [
-     -53.064,
+     -51.2,
      46.7,
-     8.898
+     9.334
     ],
-    "volume_mm3": 33.59
+    "volume_mm3": 36.73
    },
    {
-    "name": "Screw_M2x6_motor_RL_1",
+    "name": "Screw_M2x7_motor_RL_1",
     "kind": "hardware",
     "mass_g": 0.0,
     "basis": "fastener mass not modelled",
     "com": [
      -46.7,
-     53.064,
-     8.898
+     51.2,
+     9.334
     ],
-    "volume_mm3": 33.59
+    "volume_mm3": 36.73
    },
    {
-    "name": "Screw_M2x6_motor_RL_2",
+    "name": "Screw_M2x7_motor_RL_2",
     "kind": "hardware",
     "mass_g": 0.0,
     "basis": "fastener mass not modelled",
     "com": [
      -46.7,
-     40.336,
-     8.898
+     42.2,
+     9.334
     ],
-    "volume_mm3": 33.59
+    "volume_mm3": 36.73
    },
    {
-    "name": "Screw_M2x6_motor_RL_3",
+    "name": "Screw_M2x7_motor_RL_3",
     "kind": "hardware",
     "mass_g": 0.0,
     "basis": "fastener mass not modelled",
     "com": [
-     -40.336,
+     -42.2,
      46.7,
-     8.898
+     9.334
     ],
-    "volume_mm3": 33.59
+    "volume_mm3": 36.73
    }
   ],
-  "printed_total_upper_bound_g": 75.26
+  "printed_total_upper_bound_g": 75.34
  },
  "envelope": {
   "x": [
@@ -4143,7 +4031,7 @@
   ],
   "z": [
    -36.0,
-   35.4
+   30.9
   ]
  }
 }

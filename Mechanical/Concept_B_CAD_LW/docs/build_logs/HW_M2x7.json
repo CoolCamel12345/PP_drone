@@ -1,0 +1,33 @@
+{
+ "file": "HW_M2x7",
+ "errors": [],
+ "sketches": [
+  {
+   "sketch": "Sk_head",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 1,
+   "constraints": 2
+  },
+  {
+   "sketch": "Sk_shank",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 1,
+   "constraints": 2
+  }
+ ],
+ "solid": {
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 36.735,
+  "bbox": [
+   -1.9,
+   -1.9,
+   -7.0,
+   1.9,
+   1.9,
+   1.3
+  ]
+ }
+}

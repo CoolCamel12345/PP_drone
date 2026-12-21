@@ -10,7 +10,7 @@ BODY = {"CB01_BottomPlate": "BottomPlate", "CB02_TopPlate": "TopPlate", "CB03_Ha
         "CB08_Skid": "Skid", "CB09_BatteryTray": "BatteryTray", "PH01_Motor_XING2_1404": "Motor",
         "PH02_Prop_Hurricane3016": "Prop", "PH03_Battery_3S650": "Battery", "PH04_AIO_FC_26x26": "AIO_FC",
         "PH05_XT30_Lead": "XT30Lead", "PH06_Capacitor": "Capacitor", "PH07_Strap": "Strap"}
-for f in ("HW_M3x6", "HW_M3x8", "HW_M3x10", "HW_M3x14", "HW_M3x20", "HW_M2x6"):
+for f in ("HW_M3x6", "HW_M3x8", "HW_M3x10", "HW_M3x14", "HW_M3x20", "HW_M2x7", "HW_M2x6"):
     BODY[f] = "Screw"
 for f in ("HW_M3_Nut", "HW_M2_Nut"):
     BODY[f] = "Nut"
@@ -86,5 +86,5 @@ def instances():
             add("Screw_M3x10_cass_%s_%d" % (q, j), "HW_M3x10", "Cassette_" + q, ("%scass_bolt_sp/2" % ("-" if s < 0 else ""), 0, "cass_t"), group="Hardware", kind="hardware", expl=(ex * 62, ey * 62, 34))
             add("Nut_M3_cass_%s_%d" % (q, j), "HW_M3_Nut", "Arm_" + q, (hx, 0, 0), group="Hardware", kind="hardware", expl=(ex * 62, ey * 62, -14))
         for j, (mx, my) in enumerate([(1, 1), (1, -1), (-1, 1), (-1, -1)]):
-            add("Screw_M2x6_motor_%s_%d" % (q, j), "HW_M2x6", "Cassette_" + q, (sg(mx) + "motor_pattern/2", sg(my) + "motor_pattern/2", "m2_cb_depth"), flip=True, group="Hardware", kind="hardware", expl=(ex * 62, ey * 62, 22 - 14))
+            add("Screw_M2x7_motor_%s_%d" % (q, j), "HW_M2x7", "Cassette_" + q, (sg(mx) + "motor_pattern/2*0.70710678", sg(my) + "motor_pattern/2*0.70710678", "m2_cb_depth"), flip=True, group="Hardware", kind="hardware", expl=(ex * 62, ey * 62, 22 - 14))
     return I

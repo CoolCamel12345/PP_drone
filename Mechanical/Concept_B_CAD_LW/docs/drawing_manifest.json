@@ -5,8 +5,8 @@
   "span_x": 169.89,
   "span_y": 169.89,
   "z_min": -36.0,
-  "z_max": 35.4,
-  "prop_plane_z": 32.65
+  "z_max": 30.9,
+  "prop_plane_z": 28.15
  },
  {
   "sheet": "CB-00",
@@ -14,8 +14,8 @@
   "span_x": 169.89,
   "span_y": 169.89,
   "z_min": -36.0,
-  "z_max": 35.4,
-  "prop_plane_z": 32.65
+  "z_max": 30.9,
+  "prop_plane_z": 28.15
  },
  {
   "sheet": "CB-01",
@@ -1560,7 +1560,7 @@
  {
   "sheet": "CB-04",
   "kind": "hole_group",
-  "dia": 7.0,
+  "dia": 6.0,
   "count": 1,
   "positions": [
    [
@@ -1683,7 +1683,7 @@
   "sheet": "CB-04",
   "kind": "param",
   "alias": "bore_d",
-  "value": 7.0,
+  "value": 6.0,
   "unit": "mm",
   "status": "amber",
   "note": "PLACEHOLDER motor underside/lead relief bore"
@@ -1749,7 +1749,7 @@
  {
   "sheet": "CB-04",
   "kind": "hole_group",
-  "dia": 7.0,
+  "dia": 6.0,
   "count": 1,
   "positions": [
    [
@@ -1872,7 +1872,7 @@
   "sheet": "CB-04",
   "kind": "param",
   "alias": "bore_d",
-  "value": 7.0,
+  "value": 6.0,
   "unit": "mm",
   "status": "amber",
   "note": "PLACEHOLDER motor underside/lead relief bore"
@@ -1906,70 +1906,6 @@
  {
   "sheet": "CB-05",
   "kind": "hole_group",
-  "dia": 4.2,
-  "count": 4,
-  "positions": [
-   [
-    -4.5,
-    -4.5,
-    -1.5,
-    0.0
-   ],
-   [
-    -4.5,
-    4.5,
-    -1.5,
-    0.0
-   ],
-   [
-    4.5,
-    -4.5,
-    -1.5,
-    0.0
-   ],
-   [
-    4.5,
-    4.5,
-    -1.5,
-    -0.0
-   ]
-  ]
- },
- {
-  "sheet": "CB-05",
-  "kind": "hole_group",
-  "dia": 2.2,
-  "count": 4,
-  "positions": [
-   [
-    -4.5,
-    -4.5,
-    1.5,
-    5.0
-   ],
-   [
-    -4.5,
-    4.5,
-    1.5,
-    5.0
-   ],
-   [
-    4.5,
-    -4.5,
-    1.5,
-    5.0
-   ],
-   [
-    4.5,
-    4.5,
-    1.5,
-    5.0
-   ]
-  ]
- },
- {
-  "sheet": "CB-05",
-  "kind": "hole_group",
   "dia": 3.4,
   "count": 2,
   "positions": [
@@ -1990,7 +1926,7 @@
  {
   "sheet": "CB-05",
   "kind": "hole_group",
-  "dia": 7.0,
+  "dia": 6.0,
   "count": 1,
   "positions": [
    [
@@ -2032,7 +1968,7 @@
   "sheet": "CB-05",
   "kind": "param",
   "alias": "boss_d",
-  "value": 16.0,
+  "value": 17.5,
   "unit": "mm",
   "status": "cyan",
   "note": "CHANGE motor seat boss diameter (old 14 was notched by M2 holes)"
@@ -2050,7 +1986,7 @@
   "sheet": "CB-05",
   "kind": "param",
   "alias": "bore_d",
-  "value": 7.0,
+  "value": 6.0,
   "unit": "mm",
   "status": "amber",
   "note": "PLACEHOLDER motor underside/lead relief bore"
@@ -2061,8 +1997,8 @@
   "alias": "motor_pattern",
   "value": 9.0,
   "unit": "mm",
-  "status": "cyan",
-  "note": "PUBLISHED 9x9 mm 4-hole M2 pattern"
+  "status": "amber",
+  "note": "iFlight manual drawing: 4-M2 holes on a 9 mm bolt CIRCLE (not a 9x9 square); holes modelled on the 45 degree diagonals; CANDIDATE, caliper check required"
  },
  {
   "sheet": "CB-05",
@@ -2120,70 +2056,6 @@
  {
   "sheet": "CB-05",
   "kind": "hole_group",
-  "dia": 4.2,
-  "count": 4,
-  "positions": [
-   [
-    -4.5,
-    -4.5,
-    -1.5,
-    0.0
-   ],
-   [
-    -4.5,
-    4.5,
-    -1.5,
-    0.0
-   ],
-   [
-    4.5,
-    -4.5,
-    -1.5,
-    0.0
-   ],
-   [
-    4.5,
-    4.5,
-    -1.5,
-    -0.0
-   ]
-  ]
- },
- {
-  "sheet": "CB-05",
-  "kind": "hole_group",
-  "dia": 2.2,
-  "count": 4,
-  "positions": [
-   [
-    -4.5,
-    -4.5,
-    1.5,
-    5.0
-   ],
-   [
-    -4.5,
-    4.5,
-    1.5,
-    5.0
-   ],
-   [
-    4.5,
-    -4.5,
-    1.5,
-    5.0
-   ],
-   [
-    4.5,
-    4.5,
-    1.5,
-    5.0
-   ]
-  ]
- },
- {
-  "sheet": "CB-05",
-  "kind": "hole_group",
   "dia": 3.4,
   "count": 2,
   "positions": [
@@ -2204,7 +2076,7 @@
  {
   "sheet": "CB-05",
   "kind": "hole_group",
-  "dia": 7.0,
+  "dia": 6.0,
   "count": 1,
   "positions": [
    [
@@ -2246,7 +2118,7 @@
   "sheet": "CB-05",
   "kind": "param",
   "alias": "boss_d",
-  "value": 16.0,
+  "value": 17.5,
   "unit": "mm",
   "status": "cyan",
   "note": "CHANGE motor seat boss diameter (old 14 was notched by M2 holes)"
@@ -2264,7 +2136,7 @@
   "sheet": "CB-05",
   "kind": "param",
   "alias": "bore_d",
-  "value": 7.0,
+  "value": 6.0,
   "unit": "mm",
   "status": "amber",
   "note": "PLACEHOLDER motor underside/lead relief bore"
@@ -2275,8 +2147,8 @@
   "alias": "motor_pattern",
   "value": 9.0,
   "unit": "mm",
-  "status": "cyan",
-  "note": "PUBLISHED 9x9 mm 4-hole M2 pattern"
+  "status": "amber",
+  "note": "iFlight manual drawing: 4-M2 holes on a 9 mm bolt CIRCLE (not a 9x9 square); holes modelled on the 45 degree diagonals; CANDIDATE, caliper check required"
  },
  {
   "sheet": "CB-05",

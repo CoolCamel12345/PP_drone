@@ -88,7 +88,8 @@ The physical hover requirement and staged controls sequence are approved, but th
 ## PDR deck update (2026-12-20)
 - PDR deck is now 96 slides. New primary design `Mechanical/Concept_B_CAD` (23 part files, 118-solid assembly, STEP/STL, CB-00..CB-09 drawings) is integrated as slides 20-25 plus appendix sheets A1-A10. Earlier FreeCAD master and Blender layout slides are tagged superseded; drawings B-01..B-08 and integration renders still describe the earlier master and need regenerating.
 - New risk R-19 (mass 222.9 g excl. fasteners vs 137-178 g budget; scaled T/W about 1.36-1.75, low confidence). Access findings: M2 motor/FC screws blocked in assembled state; M3 hex 2.5 mm vs 1.5 mm in BOM.
-- Completed subagents: mechanical-drawings, component-integration, concept-b-cad-engineer. No active agents from this session.
+- Completed subagents: mechanical-drawings, component-integration, concept-b-cad-engineer, sim-propulsion, structural-analysis, motor-fit-research, thrust-stand. No active agents.
+- 2026-12-21 (late): PDR section 10 hardware-arrival runbook (8 slides, 104 total); theoretical performance estimates (data/performance_estimates_2026-12-21.json, unvalidated); unbuilt/untested thrust stand design in ThrustStand/ (decisions pending: ESC route, abort limits, budget treatment); fasteners: aluminium + off-the-shelf nylon (project-lead decision); LW CAD motor pattern changed to Ø9 mm bolt circle (slots cover square too), caliper check required before printing CB05. Strut v3 / plate-border tweaks await decision.
 - Local commits unpushed; PPTX not yet opened in PowerPoint/Keynote.
 
 ## Lightweight variant (2026-12-20, proposed, not approved)

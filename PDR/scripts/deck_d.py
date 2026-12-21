@@ -58,7 +58,7 @@ def build_primary(deck, struct=None):
             ["CB09", "Battery tray", "1", "8.08", "Honeycomb floor, hollow posts, 1.2 mm walls", cell("Fit-check print", GREEN)]]
     s.table(CM, 1.3, [0.7, 1.8, 0.5, 1.3, 5.6, 2.43], rows, size=9.5, pad=0.06, maxh=4.0)
     s.text(CM, 5.45, W - 2 * CM, 1.5, [dict(text="Fit-check print means a PLA print to check geometry and clearances, with no load and no flight. It does not mean the part is released. CB08 (skid) no longer exists.", color=TXT, after=4),
-                                         dict(text="Purchased placeholders: motor, prop (swept disc), battery, AIO (outline unpublished), XT30 lead, capacitor, strap. Fastener lengths and supplier are assumptions; the CAD fastener set weighs 6 g in nylon or 43 g in steel (decision needed).", color=AMBER, after=4),
+                                         dict(text="Purchased placeholders: motor, prop (swept disc), battery, AIO (outline unpublished), XT30 lead, capacitor, strap. Fastener lengths and supplier are assumptions; the CAD fastener set weighs 6 g in nylon, about 15 g in aluminium or 43 g in steel; the project lead chose aluminium for most fasteners and off-the-shelf nylon screws only.", color=AMBER, after=4),
                                          dict(text="Full list: Mechanical/Concept_B_CAD_LW/docs/BOM_ConceptB_CAD.xlsx (does not replace the project BOM).", color=MUTED)], size=9.8)
 
     s = std(deck, H3, "Inspection: no interference, tight clearances, access limits", "est", SRC + " Cable-path test was not re-run for this variant (too slow with the honeycomb plates): the cable result is from the first CAD.")
@@ -88,10 +88,10 @@ def build_primary(deck, struct=None):
             [cell("100% infill, CAD fasteners in steel", WHITE, True), cell("239.8", WHITE, True), cell("1.26", AMBER, True), cell("2.25", AMBER, True)]]
     s.table(CM, 1.4, [4.0, 1.4, 3.5, 3.43], rows, size=10.5, pad=0.08)
     panel(s, CM, 3.75, 6.0, 3.2, "Reading", tcolor=AMBER)
-    bullets(s, CM + 0.14, 4.07, 5.75, 2.85, ["The old simulation used 350 g; the real aircraft is likely 140 to 200 g.", "Steel fasteners from the CAD would add 43 g; nylon 6 g (not suitable for primary loads).",
+    bullets(s, CM + 0.14, 4.07, 5.75, 2.85, ["The old simulation used 350 g; the real aircraft is likely 140 to 200 g.", "Fasteners: steel would add 43 g, aluminium about 15 g (chosen, most places), nylon 6 g (off-the-shelf screws only).",
                                                "The existing control gains stay stable across 32 runs, but a 0.7 rad/s kick needed rescaled gains to settle within 2 s at the heaviest case."], size=10, after=6)
     panel(s, 6.83, 3.75, 6.0, 3.2, "Actions", tcolor=CYAN)
-    bullets(s, 6.97, 4.07, 5.75, 2.85, ["Thrust-stand test on the exact motor and prop (R-04, R-19) before relying on any T/W.", "Decide the fastener material and count; weigh the real parts.",
+    bullets(s, 6.97, 4.07, 5.75, 2.85, ["Thrust-stand test on the exact motor and prop (R-04, R-19) before relying on any T/W.", "Weigh the real aluminium and nylon fasteners; update the mass table.",
                                           "Adopt a measured-mass simulation baseline after weighing (R-02).", "Slice for real infill mass; 25 to 40% may be optimistic for 1.2 to 2.4 mm walls."], size=10, after=6)
 
     # structural screening slide: content comes from PDR/supporting/structural_slide.json (written from reports/structural after review)

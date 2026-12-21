@@ -1,0 +1,134 @@
+[
+ {
+  "mass_case": "A: 25% infill, light hardware",
+  "mass_kg": 0.14,
+  "thrust_case": "(a) 302 gf total (scaled V^2 D^4)",
+  "thrust_N": 2.966,
+  "TW": 2.16,
+  "climb_acc_mps2": 11.38,
+  "climb_acc_g": 1.16,
+  "max_tilt_deg": 62.4,
+  "horiz_acc_mps2": 18.78,
+  "horiz_acc_g": 1.91,
+  "vmax_mps": {
+   "low 0.010": 20.7,
+   "nom 0.020": 14.6,
+   "high 0.030": 12.0
+  },
+  "vmax_kmh": {
+   "low 0.010": 75,
+   "nom 0.020": 53,
+   "high 0.030": 43
+  }
+ },
+ {
+  "mass_case": "A: 25% infill, light hardware",
+  "mass_kg": 0.14,
+  "thrust_case": "(b) 540 gf total (3016 reference table, nominal)",
+  "thrust_N": 5.296,
+  "TW": 3.86,
+  "climb_acc_mps2": 28.02,
+  "climb_acc_g": 2.86,
+  "max_tilt_deg": 75.0,
+  "horiz_acc_mps2": 36.53,
+  "horiz_acc_g": 3.73,
+  "vmax_mps": {
+   "low 0.010": 28.9,
+   "nom 0.020": 20.4,
+   "high 0.030": 16.7
+  },
+  "vmax_kmh": {
+   "low 0.010": 104,
+   "nom 0.020": 74,
+   "high 0.030": 60
+  }
+ },
+ {
+  "mass_case": "B: 40% infill, Al/nylon fasteners",
+  "mass_kg": 0.162,
+  "thrust_case": "(a) 302 gf total (scaled V^2 D^4)",
+  "thrust_N": 2.966,
+  "TW": 1.87,
+  "climb_acc_mps2": 8.5,
+  "climb_acc_g": 0.87,
+  "max_tilt_deg": 57.6,
+  "horiz_acc_mps2": 15.46,
+  "horiz_acc_g": 1.58,
+  "vmax_mps": {
+   "low 0.010": 20.2,
+   "nom 0.020": 14.3,
+   "high 0.030": 11.7
+  },
+  "vmax_kmh": {
+   "low 0.010": 73,
+   "nom 0.020": 51,
+   "high 0.030": 42
+  }
+ },
+ {
+  "mass_case": "B: 40% infill, Al/nylon fasteners",
+  "mass_kg": 0.162,
+  "thrust_case": "(b) 540 gf total (3016 reference table, nominal)",
+  "thrust_N": 5.296,
+  "TW": 3.33,
+  "climb_acc_mps2": 22.88,
+  "climb_acc_g": 2.33,
+  "max_tilt_deg": 72.5,
+  "horiz_acc_mps2": 31.18,
+  "horiz_acc_g": 3.18,
+  "vmax_mps": {
+   "low 0.010": 28.7,
+   "nom 0.020": 20.3,
+   "high 0.030": 16.6
+  },
+  "vmax_kmh": {
+   "low 0.010": 103,
+   "nom 0.020": 73,
+   "high 0.030": 60
+  }
+ },
+ {
+  "mass_case": "C: 100% infill",
+  "mass_kg": 0.207,
+  "thrust_case": "(a) 302 gf total (scaled V^2 D^4)",
+  "thrust_N": 2.966,
+  "TW": 1.46,
+  "climb_acc_mps2": 4.52,
+  "climb_acc_g": 0.46,
+  "max_tilt_deg": 46.8,
+  "horiz_acc_mps2": 10.44,
+  "horiz_acc_g": 1.06,
+  "vmax_mps": {
+   "low 0.010": 18.8,
+   "nom 0.020": 13.3,
+   "high 0.030": 10.8
+  },
+  "vmax_kmh": {
+   "low 0.010": 68,
+   "nom 0.020": 48,
+   "high 0.030": 39
+  }
+ },
+ {
+  "mass_case": "C: 100% infill",
+  "mass_kg": 0.207,
+  "thrust_case": "(b) 540 gf total (3016 reference table, nominal)",
+  "thrust_N": 5.296,
+  "TW": 2.61,
+  "climb_acc_mps2": 15.78,
+  "climb_acc_g": 1.61,
+  "max_tilt_deg": 67.5,
+  "horiz_acc_mps2": 23.63,
+  "horiz_acc_g": 2.41,
+  "vmax_mps": {
+   "low 0.010": 28.3,
+   "nom 0.020": 20.0,
+   "high 0.030": 16.3
+  },
+  "vmax_kmh": {
+   "low 0.010": 102,
+   "nom 0.020": 72,
+   "high 0.030": 59
+  }
+ }
+]

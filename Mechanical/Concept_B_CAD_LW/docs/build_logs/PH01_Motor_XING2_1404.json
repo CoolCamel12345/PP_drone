@@ -10,7 +10,14 @@
    "constraints": 2
   },
   {
-   "sketch": "Sk_shaft",
+   "sketch": "Sk_nub",
+   "solver": 0,
+   "fully_constrained": true,
+   "geometry": 1,
+   "constraints": 2
+  },
+  {
+   "sketch": "Sk_pin",
    "solver": 0,
    "fully_constrained": true,
    "geometry": 1,
@@ -27,14 +34,14 @@
  "solid": {
   "valid": true,
   "solids": 1,
-  "volume_mm3": 5692.239,
+  "volume_mm3": 4158.475,
   "bbox": [
    -9.95,
    -9.95,
-   0.0,
+   -4.0,
    9.95,
    9.95,
-   22.4
+   14.4
   ]
  }
 }

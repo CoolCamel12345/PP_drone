@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-21",
+ "status": "proposed; not hardware-verified",
+ "motor": "iFlight XING2 1404 3000KV (Unibell)",
+ "frame_mount": {"type": "bolt_circle", "count": 4, "thread": "M2", "bcd_mm": 9.0, "equivalent_square_side_mm": 6.364, "hole_radius_mm": 4.5, "thread_depth_mm": null, "confidence": "high (circle), +/-0.3 mm", "supplied_screws": ["M2x5 x4", "M2x7 x4"]},
+ "dimensions_mm": {"body_d": 19.9, "overall_incl_nub_and_pin": 18.4, "base_to_bell_top_face": 13.5, "bell_nub_d": 2.0, "bell_nub_h_derived": 0.9, "prop_boss_h": 2.0, "pin_d": 1.5, "pin_protrusion": 4.0, "pin_side": "base (reading B, medium-low; verify)", "stator_d": 14, "stator_h": 4},
+ "prop_mount": {"bell_pattern": "4x M2 on 5 mm circle", "confidence": "high"},
+ "gemfan_3016_1p5": {"bore_mm": 1.5, "mount": "press-fit/T-mount (retailer)", "centre_thickness_mm": 5.5, "hub_d_mm": null, "screw_holes": "none listed", "mass_g": 1.18},
+ "electrical_claims": {"leads": "3 wires 120 mm 26 AWG", "mass_g_with_wires": 9.1, "voltage": "3S-4S", "peak_current_A": 13.8, "max_power_W": 220.8, "test_prop": "4030 at 16 V"},
+ "cad_recommended": {"motor_h": 13.5, "motor_top_nub_h": 0.9, "motor_pin_below_base_h": 4.0, "motor_shaft_h_above_bell": 0.0, "prop_seat": 0.9, "prop_hub_t": 5.5, "prop_hub_d": "placeholder 9.0", "motor_bcd": 9.0},
+ "cassette_cb05_recommended": {"slots": 4, "slot_axes_deg": [45, 135, 225, 315], "slot_r_inner_mm": 4.5, "slot_r_outer_mm": 6.364, "slot_width_mm": 2.2, "slot_overall_length_mm": 4.06, "cb_width_mm": 4.2, "cb_depth_mm": 1.5, "bore_d_mm": 6.0, "boss_d_mm": 17.5, "motor_clocking": "circle holes on 45 deg diagonals"}
+}

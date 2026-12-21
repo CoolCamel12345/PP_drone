@@ -114,8 +114,8 @@ for n in byn:
         pair[n] = n.replace("Screw_M3x14", "Nut_M3")
     elif n.startswith("Screw_M3x8_hatch"):
         pair[n] = n.replace("Screw_M3x8", "Nut_M3")
-    elif n.startswith("Screw_M2x6_fc"):
-        pair[n] = n.replace("Screw_M2x6", "Nut_M2")
+    elif n.startswith("Screw_M2x7_fc"):
+        pair[n] = n.replace("Screw_M2x7", "Nut_M2")
 holder = {}
 for h in INS["holes"]:
     holder[h["fastener"]] = set([x["part"] for x in h["holes"]]) | {h["parent"]}

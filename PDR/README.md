@@ -4,7 +4,7 @@ Status: **proposed for supervisor review**. Nothing here is an approval, a pass,
 
 | Deliverable | File |
 |---|---|
-| Presentation (96 slides: main body plus appendix (drawing sheets B1-B8, component cards C)) | `PP_Drone_PDR.pptx` |
+| Presentation (104 slides: main body plus appendix (drawing sheets B1-B8, component cards C)) | `PP_Drone_PDR.pptx` |
 | PDF export | `PP_Drone_PDR.pdf` |
 | Engineering BOM workbook (BOM, budget with formulas, shipping, procurement, mass, printed parts, open specs, sources) | `PP_Drone_PDR_BOM.xlsx` |
 | New diagrams (11 PNG) | `figures/diagrams/` |

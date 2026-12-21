@@ -1664,8 +1664,8 @@
    0.92388
   ],
   "global_pos": [
-   -0.0,
    0.0,
+   -0.0,
    -0.0
   ],
   "global_q": [
@@ -1784,7 +1784,7 @@
   "expected_global_pos": [
    46.7,
    46.7,
-   29.9
+   25.4
   ],
   "expected_global_q": [
    0.0,
@@ -1795,7 +1795,7 @@
   "global_pos": [
    46.7,
    46.7,
-   29.9
+   25.4
   ],
   "global_q": [
    0.0,
@@ -2236,15 +2236,15 @@
   "joint_state": "Up-to-date"
  },
  {
-  "name": "Screw_M2x6_motor_FL_0",
-  "part": "HW_M2x6",
+  "name": "Screw_M2x7_motor_FL_0",
+  "part": "HW_M2x7",
   "body": "Screw",
   "parent": "Cassette_FL",
   "group": "Hardware",
   "kind": "hardware",
   "pos_expr": [
-   "motor_pattern/2",
-   "motor_pattern/2",
+   "motor_pattern/2*0.70710678",
+   "motor_pattern/2*0.70710678",
    "m2_cb_depth"
   ],
   "rotz": 0.0,
@@ -2256,7 +2256,7 @@
   ],
   "expected_global_pos": [
    46.7,
-   53.064,
+   51.2,
    7.5
   ],
   "expected_global_q": [
@@ -2267,7 +2267,7 @@
   ],
   "global_pos": [
    46.7,
-   53.064,
+   51.2,
    7.5
   ],
   "global_q": [
@@ -2279,15 +2279,15 @@
   "joint_state": "Up-to-date"
  },
  {
-  "name": "Screw_M2x6_motor_FL_1",
-  "part": "HW_M2x6",
+  "name": "Screw_M2x7_motor_FL_1",
+  "part": "HW_M2x7",
   "body": "Screw",
   "parent": "Cassette_FL",
   "group": "Hardware",
   "kind": "hardware",
   "pos_expr": [
-   "motor_pattern/2",
-   "-motor_pattern/2",
+   "motor_pattern/2*0.70710678",
+   "-motor_pattern/2*0.70710678",
    "m2_cb_depth"
   ],
   "rotz": 0.0,
@@ -2298,7 +2298,7 @@
    8
   ],
   "expected_global_pos": [
-   53.064,
+   51.2,
    46.7,
    7.5
   ],
@@ -2309,50 +2309,7 @@
    0.0
   ],
   "global_pos": [
-   53.064,
-   46.7,
-   7.5
-  ],
-  "global_q": [
-   0.92388,
-   0.382683,
-   0.0,
-   0.0
-  ],
-  "joint_state": "Up-to-date"
- },
- {
-  "name": "Screw_M2x6_motor_FL_2",
-  "part": "HW_M2x6",
-  "body": "Screw",
-  "parent": "Cassette_FL",
-  "group": "Hardware",
-  "kind": "hardware",
-  "pos_expr": [
-   "-motor_pattern/2",
-   "motor_pattern/2",
-   "m2_cb_depth"
-  ],
-  "rotz": 0.0,
-  "flip": true,
-  "explode_offset": [
-   43.840199999999996,
-   43.840199999999996,
-   8
-  ],
-  "expected_global_pos": [
-   40.336,
-   46.7,
-   7.5
-  ],
-  "expected_global_q": [
-   0.92388,
-   0.382683,
-   0.0,
-   0.0
-  ],
-  "global_pos": [
-   40.336,
+   51.2,
    46.7,
    7.5
   ],
@@ -2365,15 +2322,58 @@
   "joint_state": "Up-to-date"
  },
  {
-  "name": "Screw_M2x6_motor_FL_3",
-  "part": "HW_M2x6",
+  "name": "Screw_M2x7_motor_FL_2",
+  "part": "HW_M2x7",
   "body": "Screw",
   "parent": "Cassette_FL",
   "group": "Hardware",
   "kind": "hardware",
   "pos_expr": [
-   "-motor_pattern/2",
-   "-motor_pattern/2",
+   "-motor_pattern/2*0.70710678",
+   "motor_pattern/2*0.70710678",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   43.840199999999996,
+   43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   42.2,
+   46.7,
+   7.5
+  ],
+  "expected_global_q": [
+   0.92388,
+   0.382683,
+   0.0,
+   0.0
+  ],
+  "global_pos": [
+   42.2,
+   46.7,
+   7.5
+  ],
+  "global_q": [
+   0.92388,
+   0.382683,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x7_motor_FL_3",
+  "part": "HW_M2x7",
+  "body": "Screw",
+  "parent": "Cassette_FL",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-motor_pattern/2*0.70710678",
+   "-motor_pattern/2*0.70710678",
    "m2_cb_depth"
   ],
   "rotz": 0.0,
@@ -2385,7 +2385,7 @@
   ],
   "expected_global_pos": [
    46.7,
-   40.336,
+   42.2,
    7.5
   ],
   "expected_global_q": [
@@ -2396,7 +2396,7 @@
   ],
   "global_pos": [
    46.7,
-   40.336,
+   42.2,
    7.5
   ],
   "global_q": [
@@ -2558,7 +2558,7 @@
   "expected_global_pos": [
    46.7,
    -46.7,
-   29.9
+   25.4
   ],
   "expected_global_q": [
    0.0,
@@ -2569,7 +2569,7 @@
   "global_pos": [
    46.7,
    -46.7,
-   29.9
+   25.4
   ],
   "global_q": [
    0.0,
@@ -3010,15 +3010,15 @@
   "joint_state": "Up-to-date"
  },
  {
-  "name": "Screw_M2x6_motor_FR_0",
-  "part": "HW_M2x6",
+  "name": "Screw_M2x7_motor_FR_0",
+  "part": "HW_M2x7",
   "body": "Screw",
   "parent": "Cassette_FR",
   "group": "Hardware",
   "kind": "hardware",
   "pos_expr": [
-   "motor_pattern/2",
-   "motor_pattern/2",
+   "motor_pattern/2*0.70710678",
+   "motor_pattern/2*0.70710678",
    "m2_cb_depth"
   ],
   "rotz": 0.0,
@@ -3029,7 +3029,7 @@
    8
   ],
   "expected_global_pos": [
-   53.064,
+   51.2,
    -46.7,
    7.5
   ],
@@ -3040,7 +3040,7 @@
    -0.0
   ],
   "global_pos": [
-   53.064,
+   51.2,
    -46.7,
    7.5
   ],
@@ -3053,15 +3053,15 @@
   "joint_state": "Up-to-date"
  },
  {
-  "name": "Screw_M2x6_motor_FR_1",
-  "part": "HW_M2x6",
+  "name": "Screw_M2x7_motor_FR_1",
+  "part": "HW_M2x7",
   "body": "Screw",
   "parent": "Cassette_FR",
   "group": "Hardware",
   "kind": "hardware",
   "pos_expr": [
-   "motor_pattern/2",
-   "-motor_pattern/2",
+   "motor_pattern/2*0.70710678",
+   "-motor_pattern/2*0.70710678",
    "m2_cb_depth"
   ],
   "rotz": 0.0,
@@ -3073,7 +3073,7 @@
   ],
   "expected_global_pos": [
    46.7,
-   -53.064,
+   -51.2,
    7.5
   ],
   "expected_global_q": [
@@ -3084,7 +3084,7 @@
   ],
   "global_pos": [
    46.7,
-   -53.064,
+   -51.2,
    7.5
   ],
   "global_q": [
@@ -3096,15 +3096,15 @@
   "joint_state": "Up-to-date"
  },
  {
-  "name": "Screw_M2x6_motor_FR_2",
-  "part": "HW_M2x6",
+  "name": "Screw_M2x7_motor_FR_2",
+  "part": "HW_M2x7",
   "body": "Screw",
   "parent": "Cassette_FR",
   "group": "Hardware",
   "kind": "hardware",
   "pos_expr": [
-   "-motor_pattern/2",
-   "motor_pattern/2",
+   "-motor_pattern/2*0.70710678",
+   "motor_pattern/2*0.70710678",
    "m2_cb_depth"
   ],
   "rotz": 0.0,
@@ -3116,7 +3116,7 @@
   ],
   "expected_global_pos": [
    46.7,
-   -40.336,
+   -42.2,
    7.5
   ],
   "expected_global_q": [
@@ -3127,7 +3127,7 @@
   ],
   "global_pos": [
    46.7,
-   -40.336,
+   -42.2,
    7.5
   ],
   "global_q": [
@@ -3139,15 +3139,15 @@
   "joint_state": "Up-to-date"
  },
  {
-  "name": "Screw_M2x6_motor_FR_3",
-  "part": "HW_M2x6",
+  "name": "Screw_M2x7_motor_FR_3",
+  "part": "HW_M2x7",
   "body": "Screw",
   "parent": "Cassette_FR",
   "group": "Hardware",
   "kind": "hardware",
   "pos_expr": [
-   "-motor_pattern/2",
-   "-motor_pattern/2",
+   "-motor_pattern/2*0.70710678",
+   "-motor_pattern/2*0.70710678",
    "m2_cb_depth"
   ],
   "rotz": 0.0,
@@ -3158,7 +3158,7 @@
    8
   ],
   "expected_global_pos": [
-   40.336,
+   42.2,
    -46.7,
    7.5
   ],
@@ -3169,7 +3169,7 @@
    -0.0
   ],
   "global_pos": [
-   40.336,
+   42.2,
    -46.7,
    7.5
   ],
@@ -3212,7 +3212,7 @@
    -0.382683
   ],
   "global_pos": [
-   0.0,
+   -0.0,
    0.0,
    -0.0
   ],
@@ -3332,7 +3332,7 @@
   "expected_global_pos": [
    -46.7,
    -46.7,
-   29.9
+   25.4
   ],
   "expected_global_q": [
    0.0,
@@ -3343,7 +3343,7 @@
   "global_pos": [
    -46.7,
    -46.7,
-   29.9
+   25.4
   ],
   "global_q": [
    0.0,
@@ -3784,15 +3784,15 @@
   "joint_state": "Up-to-date"
  },
  {
-  "name": "Screw_M2x6_motor_RR_0",
-  "part": "HW_M2x6",
+  "name": "Screw_M2x7_motor_RR_0",
+  "part": "HW_M2x7",
   "body": "Screw",
   "parent": "Cassette_RR",
   "group": "Hardware",
   "kind": "hardware",
   "pos_expr": [
-   "motor_pattern/2",
-   "motor_pattern/2",
+   "motor_pattern/2*0.70710678",
+   "motor_pattern/2*0.70710678",
    "m2_cb_depth"
   ],
   "rotz": 0.0,
@@ -3804,7 +3804,7 @@
   ],
   "expected_global_pos": [
    -46.7,
-   -53.064,
+   -51.2,
    7.5
   ],
   "expected_global_q": [
@@ -3815,7 +3815,7 @@
   ],
   "global_pos": [
    -46.7,
-   -53.064,
+   -51.2,
    7.5
   ],
   "global_q": [
@@ -3827,15 +3827,15 @@
   "joint_state": "Up-to-date"
  },
  {
-  "name": "Screw_M2x6_motor_RR_1",
-  "part": "HW_M2x6",
+  "name": "Screw_M2x7_motor_RR_1",
+  "part": "HW_M2x7",
   "body": "Screw",
   "parent": "Cassette_RR",
   "group": "Hardware",
   "kind": "hardware",
   "pos_expr": [
-   "motor_pattern/2",
-   "-motor_pattern/2",
+   "motor_pattern/2*0.70710678",
+   "-motor_pattern/2*0.70710678",
    "m2_cb_depth"
   ],
   "rotz": 0.0,
@@ -3846,7 +3846,7 @@
    8
   ],
   "expected_global_pos": [
-   -53.064,
+   -51.2,
    -46.7,
    7.5
   ],
@@ -3857,50 +3857,7 @@
    -0.0
   ],
   "global_pos": [
-   -53.064,
-   -46.7,
-   7.5
-  ],
-  "global_q": [
-   -0.382683,
-   0.92388,
-   0.0,
-   0.0
-  ],
-  "joint_state": "Up-to-date"
- },
- {
-  "name": "Screw_M2x6_motor_RR_2",
-  "part": "HW_M2x6",
-  "body": "Screw",
-  "parent": "Cassette_RR",
-  "group": "Hardware",
-  "kind": "hardware",
-  "pos_expr": [
-   "-motor_pattern/2",
-   "motor_pattern/2",
-   "m2_cb_depth"
-  ],
-  "rotz": 0.0,
-  "flip": true,
-  "explode_offset": [
-   -43.840199999999996,
-   -43.840199999999996,
-   8
-  ],
-  "expected_global_pos": [
-   -40.336,
-   -46.7,
-   7.5
-  ],
-  "expected_global_q": [
-   -0.382683,
-   0.92388,
-   0.0,
-   -0.0
-  ],
-  "global_pos": [
-   -40.336,
+   -51.2,
    -46.7,
    7.5
   ],
@@ -3913,15 +3870,58 @@
   "joint_state": "Up-to-date"
  },
  {
-  "name": "Screw_M2x6_motor_RR_3",
-  "part": "HW_M2x6",
+  "name": "Screw_M2x7_motor_RR_2",
+  "part": "HW_M2x7",
   "body": "Screw",
   "parent": "Cassette_RR",
   "group": "Hardware",
   "kind": "hardware",
   "pos_expr": [
-   "-motor_pattern/2",
-   "-motor_pattern/2",
+   "-motor_pattern/2*0.70710678",
+   "motor_pattern/2*0.70710678",
+   "m2_cb_depth"
+  ],
+  "rotz": 0.0,
+  "flip": true,
+  "explode_offset": [
+   -43.840199999999996,
+   -43.840199999999996,
+   8
+  ],
+  "expected_global_pos": [
+   -42.2,
+   -46.7,
+   7.5
+  ],
+  "expected_global_q": [
+   -0.382683,
+   0.92388,
+   0.0,
+   -0.0
+  ],
+  "global_pos": [
+   -42.2,
+   -46.7,
+   7.5
+  ],
+  "global_q": [
+   -0.382683,
+   0.92388,
+   0.0,
+   0.0
+  ],
+  "joint_state": "Up-to-date"
+ },
+ {
+  "name": "Screw_M2x7_motor_RR_3",
+  "part": "HW_M2x7",
+  "body": "Screw",
+  "parent": "Cassette_RR",
+  "group": "Hardware",
+  "kind": "hardware",
+  "pos_expr": [
+   "-motor_pattern/2*0.70710678",
+   "-motor_pattern/2*0.70710678",
    "m2_cb_depth"
   ],
   "rotz": 0.0,
@@ -3933,7 +3933,7 @@
   ],
   "expected_global_pos": [
    -46.7,
-   -40.336,
+   -42.2,
    7.5
   ],
   "expected_global_q": [
@@ -3944,7 +3944,7 @@
   ],
   "global_pos": [
    -46.7,
-   -40.336,
+   -42.2,
    7.5
   ],
   "global_q": [
@@ -3987,7 +3987,7 @@
   ],
   "global_pos": [
    0.0,
-   0.0,
+   -0.0,
    -0.0
   ],
   "global_q": [
@@ -4106,7 +4106,7 @@
   "expected_global_pos": [
    -46.7,
    46.7,
-   29.9
+   25.4
   ],
   "expected_global_q": [
    0.0,
@@ -4117,7 +4117,7 @@
   "global_pos": [
    -46.7,
    46.7,
-   29.9
+   25.4
   ],
   "global_q": [
    0.0,
@@ -4461,7 +4461,7 @@
   "global_pos": [
    -36.8005,
    36.8005,
-   0.0
+   -0.0
   ],
   "global_q": [
    0.0,
@@ -4547,7 +4547,7 @@
   "global_pos": [
    -56.5995,
    56.5995,
-   0.0
+   -0.0
   ],
   "global_q": [
    0.0,
@@ -4558,15 +4558,15 @@
   "joint_state": "Up-to-date"
  },
  {
-  "name": "Screw_M2x6_motor_RL_0",
-  "part": "HW_M2x6",
+  "name": "Screw_M2x7_motor_RL_0",
+  "part": "HW_M2x7",
   "body": "Screw",
   "parent": "Cassette_RL",
   "group": "Hardware",
   "kind": "hardware",
   "pos_expr": [
-   "motor_pattern/2",
-   "motor_pattern/2",
+   "motor_pattern/2*0.70710678",
+   "motor_pattern/2*0.70710678",
    "m2_cb_depth"
   ],
   "rotz": 0.0,
@@ -4577,7 +4577,7 @@
    8
   ],
   "expected_global_pos": [
-   -53.064,
+   -51.2,
    46.7,
    7.5
   ],
@@ -4588,7 +4588,7 @@
    0.0
   ],
   "global_pos": [
-   -53.064,
+   -51.2,
    46.7,
    7.5
   ],
@@ -4601,15 +4601,15 @@
   "joint_state": "Up-to-date"
  },
  {
-  "name": "Screw_M2x6_motor_RL_1",
-  "part": "HW_M2x6",
+  "name": "Screw_M2x7_motor_RL_1",
+  "part": "HW_M2x7",
   "body": "Screw",
   "parent": "Cassette_RL",
   "group": "Hardware",
   "kind": "hardware",
   "pos_expr": [
-   "motor_pattern/2",
-   "-motor_pattern/2",
+   "motor_pattern/2*0.70710678",
+   "-motor_pattern/2*0.70710678",
    "m2_cb_depth"
   ],
   "rotz": 0.0,
@@ -4621,7 +4621,7 @@
   ],
   "expected_global_pos": [
    -46.7,
-   53.064,
+   51.2,
    7.5
   ],
   "expected_global_q": [
@@ -4632,7 +4632,7 @@
   ],
   "global_pos": [
    -46.7,
-   53.064,
+   51.2,
    7.5
   ],
   "global_q": [
@@ -4644,15 +4644,15 @@
   "joint_state": "Up-to-date"
  },
  {
-  "name": "Screw_M2x6_motor_RL_2",
-  "part": "HW_M2x6",
+  "name": "Screw_M2x7_motor_RL_2",
+  "part": "HW_M2x7",
   "body": "Screw",
   "parent": "Cassette_RL",
   "group": "Hardware",
   "kind": "hardware",
   "pos_expr": [
-   "-motor_pattern/2",
-   "motor_pattern/2",
+   "-motor_pattern/2*0.70710678",
+   "motor_pattern/2*0.70710678",
    "m2_cb_depth"
   ],
   "rotz": 0.0,
@@ -4664,7 +4664,7 @@
   ],
   "expected_global_pos": [
    -46.7,
-   40.336,
+   42.2,
    7.5
   ],
   "expected_global_q": [
@@ -4675,7 +4675,7 @@
   ],
   "global_pos": [
    -46.7,
-   40.336,
+   42.2,
    7.5
   ],
   "global_q": [
@@ -4687,15 +4687,15 @@
   "joint_state": "Up-to-date"
  },
  {
-  "name": "Screw_M2x6_motor_RL_3",
-  "part": "HW_M2x6",
+  "name": "Screw_M2x7_motor_RL_3",
+  "part": "HW_M2x7",
   "body": "Screw",
   "parent": "Cassette_RL",
   "group": "Hardware",
   "kind": "hardware",
   "pos_expr": [
-   "-motor_pattern/2",
-   "-motor_pattern/2",
+   "-motor_pattern/2*0.70710678",
+   "-motor_pattern/2*0.70710678",
    "m2_cb_depth"
   ],
   "rotz": 0.0,
@@ -4706,7 +4706,7 @@
    8
   ],
   "expected_global_pos": [
-   -40.336,
+   -42.2,
    46.7,
    7.5
   ],
@@ -4717,7 +4717,7 @@
    0.0
   ],
   "global_pos": [
-   -40.336,
+   -42.2,
    46.7,
    7.5
   ],

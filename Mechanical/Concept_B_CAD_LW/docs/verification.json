@@ -6,7 +6,7 @@
  "joints": 109,
  "asm_invalid": [],
  "explode": {
-  "diag_factor0": 250.65,
+  "diag_factor0": 249.4,
   "diag_factor1": 423.44,
   "toggles": true
  },
@@ -65,31 +65,31 @@
    "bodies": 1,
    "solids": 1,
    "valid": true,
-   "volume_mm3": 4284.104,
+   "volume_mm3": 4302.899,
    "feature_errors": [],
    "sketches_fully_constrained": true,
-   "step_volume_mm3": 4284.104,
+   "step_volume_mm3": 4302.899,
    "step_vol_err_pct": 0.0,
    "step_ok": true,
    "stl": "stl/CB04_Arm.stl",
    "stl_watertight_solid": true,
-   "stl_facets": 1620,
+   "stl_facets": 1624,
    "stl_vol_err_pct": 0.009
   },
   "CB05_MotorCassette": {
    "bodies": 1,
    "solids": 1,
    "valid": true,
-   "volume_mm3": 1908.881,
+   "volume_mm3": 1906.046,
    "feature_errors": [],
    "sketches_fully_constrained": true,
-   "step_volume_mm3": 1908.881,
+   "step_volume_mm3": 1906.046,
    "step_vol_err_pct": 0.0,
    "step_ok": true,
    "stl": "stl/CB05_MotorCassette.stl",
    "stl_watertight_solid": true,
-   "stl_facets": 3080,
-   "stl_vol_err_pct": 0.001
+   "stl_facets": 1216,
+   "stl_vol_err_pct": 0.029
   },
   "CB06_ArmClampPlate": {
    "bodies": 1,
@@ -162,6 +162,21 @@
    "step_vol_err_pct": 0.0,
    "step_ok": true,
    "stl": "stl/reference_nonprinted/HW_M2x6.stl",
+   "stl_watertight_solid": true,
+   "stl_facets": 500,
+   "stl_vol_err_pct": 0.166
+  },
+  "HW_M2x7": {
+   "bodies": 1,
+   "solids": 1,
+   "valid": true,
+   "volume_mm3": 36.735,
+   "feature_errors": [],
+   "sketches_fully_constrained": true,
+   "step_volume_mm3": 36.735,
+   "step_vol_err_pct": 0.0,
+   "step_ok": true,
+   "stl": "stl/reference_nonprinted/HW_M2x7.stl",
    "stl_watertight_solid": true,
    "stl_facets": 500,
    "stl_vol_err_pct": 0.166
@@ -260,16 +275,16 @@
    "bodies": 1,
    "solids": 1,
    "valid": true,
-   "volume_mm3": 5692.239,
+   "volume_mm3": 4158.475,
    "feature_errors": [],
    "sketches_fully_constrained": true,
-   "step_volume_mm3": 5692.239,
+   "step_volume_mm3": 4158.475,
    "step_vol_err_pct": 0.0,
    "step_ok": true,
    "stl": "stl/reference_nonprinted/PH01_Motor_XING2_1404.stl",
    "stl_watertight_solid": true,
-   "stl_facets": 1508,
-   "stl_vol_err_pct": 0.167
+   "stl_facets": 1760,
+   "stl_vol_err_pct": 0.165
   },
   "PH02_Prop_Hurricane3016": {
    "bodies": 1,
@@ -365,6 +380,6 @@
  "assembly_step": {
   "solids": 110,
   "valid": true,
-  "volume_mm3": 151671.1
+  "volume_mm3": 145650.1
  }
 }

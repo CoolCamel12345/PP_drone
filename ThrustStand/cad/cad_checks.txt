@@ -1,0 +1,22 @@
+base_mast: valid=True solids=1 shells=1 volume=355102.4 mm3 (355.1 cm3) bbox_assembly=(140.0,160.0,130.0) print_bbox=(140.0,160.0,130.0) mesh_isSolid=True nonmanifold=False tris=2316
+motor_plate: valid=True solids=1 shells=1 volume=13251.6 mm3 (13.3 cm3) bbox_assembly=(7.0,40.0,52.0) print_bbox=(52.0,40.0,7.0) mesh_isSolid=True nonmanifold=False tris=1744
+guard_frame: valid=True solids=1 shells=1 volume=100765.5 mm3 (100.8 cm3) bbox_assembly=(107.0,110.0,160.0) print_bbox=(107.0,160.0,110.0) mesh_isSolid=True nonmanifold=False tris=3490
+grille_front: valid=True solids=1 shells=1 volume=14540.5 mm3 (14.5 cm3) bbox_assembly=(3.0,110.0,110.0) print_bbox=(110.0,110.0,3.0) mesh_isSolid=True nonmanifold=False tris=3976
+grille_rear: valid=True solids=1 shells=1 volume=13373.7 mm3 (13.4 cm3) bbox_assembly=(3.0,110.0,110.0) print_bbox=(110.0,110.0,3.0) mesh_isSolid=True nonmanifold=False tris=4320
+tray: valid=True solids=1 shells=1 volume=19103.2 mm3 (19.1 cm3) bbox_assembly=(66.0,50.0,28.0) print_bbox=(66.0,50.0,28.0) mesh_isSolid=True nonmanifold=False tris=736
+
+axis height above table z_ax=195.0 mm = 2.55 D; disc lowest tip 156.8 mm = 2.05 D (D=76.5)
+interference / clearance (mm, 0 volume = no overlap):
+grille_front: solid fraction inside bore r<46 = 0.30 (open 0.70)
+grille_rear: solid fraction inside bore r<46 = 0.24 (open 0.76)
+key clearances (mm):
+  PH_prop      vs guard_frame    11.75
+  PH_prop      vs grille_front   25.00
+  PH_prop      vs grille_rear    7.00
+  motor_plate  vs guard_frame    14.27
+  PH_loadcell  vs guard_frame    13.65
+  motor_plate  vs grille_rear    4.30
+  PH_motor     vs grille_rear    4.05
+  motor_plate  vs base_mast      35.36
+  PH_prop      vs motor_plate    14.30
+bar top z=186.0, motor axis z=195.0, fixed-end hole z=[112.0, 122.0], free-end hole z=[180.0, 170.0]
