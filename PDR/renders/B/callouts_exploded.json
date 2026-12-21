@@ -1,0 +1,174 @@
+{
+ "view": "exploded",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "callouts": [
+  {
+   "part": "B_plate_top",
+   "label": "Top plate",
+   "x": 960.7,
+   "y": 438.9,
+   "world_mm": [
+    0.0,
+    0.0,
+    48.5
+   ]
+  },
+  {
+   "part": "B_plate_bottom",
+   "label": "Bottom plate",
+   "x": 960.7,
+   "y": 708.7,
+   "world_mm": [
+    0.0,
+    0.0,
+    -34.5
+   ]
+  },
+  {
+   "part": "B_arm_FR",
+   "label": "Arm (replaceable)",
+   "x": 980.0,
+   "y": 621.4,
+   "world_mm": [
+    56.77,
+    -56.77,
+    16.0
+   ]
+  },
+  {
+   "part": "B_motor_cassette_FR",
+   "label": "Motor cassette",
+   "x": 987.7,
+   "y": 553.8,
+   "world_mm": [
+    76.39,
+    -76.39,
+    42.5
+   ]
+  },
+  {
+   "part": "B_motor_FR",
+   "label": "Motor (placeholder)",
+   "x": 979.6,
+   "y": 413.7,
+   "world_mm": [
+    54.67,
+    -54.67,
+    73.3
+   ]
+  },
+  {
+   "part": "B_prop_FR",
+   "label": "Propeller (placeholder)",
+   "x": 979.8,
+   "y": 256.7,
+   "world_mm": [
+    54.67,
+    -54.67,
+    116.0
+   ]
+  },
+  {
+   "part": "B_FC_ESC_stack_PLACEHOLDER",
+   "label": "FC/ESC stack (placeholder)",
+   "x": 960.7,
+   "y": 319.2,
+   "world_mm": [
+    0.0,
+    0.0,
+    84.2
+   ]
+  },
+  {
+   "part": "B_service_hatch",
+   "label": "Service hatch",
+   "x": 960.8,
+   "y": 216.6,
+   "world_mm": [
+    0.0,
+    0.0,
+    114.25
+   ]
+  },
+  {
+   "part": "B_battery_tray",
+   "label": "Battery tray",
+   "x": 960.7,
+   "y": 795.6,
+   "world_mm": [
+    0.0,
+    0.0,
+    -62.0
+   ]
+  },
+  {
+   "part": "B_battery_PLACEHOLDER_64x28x20",
+   "label": "Battery (placeholder)",
+   "x": 813.4,
+   "y": 752.6,
+   "world_mm": [
+    -61.5,
+    0.0,
+    -61.9
+   ]
+  },
+  {
+   "part": "B_battery_strap",
+   "label": "Battery strap",
+   "x": 861.5,
+   "y": 805.9,
+   "world_mm": [
+    -41.0,
+    0.0,
+    -74.8
+   ]
+  },
+  {
+   "part": "B_skid_R",
+   "label": "Skid",
+   "x": 801.5,
+   "y": 992.7,
+   "world_mm": [
+    0.0,
+    -70.0,
+    -104.0
+   ]
+  },
+  {
+   "part": "B_skid_strut_RF",
+   "label": "Skid strut",
+   "x": 905.0,
+   "y": 890.6,
+   "world_mm": [
+    28.0,
+    -56.0,
+    -69.5
+   ]
+  },
+  {
+   "part": "B_standoff_1",
+   "label": "M3 standoff",
+   "x": 1003.5,
+   "y": 649.7,
+   "world_mm": [
+    27.0,
+    -12.0,
+    -8.0
+   ]
+  },
+  {
+   "part": "B_clamp_screw_FR_27",
+   "label": "Arm-clamp screw",
+   "x": 967.0,
+   "y": 394.8,
+   "world_mm": [
+    19.09,
+    -19.09,
+    67.58
+   ]
+  }
+ ]
+}

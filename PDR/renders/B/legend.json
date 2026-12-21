@@ -1,0 +1,137 @@
+[
+ {
+  "number": 1,
+  "part": "B_plate_top",
+  "label": "Top plate",
+  "material_process": "PLA, FDM printed flat plate, 3 mm (assumed)",
+  "status": "concept geometry; printed-part candidate",
+  "in_hero": true,
+  "in_exploded": true
+ },
+ {
+  "number": 2,
+  "part": "B_plate_bottom",
+  "label": "Bottom plate",
+  "material_process": "PLA, FDM printed flat plate, 3 mm (assumed)",
+  "status": "concept geometry; printed-part candidate",
+  "in_hero": true,
+  "in_exploded": true
+ },
+ {
+  "number": 3,
+  "part": "B_arm_FR",
+  "label": "Arm (replaceable)",
+  "material_process": "PLA, FDM printed, 6 mm clamped between plates",
+  "status": "concept geometry; printed-part candidate",
+  "in_hero": true,
+  "in_exploded": true
+ },
+ {
+  "number": 4,
+  "part": "B_motor_cassette_FR",
+  "label": "Motor cassette",
+  "material_process": "PLA, FDM printed bolt-on mount, 3 mm",
+  "status": "concept geometry; printed-part candidate",
+  "in_hero": true,
+  "in_exploded": true
+ },
+ {
+  "number": 5,
+  "part": "B_motor_FR",
+  "label": "Motor",
+  "material_process": "Purchased; iFlight XING2 1404 3000KV envelope (BOM.md)",
+  "status": "placeholder envelope; candidate part, interface unconfirmed",
+  "in_hero": true,
+  "in_exploded": true
+ },
+ {
+  "number": 6,
+  "part": "B_prop_FR",
+  "label": "Propeller",
+  "material_process": "Purchased; Gemfan Hurricane 3016 tri-blade (BOM.md)",
+  "status": "placeholder blade geometry; candidate part",
+  "in_hero": true,
+  "in_exploded": true
+ },
+ {
+  "number": 7,
+  "part": "B_FC_ESC_stack_PLACEHOLDER",
+  "label": "FC/ESC stack",
+  "material_process": "Purchased; BETAFPV F4 AIO candidate, 26 mm pattern (BOM.md)",
+  "status": "placeholder 32x32 board; outline unconfirmed",
+  "in_hero": false,
+  "in_exploded": true
+ },
+ {
+  "number": 8,
+  "part": "B_service_hatch",
+  "label": "Service hatch",
+  "material_process": "PLA, FDM printed cover with vents, 4x captive M3",
+  "status": "concept geometry; printed-part candidate",
+  "in_hero": true,
+  "in_exploded": true
+ },
+ {
+  "number": 9,
+  "part": "B_battery_tray",
+  "label": "Battery tray",
+  "material_process": "PLA, FDM printed underslung cradle",
+  "status": "concept geometry; printed-part candidate",
+  "in_hero": true,
+  "in_exploded": true
+ },
+ {
+  "number": 10,
+  "part": "B_battery_PLACEHOLDER_64x28x20",
+  "label": "Battery",
+  "material_process": "Purchased; 3S 650 mAh LiPo candidate (BOM.md)",
+  "status": "placeholder 64x28x20 envelope; measure delivered pack",
+  "in_hero": false,
+  "in_exploded": true
+ },
+ {
+  "number": 11,
+  "part": "B_battery_strap",
+  "label": "Battery strap",
+  "material_process": "Elastic/hook-loop strap (generic)",
+  "status": "placeholder; not selected",
+  "in_hero": false,
+  "in_exploded": true
+ },
+ {
+  "number": 12,
+  "part": "B_skid_R",
+  "label": "Skid",
+  "material_process": "Bolt-on tube, PLA or rod (material TBD)",
+  "status": "concept geometry; material TBD",
+  "in_hero": true,
+  "in_exploded": true
+ },
+ {
+  "number": 13,
+  "part": "B_skid_strut_RF",
+  "label": "Skid strut",
+  "material_process": "PLA, FDM printed, bolted to bottom plate",
+  "status": "concept geometry; printed-part candidate",
+  "in_hero": true,
+  "in_exploded": true
+ },
+ {
+  "number": 14,
+  "part": "B_standoff_1",
+  "label": "M3 standoff",
+  "material_process": "Hex standoff between plates (generic M3)",
+  "status": "placeholder; length/material TBD",
+  "in_hero": false,
+  "in_exploded": true
+ },
+ {
+  "number": 15,
+  "part": "B_clamp_screw_FR_27",
+  "label": "Arm-clamp screw",
+  "material_process": "M3 socket-head cap screw (generic)",
+  "status": "placeholder; length TBD with print tolerances",
+  "in_hero": true,
+  "in_exploded": true
+ }
+]

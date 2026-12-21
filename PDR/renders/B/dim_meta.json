@@ -1,0 +1,105 @@
+{
+ "geometry_mm": {
+  "motor_diagonal": 132.0,
+  "prop_disc_diameter": 76.66,
+  "plate_thickness_bottom": 3.0,
+  "plate_thickness_top": 3.0,
+  "plate_spacing": 6.0,
+  "span_x": 170.0,
+  "span_y": 170.0,
+  "height": 70.9,
+  "z_bottom_plate": [
+   -2.0,
+   1.0
+  ],
+  "z_top_plate": [
+   7.0,
+   10.0
+  ],
+  "zmin": -37.0,
+  "zmax": 33.9,
+  "motor_FL_xy": [
+   46.67,
+   46.67
+  ],
+  "motor_RR_xy": [
+   -46.67,
+   -46.67
+  ],
+  "prop_FL_center_xy": [
+   46.67,
+   46.67
+  ],
+  "prop_R_swept": 38.33
+ },
+ "note": "Prop swept-disc diameter = 2 x max blade-tip radius about hub axis (placeholder prop mesh); span = 2 x (motor offset + tip radius), independent of blade pose",
+ "top": {
+  "origin_px": [
+   928.7,
+   540.0
+  ],
+  "px_per_100mm_x": [
+   369.20000000000005,
+   0.0
+  ],
+  "px_per_100mm_y": [
+   0.0,
+   -369.2
+  ],
+  "px_per_100mm_z": [
+   0.0,
+   0.0
+  ],
+  "resolution": [
+   1920,
+   1080
+  ],
+  "ortho_scale": 520.0
+ },
+ "side": {
+  "origin_px": [
+   919.3,
+   532.6
+  ],
+  "px_per_100mm_x": [
+   480.0,
+   0.0
+  ],
+  "px_per_100mm_y": [
+   0.0,
+   0.0
+  ],
+  "px_per_100mm_z": [
+   0.0,
+   -480.0
+  ],
+  "resolution": [
+   1920,
+   1080
+  ],
+  "ortho_scale": 400.0
+ },
+ "front": {
+  "origin_px": [
+   960.0,
+   527.6
+  ],
+  "px_per_100mm_x": [
+   0.0,
+   0.0
+  ],
+  "px_per_100mm_y": [
+   800.0,
+   0.0
+  ],
+  "px_per_100mm_z": [
+   0.0,
+   -800.0
+  ],
+  "resolution": [
+   1920,
+   1080
+  ],
+  "ortho_scale": 240.0
+ }
+}

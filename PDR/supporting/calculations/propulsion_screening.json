@@ -1,0 +1,74 @@
+{
+ "mass_total_g": [
+  137.5,
+  178.4
+ ],
+ "frame_mass_100pct_g": 75.12,
+ "hover_thrust_per_motor_gf": [
+  34.4,
+  44.6
+ ],
+ "hover_over_lowest_published_row": [
+  0.18,
+  0.24
+ ],
+ "screening_scaled_max_thrust": {
+  "11.1 V": {
+   "per_motor_gf": 75.6,
+   "total_gf": 302.4,
+   "twr_range": [
+    1.7,
+    2.2
+   ]
+  },
+  "12.6 V": {
+   "per_motor_gf": 97.4,
+   "total_gf": 389.7,
+   "twr_range": [
+    2.18,
+    2.83
+   ]
+  }
+ },
+ "scaling_factor_D4": 0.3213,
+ "hover_power": {
+  "ideal_W": [
+   7.4,
+   10.9
+  ],
+  "electrical_W": [
+   17.9,
+   51.0
+  ],
+  "current_A_at_11p1V": [
+   1.61,
+   4.6
+  ],
+  "avg_C_rate": [
+   2.5,
+   7.1
+  ],
+  "battery_energy_Wh": 7.21,
+  "usable_Wh": [
+   5.05,
+   5.77
+  ],
+  "endurance_min": [
+   5.9,
+   19.4
+  ],
+  "energy_for_30s_hover_Wh": 0.425,
+  "assumptions": "FoM*eta total 0.22-0.45; avionics 1.5 W; usable energy 70-80% of nominal"
+ },
+ "esc_check": {
+  "motor_peak_A_published": 13.8,
+  "esc_cont_A": 20,
+  "esc_peak_A": 25,
+  "note": "Published motor peak 13.8 A is on a larger prop at 16 V; below the 20 A continuous rating for one channel. 3S with a 3-inch prop expected lower but UNVERIFIED; ESC rating basis (per channel) not stated by the maker."
+ },
+ "battery_check": {
+  "label": "80C x 0.65 Ah = 52 A (seller label, not evidence)",
+  "peak_demand_if_all_motors_at_13p8A_A": 55.2,
+  "note": "Illustrative only: four motors at the published 4S/4-inch peak would exceed the label; irrelevant to 3S/3-inch operation but shows why exact-pair measurement is required."
+ }
+}

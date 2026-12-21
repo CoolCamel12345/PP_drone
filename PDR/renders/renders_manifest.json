@@ -1,0 +1,114 @@
+[
+ {
+  "filename": "PDR/renders/B/hero.png",
+  "caption": "Concept B three-quarter hero render (studio, Cycles)",
+  "classification": "engineered-geometry",
+  "source_script": "PDR/scripts/blender/pdr_render_B.py",
+  "details": "pdr_render_B.py"
+ },
+ {
+  "filename": "PDR/renders/B/hero_annotated.png",
+  "caption": "Concept B hero with numbered callouts (legend.json)",
+  "classification": "engineered-geometry",
+  "source_script": "PDR/scripts/blender/pdr_render_B.py",
+  "details": "pdr_render_B.py + pdr_annotate_B.py"
+ },
+ {
+  "filename": "PDR/renders/B/front.png",
+  "caption": "Front view along nose axis (orthographic)",
+  "classification": "engineered-geometry",
+  "source_script": "PDR/scripts/blender/pdr_render_B.py",
+  "details": "pdr_render_B.py"
+ },
+ {
+  "filename": "PDR/renders/B/top.png",
+  "caption": "Top view (orthographic)",
+  "classification": "engineered-geometry",
+  "source_script": "PDR/scripts/blender/pdr_render_B.py",
+  "details": "pdr_render_B.py"
+ },
+ {
+  "filename": "PDR/renders/B/side.png",
+  "caption": "Side view (orthographic)",
+  "classification": "engineered-geometry",
+  "source_script": "PDR/scripts/blender/pdr_render_B.py",
+  "details": "pdr_render_B.py"
+ },
+ {
+  "filename": "PDR/renders/B/dim_top.png",
+  "caption": "Top view with dimensions measured from the Blender concept geometry; hardware dims placeholders",
+  "classification": "engineered-geometry",
+  "source_script": "PDR/scripts/blender/pdr_render_B.py",
+  "details": "pdr_render_B.py + pdr_annotate_B.py"
+ },
+ {
+  "filename": "PDR/renders/B/dim_side.png",
+  "caption": "Side view with plate thickness/spacing, height, span; hardware dims placeholders",
+  "classification": "engineered-geometry",
+  "source_script": "PDR/scripts/blender/pdr_render_B.py",
+  "details": "pdr_render_B.py + pdr_annotate_B.py"
+ },
+ {
+  "filename": "PDR/renders/B/exploded.png",
+  "caption": "Exploded assembly (explode offsets are presentation offsets, not assembly sequence)",
+  "classification": "engineered-geometry",
+  "source_script": "PDR/scripts/blender/pdr_render_B.py",
+  "details": "pdr_render_B.py"
+ },
+ {
+  "filename": "PDR/renders/B/exploded_annotated.png",
+  "caption": "Exploded assembly with numbered callouts",
+  "classification": "engineered-geometry",
+  "source_script": "PDR/scripts/blender/pdr_render_B.py",
+  "details": "pdr_render_B.py + pdr_annotate_B.py"
+ },
+ {
+  "filename": "PDR/renders/B/detail_arm_clamp.png",
+  "caption": "Close-up: arm clamped between plates, clamp screws, cassette",
+  "classification": "engineered-geometry",
+  "source_script": "PDR/scripts/blender/pdr_render_B.py",
+  "details": "pdr_render_B.py"
+ },
+ {
+  "filename": "PDR/renders/B/detail_motor_cassette.png",
+  "caption": "Close-up: motor cassette and propeller (placeholder motor/prop)",
+  "classification": "engineered-geometry",
+  "source_script": "PDR/scripts/blender/pdr_render_B.py",
+  "details": "pdr_render_B.py"
+ },
+ {
+  "filename": "PDR/renders/B/detail_hatch_fc.png",
+  "caption": "Close-up: service hatch over FC stack region",
+  "classification": "engineered-geometry",
+  "source_script": "PDR/scripts/blender/pdr_render_B.py",
+  "details": "pdr_render_B.py"
+ },
+ {
+  "filename": "PDR/renders/B/detail_battery_skid.png",
+  "caption": "Close-up: battery tray, strap, skid and strut",
+  "classification": "engineered-geometry",
+  "source_script": "PDR/scripts/blender/pdr_render_B.py",
+  "details": "pdr_render_B.py"
+ },
+ {
+  "filename": "PDR/renders/B/component_id.png",
+  "caption": "Hardware identified by colour; colours are illustrative, shapes of hardware are placeholders",
+  "classification": "illustrative",
+  "source_script": "PDR/scripts/blender/pdr_render_B.py",
+  "details": "pdr_render_B.py + pdr_annotate_B.py"
+ },
+ {
+  "filename": "PDR/renders/B/freecad_master.png",
+  "caption": "FreeCAD parametric master tessellated from the .FCStd (differs from Blender concept layout; props are disc placeholders)",
+  "classification": "engineered-geometry",
+  "source_script": "PDR/scripts/blender/freecad/export_assembly_stl_B.py + pdr_render_freecad_B.py",
+  "details": "freecad/export_assembly_stl_B.py + pdr_render_freecad_B.py"
+ },
+ {
+  "filename": "PDR/renders/concepts_lineup.png",
+  "caption": "Concepts A-D same scale, common ground plane, long-lens near-orthographic",
+  "classification": "engineered-geometry",
+  "source_script": "PDR/scripts/blender/pdr_lineup.py",
+  "details": "pdr_lineup.py + pdr_annotate_B.py"
+ }
+]

@@ -39,6 +39,7 @@ PP Drone is an educational first-quadcopter project supporting a longer-term eVT
 | Task | Assigned agent | Status | Dependencies | Expected deliverable |
 |---|---|---|---|---|
 | Mechanical concept sprint: FreeCAD parametric models | freecad-cad-engineer (subagent) | Done 2026-12-20 | `Mechanical/design_notes/CONCEPT_SPEC.md` | FreeCAD masters, STEP/STL, validation; see `agents/freecad-cad-engineer.md` |
+| Preliminary Design Review package (deck, PDF, BOM workbook, supporting docs) | component-research, blender-render, simulation-analysis (subagents) | Done 2026-12-20; proposed for supervisor review | Mechanical, Simulation, repo audit | `PDR/` (see `PDR/README.md`); recommendation: ready to proceed with conditions; PDF from an independent renderer, PPTX not opened in PowerPoint/Keynote |
 | Lead integration review: configuration, state/log API, test coverage, docs | Codex (lead) | In progress | Component modules delivered | Coherent simulation package and documented limitations |
 | Run and inspect seven repeatable scenarios | Claude Code (lead) | Done 2026-12-20 | MATLAB R2026b batch | `reports/SCENARIO_FINDINGS.md`, `reports/scenarios/`; gain set v2 proposed as DD-011 |
 | Close propulsion candidate interfaces and exact-pair performance evidence | None | Not started | Select/obtain motor and prop sample; appropriate test equipment | Retention fit, thrust/current/temperature results for exact 3S pairing |
@@ -46,7 +47,7 @@ PP Drone is an educational first-quadcopter project supporting a longer-term eVT
 
 ## Agent Overview
 
-No agents are currently active. Four actual subagents were launched and completed in parallel:
+No agents are currently active. (PDR session: three further subagents, `agents/component-research-agent.md`, `blender-render-agent.md`, `simulation-analysis-agent.md`, completed.) Four actual subagents were launched and completed in parallel:
 
 | Agent | Assignment | Deliverable/status |
 |---|---|---|

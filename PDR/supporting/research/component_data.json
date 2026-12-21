@@ -1,0 +1,570 @@
+[
+  {
+    "id": "AIO-01",
+    "component": "Flight controller + 4-in-1 ESC + ELRS receiver",
+    "manufacturer": "BETAFPV",
+    "model": "F4 2-3S 20A AIO FC V1 (variant ICM42605 / STM32F405 is the only one in stock)",
+    "qty_in_baseline": 1,
+    "unit_price_usd": 54.99,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://betafpv.com/products/f4-2-3s-20a-aio-fc-v1",
+    "price_date": "2026-12-20",
+    "vendor": "BETAFPV",
+    "specs": {
+      "mcu": "STM32F405RGT6 168 MHz",
+      "imu": "ICM42605 (other variants ICM42688P; AT32F435)",
+      "esc_continuous_A": 20,
+      "esc_peak_A": 25,
+      "esc_input": "2-3S (no numeric max volts published)",
+      "bec": "5V 3A and 9V 2A @8V supply",
+      "rx": "serial ELRS 2.4GHz, firmware V3.3.0 as shipped",
+      "betaflight_target": "Betaflight_4.4.1_BETAFPVF405 (spec) / BETAFVF405 (FAQ typo)",
+      "blackbox_MB": 16,
+      "mount_hole_spacing_mm": "26x26",
+      "mount_hole_diameter": "not published",
+      "included": "XT30 power cord, filter capacitor, Type-C to SH1.0 adapter, SH1.0 cable, 4 M2x10 screws, 4 nylon screws, 4 M2 nuts, 4 soft-mount balls, VTX wires",
+      "pad_labels_published": "BUZZ+/-, LED, 9V, 5V, GND, SBUS, T1/R1, T6/R6, +5V; DJI O3 6-pin; power pads shown as +/-",
+      "motor_pad_labels": "not published",
+      "variant_status": "ICM42688/F405 sold out; ICM42605/AT32F435 sold out"
+    },
+    "interface": "BAT +/- pads; motor pads M1-M4 (labels unpublished); SH1.0 USB; UART pads; onboard RX",
+    "mass_g": 5.58,
+    "dimensions_mm": "26 x 26 mm hole pattern; outline and height not published (diagram shows non-square outline with tab)",
+    "source_urls": [
+      "https://betafpv.com/products/f4-2-3s-20a-aio-fc-v1",
+      "https://cdn.shopifycdn.net/s/files/1/1778/6615/files/f4b3da9554de4e60ffd11b8edcb16ff8_6ff533fa-d647-4c34-8ac3-d77d199b1202.jpg?v=1692080979",
+      "https://betafpv.com/products/f4-2-3s-20a-aio-fc-v1.js",
+      "https://betafpv.com/policies/shipping-policy"
+    ],
+    "status": "selected",
+    "notes": "Mass 5.58 g w/o motor connectors, 5.92 g with. Shipping: BETAFPV $5 flat for $20-$99.98, free >= $99.99."
+  },
+  {
+    "id": "MOT-01",
+    "component": "Brushless motor",
+    "manufacturer": "iFlight",
+    "model": "XING2 1404 3000KV",
+    "qty_in_baseline": 4,
+    "unit_price_usd": 14.07,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://shop.iflight.com/xing2-1404-toothpick-ultralight-build-unibell-pro3383",
+    "price_date": "2026-12-20",
+    "vendor": "iFlight",
+    "specs": {
+      "kv": 3000,
+      "input": "3-4S",
+      "peak_current_A": 13.8,
+      "max_power_W": 220.8,
+      "interphase_resistance_mOhm": 309,
+      "mount": "9x9 mm, 4x M2 (dia 2 mm)",
+      "shaft_dia_mm": 1.5,
+      "shaft_protrusion_mm": 4,
+      "lead": "120 mm 26AWG",
+      "rotor": "Unibell N52H, 9N12P",
+      "included_screws": "4 M2x5 + 4 M2x7 per motor",
+      "test_table": "4030 prop, 16 V only: 50%:2.40A/186g/38W; 60%:3.13A/215g/50W; 70%:4.51A/269g/72W; 80%:6.10A/307g/98W; 90%:9.40A/362g/150W; 100%:13.80A/489g/221W; temp 65C",
+      "price_note": "$14.07 displayed (old $15.99 struck through); trade study used $15.99",
+      "3S_3in_data": "none found"
+    },
+    "interface": "3 phase wires to AIO motor pads; 4xM2 on 9x9 mm; 1.5 mm shaft",
+    "mass_g": 9.1,
+    "dimensions_mm": "dia 19.9 x 18.4 mm",
+    "source_urls": [
+      "https://shop.iflight.com/product-cat123/xing2-1404-toothpick-ultralight-build-unibell-pro1482",
+      "https://shop.iflight.com/image/catalog/TEST%20REPORT/XING2-1404-3000KV.png",
+      "https://shop.iflight.com/xing2-1404-toothpick-ultralight-build-unibell-pro3383"
+    ],
+    "status": "selected",
+    "notes": "Matched 3S/3-inch thrust and current UNVERIFIED. Prop retention unpublished. Shipping: free air post over $100."
+  },
+  {
+    "id": "PRP-01",
+    "component": "Propeller set (2 packs = 8 props)",
+    "manufacturer": "Gemfan",
+    "model": "Hurricane 3016 tri-blade 1.5 mm (4-pack, 2 CW + 2 CCW)",
+    "qty_in_baseline": 2,
+    "unit_price_usd": 3.99,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://www.racedayquads.com/products/gemfan-hurricane-3016-durable-tri-blade-3-prop-4-pack-1-5mm-choose-your-color",
+    "price_date": "2026-12-20",
+    "vendor": "RaceDayQuads",
+    "specs": {
+      "diameter_mm": 76.49,
+      "pitch_in": 1.6,
+      "blades": 3,
+      "material": "PC",
+      "bore_mm": 1.5,
+      "hub_thickness_mm": 5.5,
+      "max_width_mm": 8.84,
+      "mass_g_listed": "1.18 (RDQ) / 1.24 (BETAFPV)",
+      "colors_in_stock": "grey, blue, yellow at $3.99; purple $2.59 unavailable",
+      "listed_motors": "1105/1106/1204/1404 (BETAFPV listing)"
+    },
+    "interface": "1.5 mm bore on motor shaft; retention not published",
+    "mass_g": 1.18,
+    "dimensions_mm": "dia 76.49 mm; hub 5.5 mm",
+    "source_urls": [
+      "https://www.racedayquads.com/products/gemfan-hurricane-3016-durable-tri-blade-3-prop-4-pack-1-5mm-choose-your-color",
+      "https://betafpv.com/products/gemfan-3016-3-blade-propellers-1-5mm-shaft"
+    ],
+    "status": "selected",
+    "notes": "No official Gemfan page found; hub 5.5 mm vs shaft protrusion 4 mm to be checked."
+  },
+  {
+    "id": "BAT-01",
+    "component": "Flight battery",
+    "manufacturer": "RDQ",
+    "model": "Series 11.1V 3S 650mAh 80C LiPo, XT30",
+    "qty_in_baseline": 1,
+    "unit_price_usd": 15.49,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://www.racedayquads.com/products/rdq-series-11-1v-3s-650mah-80c-lipo-micro-battery-square-type-xt30",
+    "price_date": "2026-12-20",
+    "vendor": "RaceDayQuads",
+    "specs": {
+      "config": "3S1P",
+      "nominal_V": 11.1,
+      "capacity_mAh": 650,
+      "discharge_label": "80C (seller label)",
+      "charge_rate": "1C-5C (0.65-3.25 A derived)",
+      "connector": "XT30",
+      "balance_plug": "not stated"
+    },
+    "interface": "XT30 to AIO power cord; balance lead to charger",
+    "mass_g": 62,
+    "dimensions_mm": "64 x 28 x 20 (L x W x H)",
+    "source_urls": [
+      "https://www.racedayquads.com/products/rdq-series-11-1v-3s-650mah-80c-lipo-micro-battery-square-type-xt30",
+      "https://www.racedayquads.com/pages/contact-us"
+    ],
+    "status": "selected",
+    "notes": "Mass 62 g +/-2 g. Free shipping on US orders >$199 (FAQ)."
+  },
+  {
+    "id": "TX-01",
+    "component": "RC transmitter",
+    "manufacturer": "RadioMaster",
+    "model": "Pocket Radio Controller (M2), Charcoal / ELRS / FCC",
+    "qty_in_baseline": 1,
+    "unit_price_usd": 71.5,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://radiomasterrc.com/products/pocket-radio-controller-m2",
+    "price_date": "2026-12-20",
+    "vendor": "RadioMaster",
+    "specs": {
+      "variant_sku": "HP0157.0054-M2",
+      "rf": "2.400-2.480 GHz ELRS",
+      "os": "EdgeTX",
+      "supply_V": "6.6-8.4 (2x18650, not included)",
+      "charging": "USB-C QC3",
+      "headline_price_note": "$59.99 headline is the CC2500 variant"
+    },
+    "interface": "ELRS 2.4 GHz link to onboard receiver",
+    "mass_g": 288,
+    "dimensions_mm": "156.6 x 65.1 x 125.3 folded",
+    "source_urls": [
+      "https://radiomasterrc.com/products/pocket-radio-controller-m2",
+      "https://radiomasterrc.com/pages/shipping-delivery"
+    ],
+    "status": "selected",
+    "notes": "Ground equipment."
+  },
+  {
+    "id": "TX-02",
+    "component": "Transmitter cells",
+    "manufacturer": "RadioMaster",
+    "model": "18650 3200mAh 3.7V, 2-pack",
+    "qty_in_baseline": 1,
+    "unit_price_usd": 11.99,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://radiomasterrc.com/products/18650-3200mah-3-7v-battery-2pcs-for-tx16s-boxer-tx12-mt12-radios",
+    "price_date": "2026-12-20",
+    "vendor": "RadioMaster",
+    "specs": {
+      "capacity_mAh": 3200,
+      "voltage_V": 3.7,
+      "mass_listed_g": "46.22 (page does not say per cell or per pair)",
+      "ordering_rule": "cannot be shipped separately; order with a radio",
+      "terminal_style": "not stated"
+    },
+    "interface": "Pocket battery bay",
+    "mass_g": 46.22,
+    "dimensions_mm": "18650 format (about dia 18 x 65, nominal)",
+    "source_urls": [
+      "https://radiomasterrc.com/products/18650-3200mah-3-7v-battery-2pcs-for-tx16s-boxer-tx12-mt12-radios"
+    ],
+    "status": "selected",
+    "notes": "Mass attribution ambiguous."
+  },
+  {
+    "id": "CHG-01",
+    "component": "Balance charger",
+    "manufacturer": "SkyRC",
+    "model": "e3S (SK-100219)",
+    "qty_in_baseline": 1,
+    "unit_price_usd": 22.65,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://shop.robitronic.com/en/skyrc-e3s-sk100219-01",
+    "price_date": "2026-12-20",
+    "vendor": "Robitronic (EU retailer; page not verifiable)",
+    "specs": {
+      "chemistries": "LiPo/LiHV/LiFe",
+      "cells": "2S, 3S",
+      "charge_current_3S_A": "1.60 +/-10% non-adjustable",
+      "charge_current_2S_A": "2.20 +/-10%",
+      "power_W": "20 +/-2",
+      "input": "AC 100-240 V",
+      "balance_current_mA": 300,
+      "connector": "balance port (type not named)",
+      "manual": "V.17 dated 2026-06-21 (not read)",
+      "us_plug_sku": "unidentified; -01 suffix may be EU"
+    },
+    "interface": "Balance connector to battery",
+    "mass_g": 104,
+    "dimensions_mm": "92 x 58 x 36",
+    "source_urls": [
+      "https://www.skyrc.com/e3S",
+      "https://shop.robitronic.com/en/skyrc-e3s-sk100219-01"
+    ],
+    "status": "proposed",
+    "notes": "BOM price unverified (bot check); US price and plug version unresolved."
+  },
+  {
+    "id": "ANC-01",
+    "component": "Spare XT30 pigtail with capacitor (optional)",
+    "manufacturer": "unbranded",
+    "model": "16AWG XT30 Pigtail w/ Capacitor",
+    "qty_in_baseline": 0,
+    "unit_price_usd": 3.99,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://www.racedayquads.com/products/xt30-pigtail-w-capacitor",
+    "price_date": "2026-12-20",
+    "vendor": "RaceDayQuads",
+    "specs": {
+      "awg": 16,
+      "length_mm": 70,
+      "capacitor": "16 V 100 uF"
+    },
+    "interface": "XT30",
+    "mass_g": 4.5,
+    "dimensions_mm": "70 mm lead",
+    "source_urls": [
+      "https://www.racedayquads.com/products/xt30-pigtail-w-capacitor"
+    ],
+    "status": "proposed",
+    "notes": "AIO already includes an XT30 cord and capacitor; spare only."
+  },
+  {
+    "id": "ANC-02",
+    "component": "XT30 connector (spare)",
+    "manufacturer": "unbranded",
+    "model": "XT30 Connector male or female",
+    "qty_in_baseline": 0,
+    "unit_price_usd": 0.99,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://www.racedayquads.com/products/xt30-connector-male-or-female",
+    "price_date": "2026-12-20",
+    "vendor": "RaceDayQuads",
+    "specs": {},
+    "interface": "XT30",
+    "mass_g": null,
+    "dimensions_mm": null,
+    "source_urls": [
+      "https://www.racedayquads.com/products/xt30-connector-male-or-female"
+    ],
+    "status": "proposed",
+    "notes": "Candidate."
+  },
+  {
+    "id": "ANC-03",
+    "component": "Silicone wire",
+    "manufacturer": "RDQ",
+    "model": "Silicone Wire 6 Roll Build Kit - Power Pack (14/16/20 AWG)",
+    "qty_in_baseline": 0,
+    "unit_price_usd": 21.99,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://www.racedayquads.com/products/rdq-silicone-wire-6-roll-build-kit-power-pack",
+    "price_date": "2026-12-20",
+    "vendor": "RaceDayQuads",
+    "specs": {
+      "contents": "3 m 14AWG, 4 m 16AWG, 10 m 20AWG, red/black each, plus cutter"
+    },
+    "interface": "solder",
+    "mass_g": null,
+    "dimensions_mm": null,
+    "source_urls": [
+      "https://www.racedayquads.com/products/rdq-silicone-wire-6-roll-build-kit-power-pack"
+    ],
+    "status": "proposed",
+    "notes": "Oversized for this build; 20-24 AWG-only source not found."
+  },
+  {
+    "id": "ANC-04",
+    "component": "Heat shrink assortment",
+    "manufacturer": "unbranded",
+    "model": "Heat Shrink Tube Set (530PC)",
+    "qty_in_baseline": 0,
+    "unit_price_usd": 9.99,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://www.racedayquads.com/products/530-pcs-heat-shrink-tube-set",
+    "price_date": "2026-12-20",
+    "vendor": "RaceDayQuads",
+    "specs": {},
+    "interface": "-",
+    "mass_g": null,
+    "dimensions_mm": null,
+    "source_urls": [
+      "https://www.racedayquads.com/products/530-pcs-heat-shrink-tube-set"
+    ],
+    "status": "proposed",
+    "notes": "Sizes TBC."
+  },
+  {
+    "id": "ANC-05",
+    "component": "M2 screws",
+    "manufacturer": "unbranded",
+    "model": "M2 x 6mm Steel Bolt (20PCS)",
+    "qty_in_baseline": 0,
+    "unit_price_usd": 7.49,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://www.racedayquads.com/products/m2-x-6mm-steel-bolt-set-of-4",
+    "price_date": "2026-12-20",
+    "vendor": "RaceDayQuads",
+    "specs": {
+      "head_style": "not stated",
+      "other_lengths": "8, 12, 20, 25 mm"
+    },
+    "interface": "M2",
+    "mass_g": null,
+    "dimensions_mm": null,
+    "source_urls": [
+      "https://www.racedayquads.com/products/m2-x-6mm-steel-bolt-set-of-4"
+    ],
+    "status": "unresolved",
+    "notes": "Lengths TO BE CONFIRMED against printed stack; head style not stated."
+  },
+  {
+    "id": "ANC-06",
+    "component": "M2 nylon nuts",
+    "manufacturer": "unbranded",
+    "model": "M2 Nylon Nut 4 Pack",
+    "qty_in_baseline": 0,
+    "unit_price_usd": 1.49,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://www.racedayquads.com/products/m2-nylon-nut-set-of-4",
+    "price_date": "2026-12-20",
+    "vendor": "RaceDayQuads",
+    "specs": {},
+    "interface": "M2",
+    "mass_g": null,
+    "dimensions_mm": null,
+    "source_urls": [
+      "https://www.racedayquads.com/products/m2-nylon-nut-set-of-4"
+    ],
+    "status": "proposed",
+    "notes": "M3 nylon nut 4-pack also $1.49 (same vendor)."
+  },
+  {
+    "id": "ANC-07",
+    "component": "M3 screw kit",
+    "manufacturer": "unbranded",
+    "model": "M3 Steel Bolt 340 Piece Kit",
+    "qty_in_baseline": 0,
+    "unit_price_usd": 11.99,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://www.racedayquads.com/products/m3-bolt-kit-340pcs",
+    "price_date": "2026-12-20",
+    "vendor": "RaceDayQuads",
+    "specs": {
+      "head_style": "not stated"
+    },
+    "interface": "M3",
+    "mass_g": null,
+    "dimensions_mm": null,
+    "source_urls": [
+      "https://www.racedayquads.com/products/m3-bolt-kit-340pcs"
+    ],
+    "status": "unresolved",
+    "notes": "TBC."
+  },
+  {
+    "id": "ANC-08",
+    "component": "Heat-set inserts M2/M3",
+    "manufacturer": "-",
+    "model": "-",
+    "qty_in_baseline": 0,
+    "unit_price_usd": null,
+    "price_basis": null,
+    "price_source_url": null,
+    "price_date": null,
+    "vendor": "-",
+    "specs": {},
+    "interface": "M2/M3",
+    "mass_g": null,
+    "dimensions_mm": null,
+    "source_urls": [],
+    "status": "unresolved",
+    "notes": "No priced candidate found."
+  },
+  {
+    "id": "ANC-09",
+    "component": "Battery strap",
+    "manufacturer": "RDQ",
+    "model": "180mm Kevlar Micro Battery Strap w/ Woven Rubber Grip (3PK)",
+    "qty_in_baseline": 0,
+    "unit_price_usd": 6.99,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://www.racedayquads.com/products/rdq-180mm-kevlar-micro-battery-strap-w-woven-rubber-grip-metal-buckle-3pk",
+    "price_date": "2026-12-20",
+    "vendor": "RaceDayQuads",
+    "specs": {
+      "length_mm": 180,
+      "width_mm": 10,
+      "mass_each_g": 3
+    },
+    "interface": "wraps battery",
+    "mass_g": 3,
+    "dimensions_mm": "180 x 10",
+    "source_urls": [
+      "https://www.racedayquads.com/products/rdq-180mm-kevlar-micro-battery-strap-w-woven-rubber-grip-metal-buckle-3pk"
+    ],
+    "status": "proposed",
+    "notes": "Length TBC."
+  },
+  {
+    "id": "ANC-10",
+    "component": "LiPo safe bag",
+    "manufacturer": "RDQ",
+    "model": "LiPo Bag",
+    "qty_in_baseline": 0,
+    "unit_price_usd": 10.99,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://www.racedayquads.com/products/rdq-lipo-bag-choose-your-color",
+    "price_date": "2026-12-20",
+    "vendor": "RaceDayQuads",
+    "specs": {
+      "size_in": "4.5 H x 8 W x 5.75 D",
+      "fire_resistance": "not stated in listing"
+    },
+    "interface": "-",
+    "mass_g": null,
+    "dimensions_mm": null,
+    "source_urls": [
+      "https://www.racedayquads.com/products/rdq-lipo-bag-choose-your-color"
+    ],
+    "status": "proposed",
+    "notes": "Lumenier LiPo Safe Bag $16.99 listed as fireproof (alternative)."
+  },
+  {
+    "id": "ANC-11",
+    "component": "TPU / foam battery pad",
+    "manufacturer": "-",
+    "model": "-",
+    "qty_in_baseline": 0,
+    "unit_price_usd": null,
+    "price_basis": null,
+    "price_source_url": "https://www.racedayquads.com/products/rdq-1kg-spool-tpu-95a-1-75mm-filament-choose-color",
+    "price_date": null,
+    "vendor": "-",
+    "specs": {
+      "note": "no in-stock pad found; RDQ 1 kg TPU spool $29.99"
+    },
+    "interface": "-",
+    "mass_g": null,
+    "dimensions_mm": null,
+    "source_urls": [
+      "https://www.racedayquads.com/products/rdq-1kg-spool-tpu-95a-1-75mm-filament-choose-color"
+    ],
+    "status": "unresolved",
+    "notes": "Print from TPU or defer."
+  },
+  {
+    "id": "ANC-12",
+    "component": "Hex driver 1.5 mm",
+    "manufacturer": "RDQ",
+    "model": "Hex Driver Tool - 1.5mm",
+    "qty_in_baseline": 0,
+    "unit_price_usd": 3.99,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://www.racedayquads.com/products/1-5mm-hex-driver-tool-rdq-edition",
+    "price_date": "2026-12-20",
+    "vendor": "RaceDayQuads",
+    "specs": {},
+    "interface": "-",
+    "mass_g": null,
+    "dimensions_mm": null,
+    "source_urls": [
+      "https://www.racedayquads.com/products/1-5mm-hex-driver-tool-rdq-edition"
+    ],
+    "status": "proposed",
+    "notes": "For M2 socket screws (head style TBC)."
+  },
+  {
+    "id": "ANC-13",
+    "component": "USB-C data cable",
+    "manufacturer": "-",
+    "model": "-",
+    "qty_in_baseline": 0,
+    "unit_price_usd": null,
+    "price_basis": null,
+    "price_source_url": null,
+    "price_date": null,
+    "vendor": "-",
+    "specs": {
+      "note": "AIO ships Type-C to SH1.0 adapter; host cable needed"
+    },
+    "interface": "USB-C",
+    "mass_g": null,
+    "dimensions_mm": null,
+    "source_urls": [
+      "https://betafpv.com/products/f4-2-3s-20a-aio-fc-v1"
+    ],
+    "status": "unresolved",
+    "notes": "User may own one."
+  },
+  {
+    "id": "ANC-14",
+    "component": "PLA filament",
+    "manufacturer": "Prusament",
+    "model": "PLA 1 kg",
+    "qty_in_baseline": 0,
+    "unit_price_usd": 25.49,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://www.prusa3d.com/product/prusament-pla-galaxy-purple-1kg-nfc/",
+    "price_date": "2026-12-20",
+    "vendor": "Prusa (US warehouse option)",
+    "specs": {
+      "spool_mass_kg": 1,
+      "third_party_range_usd": "about 45-48 seen in search"
+    },
+    "interface": "-",
+    "mass_g": null,
+    "dimensions_mm": null,
+    "source_urls": [
+      "https://www.prusa3d.com/product/prusament-pla-galaxy-purple-1kg-nfc/"
+    ],
+    "status": "proposed",
+    "notes": "BOM assumes user-supplied filament."
+  },
+  {
+    "id": "ANC-15",
+    "component": "Soldering iron (optional)",
+    "manufacturer": "Sequre",
+    "model": "SI012 Soldering Iron",
+    "qty_in_baseline": 0,
+    "unit_price_usd": 41.99,
+    "price_basis": "displayed-retailer",
+    "price_source_url": "https://www.racedayquads.com/products/sequre-si012-soldering-iron-choose-version",
+    "price_date": "2026-12-20",
+    "vendor": "RaceDayQuads",
+    "specs": {},
+    "interface": "-",
+    "mass_g": null,
+    "dimensions_mm": null,
+    "source_urls": [
+      "https://www.racedayquads.com/products/sequre-si012-soldering-iron-choose-version"
+    ],
+    "status": "proposed",
+    "notes": "Only if the user has none. Solder/flux unpriced."
+  }
+]

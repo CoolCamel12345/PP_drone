@@ -1,0 +1,392 @@
+{
+ "method": "Printed parts: exact closed-mesh volume, centroid and second moment from the Blender concept mesh (signed tetrahedra), uniform effective density = 1.24 g/cm3 x effective-fill factor (assumption; slicer-based mass NOT available). Hardware: point masses at model positions with BOM.md placeholder masses; point masses carry no own inertia. Strap, standoffs, screws and wiring are lumped in a 15 g allowance at the plate mid-plane centre. Origin: x,y = frame centre; z = 4.0 mm in model coordinates (mid-plane between the two plates). X forward, Y left, Z up.",
+ "origin_model_xyz_mm": [
+  0.0,
+  0.0,
+  4.0
+ ],
+ "density_g_per_cm3": 1.24,
+ "scenarios": {
+  "solid_100pct_upper_bound": {
+   "effective_fill": 1.0,
+   "printed_mass_g": 75.13,
+   "total_mass_g": 198.85,
+   "cg_from_origin_mm": [
+    -0.109,
+    0.0,
+    -4.574
+   ],
+   "cg_z_below_prop_plane_mm": 31.72,
+   "Ixx_gmm2": 185233.0,
+   "Iyy_gmm2": 194053.0,
+   "Izz_gmm2": 279354.0,
+   "Ixy_gmm2": -0.0,
+   "Ixz_gmm2": -348.0,
+   "Iyz_gmm2": 0.0,
+   "Ixx_kgm2": 0.00018523,
+   "Iyy_kgm2": 0.00019405,
+   "Izz_kgm2": 0.00027935
+  },
+  "effective_40pct": {
+   "effective_fill": 0.4,
+   "printed_mass_g": 30.05,
+   "total_mass_g": 153.77,
+   "cg_from_origin_mm": [
+    -0.419,
+    0.0,
+    -3.814
+   ],
+   "cg_z_below_prop_plane_mm": 30.96,
+   "Ixx_gmm2": 146660.0,
+   "Iyy_gmm2": 150245.0,
+   "Izz_gmm2": 219275.0,
+   "Ixy_gmm2": -0.0,
+   "Ixz_gmm2": -932.0,
+   "Iyz_gmm2": 0.0,
+   "Ixx_kgm2": 0.00014666,
+   "Iyy_kgm2": 0.00015025,
+   "Izz_kgm2": 0.00021927
+  },
+  "effective_25pct": {
+   "effective_fill": 0.25,
+   "printed_mass_g": 18.78,
+   "total_mass_g": 142.5,
+   "cg_from_origin_mm": [
+    -0.527,
+    0.0,
+    -3.549
+   ],
+   "cg_z_below_prop_plane_mm": 30.7,
+   "Ixx_gmm2": 136978.0,
+   "Iyy_gmm2": 139248.0,
+   "Izz_gmm2": 204249.0,
+   "Ixy_gmm2": -0.0,
+   "Ixz_gmm2": -1093.0,
+   "Iyz_gmm2": 0.0,
+   "Ixx_kgm2": 0.00013698,
+   "Iyy_kgm2": 0.00013925,
+   "Izz_kgm2": 0.00020425
+  }
+ },
+ "status": "PRELIMINARY ESTIMATE - placeholders, not validated, not a weighed result",
+ "hardware_items": [
+  {
+   "item": "motor_FL",
+   "mass_g": 9.1,
+   "position_from_origin_mm": [
+    46.67,
+    46.67,
+    15.2
+   ],
+   "basis": "motor body mid-height (9.2 mm above base); 9.1 g incl. leads per BOM.md"
+  },
+  {
+   "item": "prop_FL",
+   "mass_g": 1.18,
+   "position_from_origin_mm": [
+    46.67,
+    46.67,
+    27.15
+   ],
+   "basis": "prop hub mid-height; 1.18 g per BOM.md"
+  },
+  {
+   "item": "motor_FR",
+   "mass_g": 9.1,
+   "position_from_origin_mm": [
+    46.67,
+    -46.67,
+    15.2
+   ],
+   "basis": "motor body mid-height (9.2 mm above base); 9.1 g incl. leads per BOM.md"
+  },
+  {
+   "item": "prop_FR",
+   "mass_g": 1.18,
+   "position_from_origin_mm": [
+    46.67,
+    -46.67,
+    27.15
+   ],
+   "basis": "prop hub mid-height; 1.18 g per BOM.md"
+  },
+  {
+   "item": "motor_RR",
+   "mass_g": 9.1,
+   "position_from_origin_mm": [
+    -46.67,
+    -46.67,
+    15.2
+   ],
+   "basis": "motor body mid-height (9.2 mm above base); 9.1 g incl. leads per BOM.md"
+  },
+  {
+   "item": "prop_RR",
+   "mass_g": 1.18,
+   "position_from_origin_mm": [
+    -46.67,
+    -46.67,
+    27.15
+   ],
+   "basis": "prop hub mid-height; 1.18 g per BOM.md"
+  },
+  {
+   "item": "motor_RL",
+   "mass_g": 9.1,
+   "position_from_origin_mm": [
+    -46.67,
+    46.67,
+    15.2
+   ],
+   "basis": "motor body mid-height (9.2 mm above base); 9.1 g incl. leads per BOM.md"
+  },
+  {
+   "item": "prop_RL",
+   "mass_g": 1.18,
+   "position_from_origin_mm": [
+    -46.67,
+    46.67,
+    27.15
+   ],
+   "basis": "prop hub mid-height; 1.18 g per BOM.md"
+  },
+  {
+   "item": "FC_ESC_board",
+   "mass_g": 5.6,
+   "position_from_origin_mm": [
+    0.0,
+    0.0,
+    10.2
+   ],
+   "basis": "bbox centre of placeholder FC/ESC stack; 5.58 g (BETAFPV F4 AIO, BOM.md) - note placeholder model is a 2-board stack"
+  },
+  {
+   "item": "battery",
+   "mass_g": 62.0,
+   "position_from_origin_mm": [
+    -1.5,
+    0.0,
+    -17.9
+   ],
+   "basis": "bbox centre of placeholder 64x28x20 pack; 62 g (RDQ 3S 650 mAh, BOM.md)"
+  },
+  {
+   "item": "wiring_fasteners_allowance",
+   "mass_g": 15.0,
+   "position_from_origin_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "basis": "15 g lumped allowance at plate mid-plane centre (assumption; spread over frame in reality)"
+  }
+ ],
+ "hardware_mass_g": 123.72,
+ "printed_parts": [
+  {
+   "part": "B_plate_bottom",
+   "volume_mm3": 7322.9,
+   "volume_check_mm3": 7322.9,
+   "mass_100pct_g": 9.08,
+   "centroid_from_origin_mm": [
+    0.0,
+    0.0,
+    -4.5
+   ]
+  },
+  {
+   "part": "B_plate_top",
+   "volume_mm3": 7979.6,
+   "volume_check_mm3": 7979.6,
+   "mass_100pct_g": 9.89,
+   "centroid_from_origin_mm": [
+    -0.0,
+    -0.0,
+    4.5
+   ]
+  },
+  {
+   "part": "B_arm_FL",
+   "volume_mm3": 3421.5,
+   "volume_check_mm3": 3421.5,
+   "mass_100pct_g": 4.24,
+   "centroid_from_origin_mm": [
+    30.876,
+    30.876,
+    -0.0
+   ]
+  },
+  {
+   "part": "B_motor_cassette_FL",
+   "volume_mm3": 877.7,
+   "volume_check_mm3": 877.7,
+   "mass_100pct_g": 1.09,
+   "centroid_from_origin_mm": [
+    47.027,
+    47.023,
+    4.5
+   ]
+  },
+  {
+   "part": "B_arm_FR",
+   "volume_mm3": 3421.5,
+   "volume_check_mm3": 3421.5,
+   "mass_100pct_g": 4.24,
+   "centroid_from_origin_mm": [
+    30.876,
+    -30.876,
+    -0.0
+   ]
+  },
+  {
+   "part": "B_motor_cassette_FR",
+   "volume_mm3": 877.7,
+   "volume_check_mm3": 877.7,
+   "mass_100pct_g": 1.09,
+   "centroid_from_origin_mm": [
+    47.023,
+    -47.027,
+    4.5
+   ]
+  },
+  {
+   "part": "B_arm_RR",
+   "volume_mm3": 3421.5,
+   "volume_check_mm3": 3421.5,
+   "mass_100pct_g": 4.24,
+   "centroid_from_origin_mm": [
+    -30.876,
+    -30.876,
+    -0.0
+   ]
+  },
+  {
+   "part": "B_motor_cassette_RR",
+   "volume_mm3": 877.7,
+   "volume_check_mm3": 877.7,
+   "mass_100pct_g": 1.09,
+   "centroid_from_origin_mm": [
+    -47.027,
+    -47.023,
+    4.5
+   ]
+  },
+  {
+   "part": "B_arm_RL",
+   "volume_mm3": 3421.5,
+   "volume_check_mm3": 3421.5,
+   "mass_100pct_g": 4.24,
+   "centroid_from_origin_mm": [
+    -30.876,
+    30.876,
+    -0.0
+   ]
+  },
+  {
+   "part": "B_motor_cassette_RL",
+   "volume_mm3": 877.7,
+   "volume_check_mm3": 877.7,
+   "mass_100pct_g": 1.09,
+   "centroid_from_origin_mm": [
+    -47.023,
+    47.027,
+    4.5
+   ]
+  },
+  {
+   "part": "B_service_hatch",
+   "volume_mm3": 6303.3,
+   "volume_check_mm3": 6303.3,
+   "mass_100pct_g": 7.82,
+   "centroid_from_origin_mm": [
+    0.0,
+    -0.0,
+    14.344
+   ]
+  },
+  {
+   "part": "B_battery_tray",
+   "volume_mm3": 11408.5,
+   "volume_check_mm3": 11408.4,
+   "mass_100pct_g": 14.15,
+   "centroid_from_origin_mm": [
+    5.048,
+    0.001,
+    -21.602
+   ]
+  },
+  {
+   "part": "B_skid_L",
+   "volume_mm3": 2230.6,
+   "volume_check_mm3": 2230.6,
+   "mass_100pct_g": 2.77,
+   "centroid_from_origin_mm": [
+    -0.0,
+    30.0,
+    -38.0
+   ]
+  },
+  {
+   "part": "B_skid_strut_LF",
+   "volume_mm3": 1479.5,
+   "volume_check_mm3": 1479.5,
+   "mass_100pct_g": 1.83,
+   "centroid_from_origin_mm": [
+    28.0,
+    26.0,
+    -21.5
+   ]
+  },
+  {
+   "part": "B_skid_strut_LA",
+   "volume_mm3": 1479.5,
+   "volume_check_mm3": 1479.5,
+   "mass_100pct_g": 1.83,
+   "centroid_from_origin_mm": [
+    -28.0,
+    26.0,
+    -21.5
+   ]
+  },
+  {
+   "part": "B_skid_R",
+   "volume_mm3": 2230.6,
+   "volume_check_mm3": 2230.6,
+   "mass_100pct_g": 2.77,
+   "centroid_from_origin_mm": [
+    -0.0,
+    -30.0,
+    -38.0
+   ]
+  },
+  {
+   "part": "B_skid_strut_RF",
+   "volume_mm3": 1479.5,
+   "volume_check_mm3": 1479.5,
+   "mass_100pct_g": 1.83,
+   "centroid_from_origin_mm": [
+    28.0,
+    -26.0,
+    -21.5
+   ]
+  },
+  {
+   "part": "B_skid_strut_RA",
+   "volume_mm3": 1479.5,
+   "volume_check_mm3": 1479.5,
+   "mass_100pct_g": 1.83,
+   "centroid_from_origin_mm": [
+    -28.0,
+    -26.0,
+    -21.5
+   ]
+  }
+ ],
+ "printed_volume_total_mm3": 60590.6,
+ "notes": [
+  "Prop-plane reference z = prop hub centre (model z 31.15 mm) minus origin; positive value = CG below the rotor plane.",
+  "Skid tubes are assumed PLA of the model volume (material TBD); strap treated as hardware in the allowance.",
+  "No printed-part wall/infill model, no wire routing, no solder/adhesive, no motor internals, no battery lead mass beyond 62 g pack figure.",
+  "Intended for first-order architecture/controls placeholders only; replace with weighed components and measured CG before any inertial parameters are used in simulation."
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "view": "hero",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "callouts": [
+  {
+   "part": "B_plate_top",
+   "label": "Top plate",
+   "x": 777.9,
+   "y": 472.3,
+   "world_mm": [
+    -10.0,
+    -22.5,
+    8.5
+   ]
+  },
+  {
+   "part": "B_plate_bottom",
+   "label": "Bottom plate",
+   "x": 772.4,
+   "y": 526.5,
+   "world_mm": [
+    -10.0,
+    -24.0,
+    -0.5
+   ]
+  },
+  {
+   "part": "B_arm_FR",
+   "label": "Arm (replaceable)",
+   "x": 1199.4,
+   "y": 471.0,
+   "world_mm": [
+    31.8,
+    31.8,
+    4.0
+   ]
+  },
+  {
+   "part": "B_motor_cassette_FR",
+   "label": "Motor cassette",
+   "x": 928.1,
+   "y": 634.4,
+   "world_mm": [
+    46.39,
+    -46.39,
+    8.5
+   ]
+  },
+  {
+   "part": "B_motor_FR",
+   "label": "Motor (placeholder)",
+   "x": 927.7,
+   "y": 555.2,
+   "world_mm": [
+    46.67,
+    -46.67,
+    21.3
+   ]
+  },
+  {
+   "part": "B_prop_FR",
+   "label": "Propeller (placeholder)",
+   "x": 927.4,
+   "y": 486.5,
+   "world_mm": [
+    46.67,
+    -46.67,
+    32.0
+   ]
+  },
+  {
+   "part": "B_service_hatch",
+   "label": "Service hatch",
+   "x": 921.7,
+   "y": 404.1,
+   "world_mm": [
+    0.0,
+    0.0,
+    16.25
+   ]
+  },
+  {
+   "part": "B_battery_tray",
+   "label": "Battery tray",
+   "x": 890.9,
+   "y": 627.8,
+   "world_mm": [
+    10.0,
+    -17.5,
+    -14.0
+   ]
+  },
+  {
+   "part": "B_skid_R",
+   "label": "Skid",
+   "x": 793.2,
+   "y": 744.6,
+   "world_mm": [
+    0.0,
+    -30.0,
+    -34.0
+   ]
+  },
+  {
+   "part": "B_skid_strut_RF",
+   "label": "Skid strut",
+   "x": 935.3,
+   "y": 702.9,
+   "world_mm": [
+    28.0,
+    -26.0,
+    -17.5
+   ]
+  },
+  {
+   "part": "B_clamp_screw_FR_27",
+   "label": "Arm-clamp screw",
+   "x": 1089.4,
+   "y": 438.2,
+   "world_mm": [
+    19.1,
+    19.1,
+    10.0
+   ]
+  }
+ ]
+}
